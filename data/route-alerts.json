@@ -1,26 +1,37 @@
 {
-  "checked_at": "2026-11-28T02:15:09.714+05:30",
+  "checked_at": "2026-11-29T02:15:10.564+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261127-australia-australia-introduces-1500-fee-for-in",
+      "id": "20261127-australia-australia-adds-1500-fee-to-internati",
       "date": "2026-11-27",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia introduces $1500 fee for international students",
-      "summary": "Australia reported a new $1500 fee for international students. The change affects student visa applicants seeking to study in Australia.",
+      "title": "Australia adds $1500 fee to international student visas",
+      "summary": "Australia reported a new $1500 fee for international students. The charge applies to student visa applications, representing a direct cost increase for applicants from India seeking to study in Australia.",
       "source": "The Australian",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeEF4N0hsS2xyT2ZYVDFteVc3cHliTjRuQVlHX3B6ZDBzM3duaVFVdHViMy1VLUhFYjUwSEJGcnhrWlJnM3NyczVqUWUzSHA3Rm9PT3BSVzdnQ0pyWG45NGJlMXk1OEZWTkFsNDVVZUZxM0Q3VFNnanVmM05wdFhoWWFsX1ZLWkNBRVlKdEh0dnNsZlVtOHFhcDRHb0lsakpQNmJHZjVNNlVnQTZwb3RpQXZVUDlxYTlPdEdJZjVTSFl1czFVMWRMS2dvdHRabUVCdnZCNl9TVHVRaGVwekRrcEJJbnc1R3lqX0tYbm9OdlR6MU1UZVRqNmVKUVNHemo0c0RDTE1Lb0dpZDRM?oc=5"
     },
     {
-      "id": "20261127-australia-australia-sets-bridging-visa-b-fee-a",
+      "id": "20261127-australia-australia-adds-1500-charge-to-onshor",
       "date": "2026-11-27",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia sets Bridging Visa B fee at AUD 575",
-      "summary": "Australia reported Bridging Visa B fee of AUD 575 with fixed travel period rules for visa applicants in Australia.",
+      "title": "Australia adds $1500 charge to onshore student visas",
+      "summary": "Australia reported a $1500 charge added to onshore student visa applications. This fee increase affects international students already in Australia or applying from abroad for study purposes.",
+      "source": "www.suaralandak.co.id",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pTlp0MERYUlB3NXVLV2tsQmJiTi1sTVhlUmttdS1xcXB4RjB6NTNYT2QtTHlzZVFHamE3bGoxWVZVUkExY3lsWHZfM1JlaTZHUTRicGtfRmVoaFVTSXBZd3BYbHFGZWxTa1lxdGVUVQ?oc=5"
+    },
+    {
+      "id": "20261127-australia-australia-bridging-visa-b-fee-set-at",
+      "date": "2026-11-27",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia Bridging Visa B fee set at AUD 575",
+      "summary": "Australia reported a Bridging Visa B fee of AUD 575 with fixed travel period rules for visa applicants in Australia. This clarifies the cost structure for bridging visa holders.",
       "source": "GistReel",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JM2xWV3dtUHpGMGJBQS1qcE5Fb190WXhqOURhNklRMUZIVnI5MW56OVdJdkRVUEdGNW1EUHhjd2p4R0FTeTJMLVJVVEU0eVRXQUNEQmN1eTVXT2RuYmdDRjlhTUZDSmlZNVVJcE92c2lHZ2s5XzExUg?oc=5"
     },
@@ -31,7 +42,7 @@
       "slug": "new-zealand",
       "kind": "Rule change",
       "title": "New Zealand suspends two permanent residence pathways",
-      "summary": "New Zealand reported suspension of two qualification pathways for permanent residence, affecting applicants seeking to settle in the country.",
+      "summary": "New Zealand reported suspension of two pathways to qualify for permanent residence. This rule change affects eligibility routes for applicants seeking long-term settlement in New Zealand.",
       "source": "https://awaaz.co.nz/",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWFfcnZrczVxWUh5V2tSRk5BQ2pMaGdRdHY1OG1pOEF5STVocThTTTV1V3B6N0YtSnhfUUd5dUx3eWF1TzdIOE5oQnExTjVQMnU4aFVuOHZmU05fb1FWMWxOeFZWeUVfaWg1Ry1MQWcxclMyZnJ5SmdyMXpkNUpzdHN4MWo0bVRITGZIaDhOQUVFSmFsRk1OdENSOGJjWUc3T0hjWWFhZkhMTXhsU0ZqeUpaQlh5QTBUeDNhQ0NnWQ?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "New Zealand reported four changes to student visa rules affecting foreign students. The specific modifications to eligibility, processing, or conditions were not detailed in the headline.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUxKbEd3MWhHNXN4aDJmeC11cmIwYU1GV1U3dnAyellCMElfc3JiTDNTS1hTcGpMYmoxM09OZzR6MTVvUGpLTngzSVZQbU94eXlmYk4wbWV2NmF5NzNQNE1sNjRxcnRMT1lUeUJQZWpuMWhHa0VNVHNieFFOTXJZbWJxQUgtVXdGbkdYSjBHOHkxZ3BISERMcmpvNTg0cHprRHc?oc=5"
-    },
-    {
-      "id": "20261028-uk-uk-introduces-university-levy-for-in",
-      "date": "2026-10-28",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Fee change",
-      "title": "UK introduces university levy for international students",
-      "summary": "UK reported a new levy of $1,200 per international student charged to universities, affecting Indian and other international students' costs.",
-      "source": "Education Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZ21xQ1g4Zktnc2w5T0pMZGZIU2thS1JRdExnSVF3aUNxVkRCUzVRRjgxY2tSalRSdDdMZ09YSExvVWd5TVB6bndyQkU4RTYwX3NMR2pOY1hqWlhnWm1tVm1YYmhHNXQtTXdvdmpTU0xqU1FWMl9YRmN4NXBWYkVkOUQ3WFo4aVdodDFidTN3OC1sUlVyTGt4R3ZYT3JfM1FycEhzOFA5UlNCdnJxZ3QtcWxwc0JJc1ZWTGxqS1NWLUlkQ1VFMVNHMzNkX3JjU0lhbm1oUXFoMFZ4NjZVQmxub1oyZEhSZVprd01wX09jemNTM0hZcERlMmlFb3d0SDdVVk9uWXdpSzF5cWM?oc=5"
     }
   ]
 }
