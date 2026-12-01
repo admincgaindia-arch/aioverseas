@@ -1,26 +1,48 @@
 {
-  "checked_at": "2026-12-01T02:15:12.045+05:30",
+  "checked_at": "2026-12-02T02:15:11.195+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261130-canada-canada-immigration-fee-increases-eff",
+      "id": "20261201-canada-canada-increases-application-fees-fo",
+      "date": "2026-12-01",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Canada increases application fees for six immigration categories",
+      "summary": "Canada reported increases to application fees across six immigration categories, effective December 1, 2026. Specific fee amounts were not disclosed in the announcement.",
+      "source": "Peoples Gazette Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT002QVNaS1ZNWFVva2tHbTJJNjdTTkpuSFZlVThPdkhsTzhGUkc3ZmFiR29uLU1yTEtMTUhzRWdSdmFOZ1Y2VVBvN0FUSGZVNjhxQUlhNExSU0NROGNGZWdYZk5HZDcwM2xCZVRzNVVfMXFpQnhCUDBBRDUyY3V6aW1LSWR3OWZyMVJXMlRsZlpIaTRReEtHYUxPT09tbVdJM2s0TmF1bw?oc=5"
+    },
+    {
+      "id": "20261201-australia-australia-adds-aud-1-500-onshore-cha",
+      "date": "2026-12-01",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia adds AUD $1,500 onshore charge for student visas",
+      "summary": "Australia reported adding an AUD $1,500 onshore charge for student visa applicants. This new fee applies to candidates already in the country.",
+      "source": "The PIE News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
+    },
+    {
+      "id": "20261130-canada-six-canada-immigration-fee-increases",
       "date": "2026-11-30",
       "country": "Canada",
       "slug": "canada",
       "kind": "Fee change",
-      "title": "Canada immigration fee increases effective December 1",
-      "summary": "Canada is implementing six new immigration fee increases effective December 1, 2026. Specific fee amounts are not detailed in the available information.",
+      "title": "Six Canada immigration fee increases effective December 1",
+      "summary": "Six Canadian immigration categories reported fee increases taking effect December 1, 2026. The specific new fee amounts were not detailed in the report.",
       "source": "INC News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1RScVFBVDY4SE1qMk5YYUthNTMydVZlaGRYTlNDdFJZbEs0a0VTb25DYlN6d3FmazZFNnFuSGY4bVdTRmpkTWcxU2JlUldiTldZMTBtTzBnRmZ6LU8wVnNacVUwTkJvYVRhWWM5QUJRZkE1TmJTb0hZS2JmMWFSNQ?oc=5"
     },
     {
-      "id": "20261130-australia-australia-raises-onshore-student-vis",
+      "id": "20261130-australia-australia-hikes-onshore-student-visa",
       "date": "2026-11-30",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia raises onshore student visa fee to Rs 2.49 lakh",
-      "summary": "Australia has increased the onshore student visa fee to Rs 2.49 lakh, representing a 463% increase over two years.",
+      "title": "Australia hikes onshore student visa fee to Rs 2.49 lakh",
+      "summary": "Australia reported raising onshore student visa fees to Rs 2.49 lakh, representing a 463% increase over two years. This directly affects Indian applicants studying in Australia.",
       "source": "Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazZibHVrdDZ0X2NzdGVmcXJkanRJNXpKZU9nSldfYWxJWXM0Z0N3aFIyVkROSlhDMHdjMWZWVVFKZ0JNd0I3QWFkUUtlVWQtRTFaYzVSRUx5djhFaWg1Y3NzbXF3Z3RaQlRwd3lER0ZTQmZfbkozRUxYc1pkMWoyS3hXbF9TQWNlbDE4aWtoRU9TWUxfaWkwNGlPX3IyMFJYZXhTWWJ2YlNPU2R3bThDSDFYRXBDZGphZDJ4UGVFV25MQkt5RHhqWnpITlpTcExvXzZTMdIB2gFBVV95cUxQZjJ4dkl3TDFxUXNJTWM3YkQwZzIxSnVGcHFIQmlOQ0RkYU5NRzVJSk11ZjNIc0ZHOUswQ0hrYUZLRy0xenM0T0Fyd1JiWlFzanlHUXNpamdXRl9ubXRocklkWkxCaW5xWnRhcFBoNFhKTmhjNFlBcFhPcEZORHhXQVg3eGk1R0d1RU13RFJoTUQ5RGRwT1RiVHNiOGJzWTl0bFk0dERYVGFPZ2hweFN6ZnZ3TFJPN0d6dkxPR3lST1FFaFlNZTl1S0RGMElNSGozbGlpX0htVkh1dw?oc=5"
     },
@@ -31,7 +53,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australia raises onshore visa fees by A$1,500",
-      "summary": "Australia has raised onshore visa application fees by A$1,500 across several visa categories.",
+      "summary": "Australia reported raising onshore visa application fees by A$1,500 across several visa categories, affecting applicants already in the country.",
       "source": "OnlineKhabar English News",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iYUJDNGNzRGsybl9FZVB1VHM3aWlscEg1UjJ3NGI5YkRWdkhxNlpYWWpfcm1zdzcwNm9sNVA3Y0Z5MGZ2Q2lwbWI2RnlTSVg1MS12aFFUQ29Id0o2Z2xtQnVoRkd0RjBRYkdqUGQ1aks?oc=5"
     },
@@ -419,28 +441,6 @@
       "summary": "Canada reported new refugee claim rules requiring applicants to submit applications within 60 days, establishing a specific processing deadline for refugee eligibility.",
       "source": "Immigration.ca",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVByTFBvT0I0blRlaWVYa2xfT3ZINWFHZFh4S2FoVzhRbjNkQU5kRFJidUR0aUFuc0p3NXEyZUgzZzA4WDJrVHlmaDR5SXNnRGNNU25rbkZVWFdKWEZtMDVwREhVY3F5V3h1Y1Zfd1U4aGszb0JYNHZpTmdURjIwSmVZSW56Q0NwUFV4NlE4WThnQjVTWlNzeG44bHBQXzQ?oc=5"
-    },
-    {
-      "id": "20261105-canada-canada-confirms-10-year-visitor-visa",
-      "date": "2026-11-05",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada confirms 10-year visitor visa fee",
-      "summary": "Canada has confirmed an official fee for its 10-year multiple-entry visitor visa. The specific amount is not stated in the available reporting.",
-      "source": "Legit News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGt6RlNBMUZ2bTZlSzE1MTJqZkJGVzduLVVlam5pSExYSm5zWU9oV1AyLVlSbjY1T1p5eGJiZ3M4UmlPNUFnRzlkeHI4dV9QalVvaGJ5T1dpckNZdTl5VjRMdFZWZ1BYNGViMzRRT3NyOXF0QUNERWM5V0F3ajlTMXZ6alJPZXlxTXNXcWc5Y0d1NWhuMG9pMVJoNDZlVGNL?oc=5"
-    },
-    {
-      "id": "20261104-canada-canada-introduces-new-asylum-rules-w",
-      "date": "2026-11-04",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Rule change",
-      "title": "Canada introduces new asylum rules with 60-day deadline",
-      "summary": "Canada has introduced new asylum rules that set a 60-day deadline for applicants. This represents a change to processing rules for asylum seekers.",
-      "source": "Arbiterz",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVS1raUJYb0lqVVBXTXVNNFUweXNaS2dQdjlGOGZkVlFpaVFjV21mS0p0a3dkWUVCZkw0aFp5MlV5UkszOFlUbUJlRGlqRFVjX21fM3A3ZUJZQ2dubjQ5eS1JMDBhVzVuWUxzdExhb0dMVEN1Z0dyTVlOR0NZT29QMmU4V2lRTzhZTWwwNTYxOEtLWWYxdjFQOHUyamtOeG03MUNJRHFRcw?oc=5"
     }
   ]
 }
