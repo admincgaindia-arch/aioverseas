@@ -1,7 +1,29 @@
 {
-  "checked_at": "2026-12-02T02:15:11.195+05:30",
+  "checked_at": "2026-12-03T02:15:11.547+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261202-canada-canada-increases-immigration-fees-fo",
+      "date": "2026-12-02",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Canada increases immigration fees for work permits and status restoration",
+      "summary": "Canada reported fee increases for work permits and status restoration applications. The change affects Indian workers and students seeking to restore or maintain immigration status.",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHh0dXMyWEtiRW1scndqcVdoeVd4eHVtWUhvSnFJX1RiN3l6bGI0YlBFRDFma04xSHdzMVMxRUdKcS1KY0V5WUY0R1ZEN050eFBSZ1l1NEZnWnU3S1pHdEd6VWtVZUtkcWNnZHBIcGVWSzNkTGd2ZVRlMER3XzFJTHVXcXd3V3AyVXJuTWJOdnpGWE5jMVpMeFRFR0RMcjd0aXJYQzBxWW81Z3VlUGluVTNGYjFpaTFyYXVFd1F4WHNudVFCbHZxd1RYNFJzdlNIdk04Y3NRazJ0N3NxT0xJ0gHkAUFVX3lxTE5VdDBzTk5XS1QtOUJIQVh4OXZDRmlSVVN5cHNockNjc0FxOTF3SFNGbVZUclE1blcxN055NVBtRlhTWVBfQk1ZVVpMdjc3dGY2VjhWc2E1YUZJS01mWG44V3U5VGZESkpOY0t2YjJxOE1tNFl5a1hyamNFOFl5UUQyRTZuaVlUcGVYY0IySWVHQjNOUy01bnhFdGpTbkQ1OGhrNzE4WVVxaTEweE13LWRIb1NEZVNYZldEd0xnSExMY0RDX0xxNGI2MkNYajN4VzlMRWhaR1EwdVhIakpEZHdCRklpNQ?oc=5"
+    },
+    {
+      "id": "20261202-canada-canada-immigration-fee-hike-for-indi",
+      "date": "2026-12-02",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Canada immigration fee hike for Indian students and workers",
+      "summary": "Canada reported higher costs for status restoration affecting Indian students and workers. Fee increases apply to multiple immigration categories effective December 1, 2026.",
+      "source": "Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXBHZjZqR3BUWkY5cUFXQmJTdGNOcFgxRXlmd2gwQzc3ZEI5ZVdVNVN1UVoyV1cwaUpXLTlHZDNoOWdieEhMM05HMHJUWTRRUUxUWkxSdE5nSFdKVVZZd2lOME11ZkJJeHYzVmg3UzZzZHo4cVNxQkJiQ3dGcVFMVnVIVlItM3FScTdFVXpIeTY4MjBiVUdCd003MTVkNHZ0MHpYdmJkVlN5ZGhob1hzdE02NzcxU0RxQkNZSS1VWWFiTVZTbURqcnlFc3c1YjROeE5PUk45QmJUWXBzRW5oSUdPN3VNWlVfdFHSAe8BQVVfeXFMTklEWjdXSDZkSmZ6bC00ZVV3RW8tZFJsMlFEYWJjRTB6d3VLOExCUFpmaUM3Vnh3NDVrQ2o2NGM2Vnh2ZWVZUXNKYmdiMlVya2RraUhMbWNZXzMyM3JnNTVpLVpkalFIRlNHY3pQUk9jeHctUkEzWVhoU3ZKSG5ZNXNBaHY0SVVzM1p0X0hVVzVDcUNfakFzRGxrNlIxQURfc1NjS2VhbklOZTRzWmtUMFNITWRVcWUzdktmVkxGZV9kVDVPdkM5dWlvYTJwc09xcWd6X0JMRWExeWtNekYtc2NRTDhsaW1ISlU1ZXpza0E?oc=5"
+    },
     {
       "id": "20261201-canada-canada-increases-application-fees-fo",
       "date": "2026-12-01",
@@ -9,7 +31,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Canada increases application fees for six immigration categories",
-      "summary": "Canada reported increases to application fees across six immigration categories, effective December 1, 2026. Specific fee amounts were not disclosed in the announcement.",
+      "summary": "Canada reported increases to application fees across six immigration categories, effective December 1, 2026. The change affects multiple visa and permit categories for applicants.",
       "source": "Peoples Gazette Nigeria",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT002QVNaS1ZNWFVva2tHbTJJNjdTTkpuSFZlVThPdkhsTzhGUkc3ZmFiR29uLU1yTEtMTUhzRWdSdmFOZ1Y2VVBvN0FUSGZVNjhxQUlhNExSU0NROGNGZWdYZk5HZDcwM2xCZVRzNVVfMXFpQnhCUDBBRDUyY3V6aW1LSWR3OWZyMVJXMlRsZlpIaTRReEtHYUxPT09tbVdJM2s0TmF1bw?oc=5"
     },
@@ -20,9 +42,20 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australia adds AUD $1,500 onshore charge for student visas",
-      "summary": "Australia reported adding an AUD $1,500 onshore charge for student visa applicants. This new fee applies to candidates already in the country.",
+      "summary": "Australia reported a new AUD $1,500 onshore charge for student visa applicants. The additional fee applies to candidates already in the country seeking visa status changes.",
       "source": "The PIE News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
+    },
+    {
+      "id": "20261130-australia-australia-hikes-onshore-student-visa",
+      "date": "2026-11-30",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia hikes onshore student visa fee to Rs 2.49 lakh",
+      "summary": "Australia reported a significant increase to onshore student visa fees, with Indian applicants facing additional charges. The fee has increased substantially over a two-year period.",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazZibHVrdDZ0X2NzdGVmcXJkanRJNXpKZU9nSldfYWxJWXM0Z0N3aFIyVkROSlhDMHdjMWZWVVFKZ0JNd0I3QWFkUUtlVWQtRTFaYzVSRUx5djhFaWg1Y3NzbXF3Z3RaQlRwd3lER0ZTQmZfbkozRUxYc1pkMWoyS3hXbF9TQWNlbDE4aWtoRU9TWUxfaWkwNGlPX3IyMFJYZXhTWWJ2YlNPU2R3bThDSDFYRXBDZGphZDJ4UGVFV25MQkt5RHhqWnpITlpTcExvXzZTMdIB2gFBVV95cUxQZjJ4dkl3TDFxUXNJTWM3YkQwZzIxSnVGcHFIQmlOQ0RkYU5NRzVJSk11ZjNIc0ZHOUswQ0hrYUZLRy0xenM0T0Fyd1JiWlFzanlHUXNpamdXRl9ubXRocklkWkxCaW5xWnRhcFBoNFhKTmhjNFlBcFhPcEZORHhXQVg3eGk1R0d1RU13RFJoTUQ5RGRwT1RiVHNiOGJzWTl0bFk0dERYVGFPZ2hweFN6ZnZ3TFJPN0d6dkxPR3lST1FFaFlNZTl1S0RGMElNSGozbGlpX0htVkh1dw?oc=5"
     },
     {
       "id": "20261130-canada-six-canada-immigration-fee-increases",
@@ -34,17 +67,6 @@
       "summary": "Six Canadian immigration categories reported fee increases taking effect December 1, 2026. The specific new fee amounts were not detailed in the report.",
       "source": "INC News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1RScVFBVDY4SE1qMk5YYUthNTMydVZlaGRYTlNDdFJZbEs0a0VTb25DYlN6d3FmazZFNnFuSGY4bVdTRmpkTWcxU2JlUldiTldZMTBtTzBnRmZ6LU8wVnNacVUwTkJvYVRhWWM5QUJRZkE1TmJTb0hZS2JmMWFSNQ?oc=5"
-    },
-    {
-      "id": "20261130-australia-australia-hikes-onshore-student-visa",
-      "date": "2026-11-30",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia hikes onshore student visa fee to Rs 2.49 lakh",
-      "summary": "Australia reported raising onshore student visa fees to Rs 2.49 lakh, representing a 463% increase over two years. This directly affects Indian applicants studying in Australia.",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazZibHVrdDZ0X2NzdGVmcXJkanRJNXpKZU9nSldfYWxJWXM0Z0N3aFIyVkROSlhDMHdjMWZWVVFKZ0JNd0I3QWFkUUtlVWQtRTFaYzVSRUx5djhFaWg1Y3NzbXF3Z3RaQlRwd3lER0ZTQmZfbkozRUxYc1pkMWoyS3hXbF9TQWNlbDE4aWtoRU9TWUxfaWkwNGlPX3IyMFJYZXhTWWJ2YlNPU2R3bThDSDFYRXBDZGphZDJ4UGVFV25MQkt5RHhqWnpITlpTcExvXzZTMdIB2gFBVV95cUxQZjJ4dkl3TDFxUXNJTWM3YkQwZzIxSnVGcHFIQmlOQ0RkYU5NRzVJSk11ZjNIc0ZHOUswQ0hrYUZLRy0xenM0T0Fyd1JiWlFzanlHUXNpamdXRl9ubXRocklkWkxCaW5xWnRhcFBoNFhKTmhjNFlBcFhPcEZORHhXQVg3eGk1R0d1RU13RFJoTUQ5RGRwT1RiVHNiOGJzWTl0bFk0dERYVGFPZ2hweFN6ZnZ3TFJPN0d6dkxPR3lST1FFaFlNZTl1S0RGMElNSGozbGlpX0htVkh1dw?oc=5"
     },
     {
       "id": "20261130-australia-australia-raises-onshore-visa-fees-b",
@@ -419,28 +441,6 @@
       "summary": "The UK has published new rules defining which foreigners are eligible for permanent residence after 5 years. This changes settlement eligibility criteria.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajBPTF9yaF9fcjgzckJySjBaMzJyVF9PSXZ0Y3lRNkFLMXpNSWRBaC1ibGxvU3dLMXVKYmVuUEM5bDlYaWxMd0lCTzYzOTU5NFNLRDlKRzQyUGx2RW5WQmY5c2lVWV9QcTZ1ZmJLa0RMMzRGMnV1QXpnSzRPclhuOWhfVlJIY3hNZ2E5MFZ0b3J3QlBzREk5c2VhMA?oc=5"
-    },
-    {
-      "id": "20261108-australia-australia-proposes-four-new-financia",
-      "date": "2026-11-08",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Threshold change",
-      "title": "Australia proposes four new financial requirements for students",
-      "summary": "Australia reported proposing four new financial requirements for international student visa applicants, establishing additional threshold criteria.",
-      "source": "GistReel",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWJvTlAzYnNzWU4yMFg3dFpWVl8wa21tUnZfd1BzLWd6QmVYUTV4UXZwendxR3N3c3FOYUxlR3pQR3F0MW1uVGc3QmdFWVRaZUhnTDAtQzU1YWpMY0tuNWpWVHFjcEdDaWNxU1ZJS3VIMWt1Zzhfb1Ftckxqa2dfX0NsV2JWMG55UEZNalhlb0h0NmxVWHJLRmllMnpVaVplUGtNbk5HdjhycnIxTzZoNlFSMnlXWDJ1aGx2Y1FB?oc=5"
-    },
-    {
-      "id": "20261105-canada-canada-introduces-60-day-deadline-fo",
-      "date": "2026-11-05",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Rule change",
-      "title": "Canada introduces 60-day deadline for refugee claims",
-      "summary": "Canada reported new refugee claim rules requiring applicants to submit applications within 60 days, establishing a specific processing deadline for refugee eligibility.",
-      "source": "Immigration.ca",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVByTFBvT0I0blRlaWVYa2xfT3ZINWFHZFh4S2FoVzhRbjNkQU5kRFJidUR0aUFuc0p3NXEyZUgzZzA4WDJrVHlmaDR5SXNnRGNNU25rbkZVWFdKWEZtMDVwREhVY3F5V3h1Y1Zfd1U4aGszb0JYNHZpTmdURjIwSmVZSW56Q0NwUFV4NlE4WThnQjVTWlNzeG44bHBQXzQ?oc=5"
     }
   ]
 }
