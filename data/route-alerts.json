@@ -1,7 +1,18 @@
 {
-  "checked_at": "2026-12-03T02:15:11.547+05:30",
+  "checked_at": "2026-12-04T02:15:10.737+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261203-australia-australia-adds-aud-1-500-onshore-cha",
+      "date": "2026-12-03",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia adds AUD 1,500 onshore charge for student visas",
+      "summary": "Australia reported adding an AUD 1,500 onshore processing charge for student visas, bringing the total fee to AUD 4,000.",
+      "source": "Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTWlqMFo5SE8yd1liRndveTR3T3dDcGw3ZG5YR0pfNTUxTGw3djYyVUc4QTRyN0pqNUF0eUY0YkxUeFRaamRyR045bE1lZFFUV3k3LTRVeDRZVVNhd2dWcmlGb05XVHY0djA5UVRKMXpMRGI5X1JFdkFDbm5LaGV3TVZxQUx6bXVoVENXQnNTeUNrQkFYTVBoR01fVHk0SzFIaDdZTnFXeFBwQzF1Q29aMjZtaEc3WU05X2dzbGFJRkZKMlhHTTVDWk5wREh1Z3c5UHhuc2U5SlU1MHBVeGhINg?oc=5"
+    },
     {
       "id": "20261202-canada-canada-increases-immigration-fees-fo",
       "date": "2026-12-02",
@@ -9,7 +20,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Canada increases immigration fees for work permits and status restoration",
-      "summary": "Canada reported fee increases for work permits and status restoration applications. The change affects Indian workers and students seeking to restore or maintain immigration status.",
+      "summary": "Canada reported fee increases for work permit applications and status restoration services. Effective date and specific amounts not stated in headline.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHh0dXMyWEtiRW1scndqcVdoeVd4eHVtWUhvSnFJX1RiN3l6bGI0YlBFRDFma04xSHdzMVMxRUdKcS1KY0V5WUY0R1ZEN050eFBSZ1l1NEZnWnU3S1pHdEd6VWtVZUtkcWNnZHBIcGVWSzNkTGd2ZVRlMER3XzFJTHVXcXd3V3AyVXJuTWJOdnpGWE5jMVpMeFRFR0RMcjd0aXJYQzBxWW81Z3VlUGluVTNGYjFpaTFyYXVFd1F4WHNudVFCbHZxd1RYNFJzdlNIdk04Y3NRazJ0N3NxT0xJ0gHkAUFVX3lxTE5VdDBzTk5XS1QtOUJIQVh4OXZDRmlSVVN5cHNockNjc0FxOTF3SFNGbVZUclE1blcxN055NVBtRlhTWVBfQk1ZVVpMdjc3dGY2VjhWc2E1YUZJS01mWG44V3U5VGZESkpOY0t2YjJxOE1tNFl5a1hyamNFOFl5UUQyRTZuaVlUcGVYY0IySWVHQjNOUy01bnhFdGpTbkQ1OGhrNzE4WVVxaTEweE13LWRIb1NEZVNYZldEd0xnSExMY0RDX0xxNGI2MkNYajN4VzlMRWhaR1EwdVhIakpEZHdCRklpNQ?oc=5"
     },
@@ -31,7 +42,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Canada increases application fees for six immigration categories",
-      "summary": "Canada reported increases to application fees across six immigration categories, effective December 1, 2026. The change affects multiple visa and permit categories for applicants.",
+      "summary": "Canada reported fee increases for six immigration categories effective December 1, 2026. Specific amounts were not disclosed in the headline.",
       "source": "Peoples Gazette Nigeria",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT002QVNaS1ZNWFVva2tHbTJJNjdTTkpuSFZlVThPdkhsTzhGUkc3ZmFiR29uLU1yTEtMTUhzRWdSdmFOZ1Y2VVBvN0FUSGZVNjhxQUlhNExSU0NROGNGZWdYZk5HZDcwM2xCZVRzNVVfMXFpQnhCUDBBRDUyY3V6aW1LSWR3OWZyMVJXMlRsZlpIaTRReEtHYUxPT09tbVdJM2s0TmF1bw?oc=5"
     },
@@ -53,7 +64,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australia hikes onshore student visa fee to Rs 2.49 lakh",
-      "summary": "Australia reported a significant increase to onshore student visa fees, with Indian applicants facing additional charges. The fee has increased substantially over a two-year period.",
+      "summary": "Australia reported an increase in onshore student visa fees to Rs 2.49 lakh, representing a 463% rise over two years for Indian applicants.",
       "source": "Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazZibHVrdDZ0X2NzdGVmcXJkanRJNXpKZU9nSldfYWxJWXM0Z0N3aFIyVkROSlhDMHdjMWZWVVFKZ0JNd0I3QWFkUUtlVWQtRTFaYzVSRUx5djhFaWg1Y3NzbXF3Z3RaQlRwd3lER0ZTQmZfbkozRUxYc1pkMWoyS3hXbF9TQWNlbDE4aWtoRU9TWUxfaWkwNGlPX3IyMFJYZXhTWWJ2YlNPU2R3bThDSDFYRXBDZGphZDJ4UGVFV25MQkt5RHhqWnpITlpTcExvXzZTMdIB2gFBVV95cUxQZjJ4dkl3TDFxUXNJTWM3YkQwZzIxSnVGcHFIQmlOQ0RkYU5NRzVJSk11ZjNIc0ZHOUswQ0hrYUZLRy0xenM0T0Fyd1JiWlFzanlHUXNpamdXRl9ubXRocklkWkxCaW5xWnRhcFBoNFhKTmhjNFlBcFhPcEZORHhXQVg3eGk1R0d1RU13RFJoTUQ5RGRwT1RiVHNiOGJzWTl0bFk0dERYVGFPZ2hweFN6ZnZ3TFJPN0d6dkxPR3lST1FFaFlNZTl1S0RGMElNSGozbGlpX0htVkh1dw?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "UK student visa money rules reported to change on November 30, affecting financial threshold requirements for student visa applicants from India.",
       "source": "Telegraph India",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORzJ3aHFPQ0FzZlpla25rNEI2OGcxZUtSQkVta2U3Qm5kZXVGRldqYTZVUEpkd2ZFM2NiSFJkTHcwQ2lWS2MtVmZXNTRfZkVoTVdTZDczSzFqQ0V1cmNFbVJKTHB3UndWT0tzNGdJTjQ3T1AzWG0tTWNhSXVJSFNXRHNRUVFocFMwQ1JsZTFOcTBTQXRlREpOWWZ0dFlBWXRBQjlKemZhRUxtNGMzYzNoVGVWc2pfVlItaGxVZHE1MDQwaHhhV0ZLeWExNXhlRHRReEFncTZ0TmtFVnpnbkpiYTlRVldlaHFreGpobnlIY1HSAfABQVVfeXFMTkcyd2hxT0NBc2ZaZWtuazRCNjhnMWVLUkJFbWtlN0JuZGV1RkZXamE2VVBKZHdmRTNjYkhSZEx3MENpVktjLVZmVzU0X2ZFaE1XU2Q3M0sxakNFdXJjRW1SSkxwd1J3Vk9LczRnSU40N09QM1htLU1jYUl1SUhTV0RzUVFRaHBTMENSbGUxTnEwU0F0ZURKTllmdHRZQVl0QUI5SnpmYUVMbTRjM2MzaFRlVnNqX1ZSLWhsVWRxNTA0MGh4YVdGS3lhMTV4ZUR0UXhBZ3E2dE5rRVZ6Z25KYmE5UVZXZWhxa3hqaG55SGNR?oc=5"
-    },
-    {
-      "id": "20261109-uk-uk-lists-foreigners-eligible-for-per",
-      "date": "2026-11-09",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK lists foreigners eligible for permanent residence in 5 years",
-      "summary": "The UK has published new rules defining which foreigners are eligible for permanent residence after 5 years. This changes settlement eligibility criteria.",
-      "source": "Yen News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajBPTF9yaF9fcjgzckJySjBaMzJyVF9PSXZ0Y3lRNkFLMXpNSWRBaC1ibGxvU3dLMXVKYmVuUEM5bDlYaWxMd0lCTzYzOTU5NFNLRDlKRzQyUGx2RW5WQmY5c2lVWV9QcTZ1ZmJLa0RMMzRGMnV1QXpnSzRPclhuOWhfVlJIY3hNZ2E5MFZ0b3J3QlBzREk5c2VhMA?oc=5"
     }
   ]
 }
