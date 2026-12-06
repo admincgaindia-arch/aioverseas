@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-06T02:15:11.405+05:30",
+  "checked_at": "2026-12-07T02:15:09.869+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261203-canada-ircc-fee-increase-december-2026-for",
+      "id": "20261203-canada-canada-increases-trp-rehabilitation",
       "date": "2026-12-03",
       "country": "Canada",
       "slug": "canada",
       "kind": "Fee change",
-      "title": "IRCC fee increase December 2026 for TRP and IEC",
-      "summary": "Canada reported new fee increases effective December 2026 for Temporary Resident Permits, rehabilitation, and International Mobility Program work permits, affecting Indian applicants seeking temporary status.",
+      "title": "Canada increases TRP, rehabilitation and IEC fees",
+      "summary": "Canada reported new fee increases in December 2026 for Temporary Resident Permits, rehabilitation applications, and International Mobility Program work permits affecting multiple visa categories.",
       "source": "Immigration.ca",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RkNWVWJKSmpibTdkc3NvUTM5QTNLZnFIODNVdGotcnhhNWJXQk81bFh1MDlTLTBlN3BJYk1uU3h5OHNLOExsSXJIWHRNQmxmSWZtd0NBdkIxRnl6ZERmN2dfT2hVZw?oc=5"
     },
     {
-      "id": "20261203-australia-australia-adds-aud-1-500-onshore-stu",
+      "id": "20261203-australia-australia-student-visa-fee-rises-to",
       "date": "2026-12-03",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia adds AUD 1,500 onshore student visa charge",
-      "summary": "Australia reported adding AUD 1,500 onshore charge for student visas, bringing the total fee to AUD 4,000, affecting Indian student applicants in Australia.",
+      "title": "Australia student visa fee rises to AUD 4,000 total",
+      "summary": "Australia reported adding AUD $1,500 onshore charge to student visas, bringing the total fee to AUD 4,000 as of December 2026.",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbWZqSUFhR1NmTll3Sy1wbDV3Z1R2UjRGbERpUVFIamlTWTZTeHZ1Tnkwbm1aRjlHSjVWM1poaEl2OUxKbHhvTjBvMVNkMHpHNThzUzBuWEk1OGx6TkdOeEotOTM0OEYxRWVVekpHR0dEZllFcFNwYzBLY0szTWx0THFlUk5DSXFkSFB6QkxWU3FYVnQ2NXBoeGhzbm5yU0EwX241THdvU3ZpQVdGSFlERE1uNlJfTENwQ0tHdDNvVENPNlpHd0N3cUx6b2ZaZEdIQllBeHVqQ0NJUzkxaEVzdG5CUGxER0EtQ2p3?oc=5"
     },
@@ -58,13 +58,13 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXBHZjZqR3BUWkY5cUFXQmJTdGNOcFgxRXlmd2gwQzc3ZEI5ZVdVNVN1UVoyV1cwaUpXLTlHZDNoOWdieEhMM05HMHJUWTRRUUxUWkxSdE5nSFdKVVZZd2lOME11ZkJJeHYzVmg3UzZzZHo4cVNxQkJiQ3dGcVFMVnVIVlItM3FScTdFVXpIeTY4MjBiVUdCd003MTVkNHZ0MHpYdmJkVlN5ZGhob1hzdE02NzcxU0RxQkNZSS1VWWFiTVZTbURqcnlFc3c1YjROeE5PUk45QmJUWXBzRW5oSUdPN3VNWlVfdFHSAe8BQVVfeXFMTklEWjdXSDZkSmZ6bC00ZVV3RW8tZFJsMlFEYWJjRTB6d3VLOExCUFpmaUM3Vnh3NDVrQ2o2NGM2Vnh2ZWVZUXNKYmdiMlVya2RraUhMbWNZXzMyM3JnNTVpLVpkalFIRlNHY3pQUk9jeHctUkEzWVhoU3ZKSG5ZNXNBaHY0SVVzM1p0X0hVVzVDcUNfakFzRGxrNlIxQURfc1NjS2VhbklOZTRzWmtUMFNITWRVcWUzdktmVkxGZV9kVDVPdkM5dWlvYTJwc09xcWd6X0JMRWExeWtNekYtc2NRTDhsaW1ISlU1ZXpza0E?oc=5"
     },
     {
-      "id": "20261201-australia-australia-adds-aud-1-500-onshore-stu",
+      "id": "20261201-australia-australia-adds-aud-1-500-onshore-cha",
       "date": "2026-12-01",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia adds AUD 1,500 onshore student visa charge",
-      "summary": "Australia reported a new AUD 1,500 onshore processing charge for student visa applicants, directly affecting Indian students applying from within Australia.",
+      "title": "Australia adds AUD $1,500 onshore charge for student visas",
+      "summary": "Australia reported a new AUD $1,500 onshore processing charge for student visa applicants, effective December 2026, increasing total student visa costs.",
       "source": "The PIE News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
     },
