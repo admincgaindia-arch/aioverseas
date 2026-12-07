@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T02:15:09.869+05:30",
+  "checked_at": "2026-12-08T02:15:11.092+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -9,7 +9,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Canada increases TRP, rehabilitation and IEC fees",
-      "summary": "Canada reported new fee increases in December 2026 for Temporary Resident Permits, rehabilitation applications, and International Mobility Program work permits affecting multiple visa categories.",
+      "summary": "Canada reported fee increases in December 2026 for Temporary Resident Permits, rehabilitation applications, and International Mobility Program work permits, affecting Indian applicants seeking these immigration pathways.",
       "source": "Immigration.ca",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RkNWVWJKSmpibTdkc3NvUTM5QTNLZnFIODNVdGotcnhhNWJXQk81bFh1MDlTLTBlN3BJYk1uU3h5OHNLOExsSXJIWHRNQmxmSWZtd0NBdkIxRnl6ZERmN2dfT2hVZw?oc=5"
     },
@@ -20,7 +20,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australia student visa fee rises to AUD 4,000 total",
-      "summary": "Australia reported adding AUD $1,500 onshore charge to student visas, bringing the total fee to AUD 4,000 as of December 2026.",
+      "summary": "Australia reported adding AUD $1,500 onshore charge to student visas, bringing the total fee to AUD $4,000. This affects Indian applicants processing applications while onshore.",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbWZqSUFhR1NmTll3Sy1wbDV3Z1R2UjRGbERpUVFIamlTWTZTeHZ1Tnkwbm1aRjlHSjVWM1poaEl2OUxKbHhvTjBvMVNkMHpHNThzUzBuWEk1OGx6TkdOeEotOTM0OEYxRWVVekpHR0dEZllFcFNwYzBLY0szTWx0THFlUk5DSXFkSFB6QkxWU3FYVnQ2NXBoeGhzbm5yU0EwX241THdvU3ZpQVdGSFlERE1uNlJfTENwQ0tHdDNvVENPNlpHd0N3cUx6b2ZaZEdIQllBeHVqQ0NJUzkxaEVzdG5CUGxER0EtQ2p3?oc=5"
     },
@@ -64,7 +64,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australia adds AUD $1,500 onshore charge for student visas",
-      "summary": "Australia reported a new AUD $1,500 onshore processing charge for student visa applicants, effective December 2026, increasing total student visa costs.",
+      "summary": "Australia reported introduction of an additional AUD $1,500 onshore processing charge for student visa applicants, increasing total costs for Indian students applying from within Australia.",
       "source": "The PIE News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
     },
