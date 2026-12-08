@@ -1,7 +1,40 @@
 {
-  "checked_at": "2026-12-08T02:15:11.092+05:30",
+  "checked_at": "2026-12-09T02:15:10.532+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261205-australia-australia-visitor-visa-no-further-st",
+      "date": "2026-12-05",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Rule change",
+      "title": "Australia Visitor Visa No Further Stay Rule from 28 November",
+      "summary": "Australia reported implementing a no further stay rule for visitor visas effective 28 November 2026, restricting applicants' ability to extend their stay.",
+      "source": "UrduPoint",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVNpcGs1UXZpczlZdVZxSjg3bEpZcTlBNGhia3RMNTJ6WFRsMTdFQ0V1VkdNXzNWYWtSY1FPZnFOOXgtclhQaERQMUxEWU42UlYyMnRwX1M0WlBXcTJRc3R5SXNadDkySDI3S2U5NDdYZDM1Y3M0VGV3em5GVWxXR2NmQVFnYWRJdWliMm9rdEZhbEtUQWdjUTZiRkRPTEdaYmpsSEpsUEFQQQ?oc=5"
+    },
+    {
+      "id": "20261203-australia-australia-adds-aud-1-500-onshore-cha",
+      "date": "2026-12-03",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia adds AUD 1,500 onshore charge for student visas",
+      "summary": "Australia reported adding an AUD 1,500 onshore charge for student visas, bringing the total fee to AUD 4,000 for this visa category.",
+      "source": "Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbWZqSUFhR1NmTll3Sy1wbDV3Z1R2UjRGbERpUVFIamlTWTZTeHZ1Tnkwbm1aRjlHSjVWM1poaEl2OUxKbHhvTjBvMVNkMHpHNThzUzBuWEk1OGx6TkdOeEotOTM0OEYxRWVVekpHR0dEZllFcFNwYzBLY0szTWx0THFlUk5DSXFkSFB6QkxWU3FYVnQ2NXBoeGhzbm5yU0EwX241THdvU3ZpQVdGSFlERE1uNlJfTENwQ0tHdDNvVENPNlpHd0N3cUx6b2ZaZEdIQllBeHVqQ0NJUzkxaEVzdG5CUGxER0EtQ2p3?oc=5"
+    },
+    {
+      "id": "20261203-uk-uk-plans-to-hike-skilled-worker-sala",
+      "date": "2026-12-03",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Threshold change",
+      "title": "UK plans to hike skilled worker salary threshold",
+      "summary": "UK reported plans to increase the salary threshold for skilled worker visas. The specific new threshold amount was not disclosed in available reporting.",
+      "source": "Guido Fawkes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR3czUEVtQU5pdVNjZEwxanRCQ3o4YlNrVFVrdmRHbXNPazJIdk9TM3VyZWNZT29ZNHFibF83OXdZRVp2Ym84Q3YzUFRvWmZ1RHdaV2tINjNvNzdmaUQ1Q2FuZ3RqSEY2RF9RMkE3Z3QzU1Y2Y3BXY3Zock5KZnNJc3Zlel9UZlV5LS1tbkg2QndYN2lqaTZ1cXhMaWk5V3ZuMURIcEx4anVmV2h2VzZSQU5xMzQ2VTk5emphWGxB?oc=5"
+    },
     {
       "id": "20261203-canada-canada-increases-trp-rehabilitation",
       "date": "2026-12-03",
@@ -12,17 +45,6 @@
       "summary": "Canada reported fee increases in December 2026 for Temporary Resident Permits, rehabilitation applications, and International Mobility Program work permits, affecting Indian applicants seeking these immigration pathways.",
       "source": "Immigration.ca",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RkNWVWJKSmpibTdkc3NvUTM5QTNLZnFIODNVdGotcnhhNWJXQk81bFh1MDlTLTBlN3BJYk1uU3h5OHNLOExsSXJIWHRNQmxmSWZtd0NBdkIxRnl6ZERmN2dfT2hVZw?oc=5"
-    },
-    {
-      "id": "20261203-australia-australia-student-visa-fee-rises-to",
-      "date": "2026-12-03",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia student visa fee rises to AUD 4,000 total",
-      "summary": "Australia reported adding AUD $1,500 onshore charge to student visas, bringing the total fee to AUD $4,000. This affects Indian applicants processing applications while onshore.",
-      "source": "Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbWZqSUFhR1NmTll3Sy1wbDV3Z1R2UjRGbERpUVFIamlTWTZTeHZ1Tnkwbm1aRjlHSjVWM1poaEl2OUxKbHhvTjBvMVNkMHpHNThzUzBuWEk1OGx6TkdOeEotOTM0OEYxRWVVekpHR0dEZllFcFNwYzBLY0szTWx0THFlUk5DSXFkSFB6QkxWU3FYVnQ2NXBoeGhzbm5yU0EwX241THdvU3ZpQVdGSFlERE1uNlJfTENwQ0tHdDNvVENPNlpHd0N3cUx6b2ZaZEdIQllBeHVqQ0NJUzkxaEVzdG5CUGxER0EtQ2p3?oc=5"
     },
     {
       "id": "20261203-australia-australia-adds-aud-1-500-onshore-cha",
@@ -36,13 +58,13 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTWlqMFo5SE8yd1liRndveTR3T3dDcGw3ZG5YR0pfNTUxTGw3djYyVUc4QTRyN0pqNUF0eUY0YkxUeFRaamRyR045bE1lZFFUV3k3LTRVeDRZVVNhd2dWcmlGb05XVHY0djA5UVRKMXpMRGI5X1JFdkFDbm5LaGV3TVZxQUx6bXVoVENXQnNTeUNrQkFYTVBoR01fVHk0SzFIaDdZTnFXeFBwQzF1Q29aMjZtaEc3WU05X2dzbGFJRkZKMlhHTTVDWk5wREh1Z3c5UHhuc2U5SlU1MHBVeGhINg?oc=5"
     },
     {
-      "id": "20261202-canada-canada-increases-work-permit-and-sta",
+      "id": "20261202-canada-canada-increases-immigration-fees-fo",
       "date": "2026-12-02",
       "country": "Canada",
       "slug": "canada",
       "kind": "Fee change",
-      "title": "Canada increases work permit and status restoration fees",
-      "summary": "Canada reported fee increases for work permits and status restoration applications. The Economic Times reported the change affects Indian workers and those restoring immigration status.",
+      "title": "Canada increases immigration fees for work permits",
+      "summary": "Canada reported an increase in immigration fees for work permits and status restoration. The specific amounts were not disclosed in available reporting.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHh0dXMyWEtiRW1scndqcVdoeVd4eHVtWUhvSnFJX1RiN3l6bGI0YlBFRDFma04xSHdzMVMxRUdKcS1KY0V5WUY0R1ZEN050eFBSZ1l1NEZnWnU3S1pHdEd6VWtVZUtkcWNnZHBIcGVWSzNkTGd2ZVRlMER3XzFJTHVXcXd3V3AyVXJuTWJOdnpGWE5jMVpMeFRFR0RMcjd0aXJYQzBxWW81Z3VlUGluVTNGYjFpaTFyYXVFd1F4WHNudVFCbHZxd1RYNFJzdlNIdk04Y3NRazJ0N3NxT0xJ0gHkAUFVX3lxTE5VdDBzTk5XS1QtOUJIQVh4OXZDRmlSVVN5cHNockNjc0FxOTF3SFNGbVZUclE1blcxN055NVBtRlhTWVBfQk1ZVVpMdjc3dGY2VjhWc2E1YUZJS01mWG44V3U5VGZESkpOY0t2YjJxOE1tNFl5a1hyamNFOFl5UUQyRTZuaVlUcGVYY0IySWVHQjNOUy01bnhFdGpTbkQ1OGhrNzE4WVVxaTEweE13LWRIb1NEZVNYZldEd0xnSExMY0RDX0xxNGI2MkNYajN4VzlMRWhaR1EwdVhIakpEZHdCRklpNQ?oc=5"
     },
@@ -419,28 +441,6 @@
       "summary": "Canada reported it has doubled the permit duration for low-wage foreign workers from 1 to 2 years, affecting eligibility and work authorization timelines for affected applicants.",
       "source": "Y-Axis Overseas Careers",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1ZFSU5kLTl5LTFJa1BNUWNmdkQwODV1RHJpMTZyUHk1RXFaS0lUMXV0TU9YRnQtSGJrbTJHWXpVV2RZZzBTelFTRm9SMXdKVmd1TFNGZUdfaF8yRzhKbVU5SkpHczZCN1Bxa2NVY1NUSXdjMml4UDdlNlBEelUxUWwtMWUyUW1P?oc=5"
-    },
-    {
-      "id": "20261110-uk-uk-student-visa-financial-requiremen",
-      "date": "2026-11-10",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Threshold change",
-      "title": "UK student visa financial requirement changes November 30",
-      "summary": "UK reported changes to the financial threshold requirement for student visas effective November 30, affecting eligibility for Indian student applicants.",
-      "source": "Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSTRpdGNRelQtdEptQmUwZlNMNFVSQ3hITzF3czh5emRUSmlXXzN6MUZqcDltdmZvSVBBT3czSng5dHBfQ29DUTBtVW5FRkpkUVcyWjhzZWQyNHl6YzV1VFpOakd3R2dQRTd3NmdpbHNxSUltMTRvX2VvNGlzVDdJVElNVFR0TlJnYkhOXzNLZVlFa2Vrd2xQeG8yQVRxUDdMbzNXamRzakdvZWRlODlCdGdGcTZvNTd0SnVCNFdXTzdrTGw2NEIzak40VzdST2NqcjBHdlkzWjA2OVZQWWFCYnE2RzFUaG1VWVI00gHwAUFVX3lxTE5HMndocU9DQXNmWmVrbms0QjY4ZzFlS1JCRW1rZTdCbmRldUZGV2phNlVQSmR3ZkUzY2JIUmRMdzBDaVZLYy1WZlc1NF9mRWhNV1NkNzNLMWpDRXVyY0VtUkpMcHdSd1ZPS3M0Z0lONDdPUDNYbS1NY2FJdUlIU1dEc1FRUWhwUzBDUmxlMU5xMFNBdGVESk5ZZnR0WUFZdEFCOUp6ZmFFTG00YzNjM2hUZVZzal9WUi1obFVkcTUwNDBoeGFXRkt5YTE1eGVEdFF4QWdxNnROa0VWemduSmJhOVFWV2VocWt4amhueUhjUQ?oc=5"
-    },
-    {
-      "id": "20261110-new-zealand-new-zealand-visitor-visa-online-rule",
-      "date": "2026-11-10",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Rule change",
-      "title": "New Zealand visitor visa online rules 2026",
-      "summary": "New Zealand reported new online rules for visitor visas in 2026, changing application and processing procedures for visitor visa applicants.",
-      "source": "Y-Axis Overseas Careers",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeE83eERTSjF6RUt2WDlpcGhZX2JYeUFlQXp2dXA5T19PRHB1S0RnZENuMTRwM3I1VGJ3aVRVakFDakJFekFFX0VvYmZ4cnM5c3hDOVkwVjBaUmVXZmRUQVVpMkZyOVd6X2xkNGxKZWMxNlVVdHNLYWFMXzVSZzhGbUx5eTc0M3dpdXJ5alhFSFhuRHhaN1hTX3lFOUF6ZDBZU1p4eU1FTTNJTkJ1ZmI0MWFlTGtzLUQxQTVnaGd5REcxcXV4aFRV?oc=5"
     }
   ]
 }
