@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T02:15:10.532+05:30",
+  "checked_at": "2026-12-10T02:15:09.369+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -14,13 +14,24 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVNpcGs1UXZpczlZdVZxSjg3bEpZcTlBNGhia3RMNTJ6WFRsMTdFQ0V1VkdNXzNWYWtSY1FPZnFOOXgtclhQaERQMUxEWU42UlYyMnRwX1M0WlBXcTJRc3R5SXNadDkySDI3S2U5NDdYZDM1Y3M0VGV3em5GVWxXR2NmQVFnYWRJdWliMm9rdEZhbEtUQWdjUTZiRkRPTEdaYmpsSEpsUEFQQQ?oc=5"
     },
     {
+      "id": "20261203-canada-ircc-increases-trp-rehabilitation-an",
+      "date": "2026-12-03",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "IRCC increases TRP, rehabilitation and IEC fees",
+      "summary": "Canada's immigration authority reported fee increases for Temporary Resident Permit, rehabilitation, and Immigration Examination Certificate applications effective December 2026.",
+      "source": "Immigration.ca",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RkNWVWJKSmpibTdkc3NvUTM5QTNLZnFIODNVdGotcnhhNWJXQk81bFh1MDlTLTBlN3BJYk1uU3h5OHNLOExsSXJIWHRNQmxmSWZtd0NBdkIxRnl6ZERmN2dfT2hVZw?oc=5"
+    },
+    {
       "id": "20261203-australia-australia-adds-aud-1-500-onshore-cha",
       "date": "2026-12-03",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australia adds AUD 1,500 onshore charge for student visas",
-      "summary": "Australia reported adding an AUD 1,500 onshore charge for student visas, bringing the total fee to AUD 4,000 for this visa category.",
+      "summary": "Australia reported adding an AUD 1,500 onshore processing charge for student visa applications, bringing the total fee to AUD 4,000.",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbWZqSUFhR1NmTll3Sy1wbDV3Z1R2UjRGbERpUVFIamlTWTZTeHZ1Tnkwbm1aRjlHSjVWM1poaEl2OUxKbHhvTjBvMVNkMHpHNThzUzBuWEk1OGx6TkdOeEotOTM0OEYxRWVVekpHR0dEZllFcFNwYzBLY0szTWx0THFlUk5DSXFkSFB6QkxWU3FYVnQ2NXBoeGhzbm5yU0EwX241THdvU3ZpQVdGSFlERE1uNlJfTENwQ0tHdDNvVENPNlpHd0N3cUx6b2ZaZEdIQllBeHVqQ0NJUzkxaEVzdG5CUGxER0EtQ2p3?oc=5"
     },
@@ -34,17 +45,6 @@
       "summary": "UK reported plans to increase the salary threshold for skilled worker visas. The specific new threshold amount was not disclosed in available reporting.",
       "source": "Guido Fawkes",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR3czUEVtQU5pdVNjZEwxanRCQ3o4YlNrVFVrdmRHbXNPazJIdk9TM3VyZWNZT29ZNHFibF83OXdZRVp2Ym84Q3YzUFRvWmZ1RHdaV2tINjNvNzdmaUQ1Q2FuZ3RqSEY2RF9RMkE3Z3QzU1Y2Y3BXY3Zock5KZnNJc3Zlel9UZlV5LS1tbkg2QndYN2lqaTZ1cXhMaWk5V3ZuMURIcEx4anVmV2h2VzZSQU5xMzQ2VTk5emphWGxB?oc=5"
-    },
-    {
-      "id": "20261203-canada-canada-increases-trp-rehabilitation",
-      "date": "2026-12-03",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada increases TRP, rehabilitation and IEC fees",
-      "summary": "Canada reported fee increases in December 2026 for Temporary Resident Permits, rehabilitation applications, and International Mobility Program work permits, affecting Indian applicants seeking these immigration pathways.",
-      "source": "Immigration.ca",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RkNWVWJKSmpibTdkc3NvUTM5QTNLZnFIODNVdGotcnhhNWJXQk81bFh1MDlTLTBlN3BJYk1uU3h5OHNLOExsSXJIWHRNQmxmSWZtd0NBdkIxRnl6ZERmN2dfT2hVZw?oc=5"
     },
     {
       "id": "20261203-australia-australia-adds-aud-1-500-onshore-cha",
