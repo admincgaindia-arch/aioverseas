@@ -1,17 +1,105 @@
 {
-  "checked_at": "2026-12-10T02:15:09.369+05:30",
+  "checked_at": "2026-12-11T02:15:14.543+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261210-uk-uk-removes-32-occupations-from-visa",
+      "date": "2026-12-10",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK removes 32 occupations from visa sponsorship list",
+      "summary": "The UK reported striking 32 jobs from its visa sponsorship list effective January, restricting which occupations employers can sponsor foreign workers for.",
+      "source": "3News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fbTViVGJFWFFXS21meHppUHRaemJoelA2bHhSci0zaE9UX3RrUzJKaEIxNG5nektZNUhETEdZOUZuT1VCRXhZRFR2YVMwelV4YmxOWjEzdkdUQjQzTlE0YTNDS1NmM3RISE1FX18teU04OVhTYmNF?oc=5"
+    },
+    {
+      "id": "20261210-uk-uk-raises-skilled-worker-visa-settle",
+      "date": "2026-12-10",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Threshold change",
+      "title": "UK raises skilled worker visa settlement wait to 10 years",
+      "summary": "The UK reported increasing the settlement waiting period for Skilled Worker visa holders to 10 years, extending the timeline to permanent residence.",
+      "source": "Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
+    },
+    {
+      "id": "20261210-usa-us-proposes-raising-h-1b-visa-mandat",
+      "date": "2026-12-10",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Threshold change",
+      "title": "US proposes raising H-1B visa mandatory salary requirements",
+      "summary": "The US Department of Labour reported proposing to increase mandated salaries for H-1B visa workers by tens of thousands of dollars, raising the threshold.",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTUxsVGFUMEVtNHotOGRlTHJVYmFQUk1PZ0ZoeWtVMTVrM214elQ2bGdDTFNVUkM3RUVwcGN5YVpZR0pvemhMQUxENVBGMzUwbHI0SUlhVk5Rb1NEcDZQTDlNV2RZVzhPeHlvWkh4QXBPdFNrd1RXYVdmWFBqbThhTldkQ3loU1IyT1IxZkIyRGJSTS1SNDBBTmMxcGtfQU5ZcVRGQTRnMDhsWVE4M0x5SWVRdzZMQ212M0JXakxKTWZqd1hDUVpPNEJEZ2gyUFluanBvSWQyQjNWMEY0MFZFRlVZaFlKMDNLZWJfVHFjR0w0SFlabElZaE9sblpwSnJUVV9BaXp4R1ZDSWZ6T2NuSU9nWk9DWUVjQnJaWko2enpsc3N0MUVaLU54MS0wSGlLVHAzVzhWc0x0YmlRWW5TOEk0eS1aZFJMMGNOTW5HVDltZTdIdUIwUUhmWdIB4AJBVV95cUxPTm1qVlpTamNBU0RxWk5FZ29DS1FmUUlpS0d2eXJ4WTlicV9HSVlzcUp0RVdFRllQaW0yQW8zODctZ0poOVZrMjQtbS1oU0tUUzR2VUxzREgyZHFkeWNZbWN5WERZelpRUUZOcWxnektSemphaUpEeExmanFUX0Y2WjNHWmNaQ0V5cFY2alhMSmZKUnUyWHU0ck9YSnVjamVpcnFfTHJLMFF2VXZTMDR0aTdtZlRoeVpBLXFYTTZiVjdWV3pMTmxSbUkzaVhOOWpodVppcUJIOG03ZjJTTmJsTkdsWDh3SEUtOWhQempoWkM1QVNuak5RdzRaM3BPQ3B2bnk2TVBSbVp3d3Izby05SUM5MGZDaVFSNUtTLWJBMTU1SlNMNnlaMzZfeXVGU3I5Mi1GX2x4U3dmdEFndlpXYWNVaGpWWUpuZmYyd2ZBRGs3NERGb2k2UU53TkJvc1Ji?oc=5"
+    },
+    {
+      "id": "20261208-canada-canada-raises-immigration-fees-for-w",
+      "date": "2026-12-08",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Canada raises immigration fees for work permits and status",
+      "summary": "Canada reported raising immigration fees for work permits and status restoration applications. A full list of affected categories and new fee amounts was provided.",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWc1ZDNDX1ZMWGpka1lHaEdCLTVxUGVXYzlucjNUb1d0SFltWkxQN2hsVTBPZkJ5RWVHMnZDMDVMYXByM2lTOEp5U1hBMTA1bmxjZU5FYmRRVUUyTzJHLWh3Vmx4Uk9oYmdTTk1lU21MWDNrSTE4UlAwN3plU1JzMThYMUw0OFM1TThlZkVOU3liNE42YmdGdV9TMVE5NDRzanRCd2ZmMlhzNFFR?oc=5"
+    },
+    {
+      "id": "20261207-canada-canada-exempts-four-student-categori",
+      "date": "2026-12-07",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Rule change",
+      "title": "Canada exempts four student categories from 2027 permit requirement",
+      "summary": "Canada reported exempting four categories of foreign students from a new study permit requirement effective 2027, narrowing the scope of the new mandate.",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3djRElHWERMMEMxRy1IeS0tT0pNTXA2TndtM1JxRzVzUWJsdTEwN2RYTnNfdEpOX08yT1RKQ0xNTmNDWGJKY3F0N1dqZUtxaG13anFTVU5VVXJlOWg5Sk1iakxuRUVmQkdBdUpWTWxYZ01WLV9QQ3o0NFdMWGNLNmxRMmhPMWVTY1BySmhoZnRXclBjRE05REhiS0M0aWRuRTk1N3JsV1NlaTFxMkdJ?oc=5"
+    },
     {
       "id": "20261205-australia-australia-visitor-visa-no-further-st",
       "date": "2026-12-05",
       "country": "Australia",
       "slug": "australia",
       "kind": "Rule change",
-      "title": "Australia Visitor Visa No Further Stay Rule from 28 November",
-      "summary": "Australia reported implementing a no further stay rule for visitor visas effective 28 November 2026, restricting applicants' ability to extend their stay.",
+      "title": "Australia visitor visa no further stay rule from November 28",
+      "summary": "Australia reported implementing a no further stay rule for visitor visas effective November 28, 2026, restricting visa extension options for visitors.",
       "source": "UrduPoint",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVNpcGs1UXZpczlZdVZxSjg3bEpZcTlBNGhia3RMNTJ6WFRsMTdFQ0V1VkdNXzNWYWtSY1FPZnFOOXgtclhQaERQMUxEWU42UlYyMnRwX1M0WlBXcTJRc3R5SXNadDkySDI3S2U5NDdYZDM1Y3M0VGV3em5GVWxXR2NmQVFnYWRJdWliMm9rdEZhbEtUQWdjUTZiRkRPTEdaYmpsSEpsUEFQQQ?oc=5"
+    },
+    {
+      "id": "20261204-canada-canada-increases-immigration-fees-fo",
+      "date": "2026-12-04",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Canada increases immigration fees for workers and students",
+      "summary": "Canada reported raising immigration fees for foreign workers, students, and visitors. Specific amounts and affected visa categories were detailed in the announcement.",
+      "source": "Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFhGR3JoSjFNc2ZiQ2daSm9DLWtvLVNmU0VZSFN3OGNBaUhDeGNqNXB4UHowYUhBSVo1bFJuckxEX0ZBaHRWX09wdVJJdl9MLTNzMXZ0eFdMdFhfb2RCQXVaYVVQZTV0Mm5NRm1Jc252V2Z5WkNienl6OWhLcnlMcWdIejFnd3BSRW5SdmlQVjFtU1QwcDVYTUF5b29NQU85cUJQStIBsgFBVV95cUxNOXZVeEFQQXdwck1xR0U4T094VllfSUpRblNkNEpRYXNCUU5nTUNvY09WX2VxaWxfejB1OXZ5TVJRMW1ldDdfWVRYVWR0ekFXdWRKd05KZ05qajdVcUZjT1hkZ05TczF1WTdZMzgzeWZRUXgwVE9BYWt3bGg2MjBod3E3YWVzQjZaTTVkRVdRb1hjRmV5d2M1Rk5zVGdicWpKWTlSUnZDZGNnUUVDelhwemJn?oc=5"
+    },
+    {
+      "id": "20261204-canada-canada-raises-fees-for-foreign-worke",
+      "date": "2026-12-04",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Canada raises fees for foreign workers and status restoration",
+      "summary": "Canada reported increasing fees for foreign workers and those restoring immigration status. The changes apply to work permit and status restoration applications.",
+      "source": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQVNsZUp6SllzNEZTLVpNRzF0enQyelA0SEdNcTVkWHVWZWNsTlhNVWdlcjhIMmdVZHMyWmZONHlxem1CQW4xc1dzTF8ya2NEeFNIQ1B3Ny1WVjhDWUxmdU5nUjF3dDNlNjdIU1N0TkowajZzRldvaEtDalBabzBOTXh2Smo1dWxGTFVrUFlHbWk0dnBST244b0lCSmVMM3ZfekVYYk1SUDd5YjNYeVFWN2p4ZFhZMFpBcjJQTkI4UVZSSkRyZUZ2WFJtNzhac3NWXzBYZ3pn0gHbAUFVX3lxTE02eG5IbjJhcWxjSmp1RkFaNnRwYmFsOTIzUllMVS0xZFdrTWUzZ1p4MkFXYnRFY1lmemVGRmRCa1VMYm55Q2JPbGdFdDJKQ3UxUklNNDFWTlI4cDBXV3J2aFRJb0ctU0ptTmIwcEFnRVZGakxIMmVUelZvOUo4QzVhdWdRczhfb2M5VDdraHYwQm5BUm9BWXljTE80bVBWM0xINncycGhiS29RclNLNjh5Ymd6OEFrSEZaTVpNMGM2ZnZodk9pLTh1WHhuUlVRUTlmSXVvOVdxSXh5RQ?oc=5"
+    },
+    {
+      "id": "20261204-australia-australia-adds-extra-charge-for-one",
+      "date": "2026-12-04",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia adds extra charge for one visa category",
+      "summary": "Australia reported introducing an additional charge for one category of visa applications, increasing the cost for affected applicants.",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVUQUhEVDJZY2V6Sy1UVGd6eVJId0VXS09NN28tVnk1ZEZHV3hoSmNOLWp3NUc3bE55RThwSExEYVlmUFlyYWxpUVVmRU9hWDlJMXFReGdHeTVVU3VMRVpNR09uLVZyaUhMbExFWHVKUU84d2JqcEQzNjNuX2NGYkhoMm9Zanc3RmZtWVBvRXRFVmxCWEJF?oc=5"
     },
     {
       "id": "20261203-canada-ircc-increases-trp-rehabilitation-an",
@@ -353,94 +441,6 @@
       "summary": "New Zealand has introduced a new six-month graduate work visa with specific eligibility rules. This creates a new pathway for Indian graduates seeking post-study work rights.",
       "source": "Livemint",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM2U0WHU4VUh5Ui1kc1ZoQy1IUWZHU1M4UWM1MG1wcE9uc1c0SzgybW5IdUwwcFAyYjQxRW5mWWVwTmgwSE1KYmkwdGVwWDNfY1NCdW95MVJVTnBaMUYybDdkanhEcHFQRUdENU1ZbkNqUXk4RkJra0x0MDZHbFRjUlNmSUt4VUZYanY2bjZHb0RqUTdwdlJXeUxFTXdhV2ptd1BtTUVYckI4VnlHZGRESDFiYXhxTjRsTUlHdU5YVmhiVl9hTVplNmxHbFY5QURFOVNRc2ZiaktlbzF1MVl5SUtBYlNuQTY5aTVkUGgxY0hoZ01VamtRZnlqYnnSAYICQVVfeXFMTjlfUGV0YldFSnFyWEJfdmdxcmVVNXBHYktIdDNEenpBdW5KejVvYWNjNnZic1FKMDlfQlQ4azRMT3M5UUZ6emdwMzhKTExlQVZlZlRCaGlFRXpyN1BYdlE1UGkydHNoTkhSaHFrTERBRXhZb1NlT2FFU3E1MFhsQmdYbWpRaDQxTFFTamJZd24wR1JCRmVSNGwwb0FiTEk1WjVaOTlaU1FyOHdsQi1CUjItenNiT0NOX0dNZ3hFd3JZMkVWVFl4UGZJVjA0MjB3OXZNUmZ5X2RoOGJwSnNkUGZkOUV3eFFpWWlRWmhRMkFpaEVHV0U2OWxIbldLR0FLSE9n?oc=5"
-    },
-    {
-      "id": "20261116-usa-us-proposes-uscis-rule-change-affect",
-      "date": "2026-11-16",
-      "country": "United States",
-      "slug": "usa",
-      "kind": "Rule change",
-      "title": "US proposes USCIS rule change affecting H-1B visa extensions",
-      "summary": "US government reported proposing a rule change in USCIS regulations that would affect H-1B visa extension processing for all applicants.",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPSzl2eUExNlQwVG90akVabFJJSTJzQTJHMDNfR1hIYUdpQ1poZVFsWDhhMDE0OU1XS3FKd2kzMl9XMkRCdmtzYkF0Z3o0UnpaSXB2NDZsRlAtUVowMXdxOFhzUXBVV3lZd2RHdjlSRVBOcVlhdFBSMjFTd0NKVGV5bjRMdXpXQ3l0U3ZNcVNONDRhaXlTakdudmNSZ3hfSjgwYlRBb0JBb1hxYnlkQTRTYXhVdXhmdjh2dlgxSHI2QmNVeTNpT3FRdVhTTkRha1Y2THoyVEFKUXdmNkhjaFE1Z1dIcTgwaldOaUJWUUdSdGIyV1paWTRQTmd3aV9ZOTN6M2pNQnZIUmFlSnowcmt3LUg1Sjk3VzdEQzZteXM0VEkwQXFkTWlmb2FVLXlkdDFLeUlQT3lpVEJ6aUJkajFCWFQ3eERFejhrN193NjdDVdIB1AJBVV95cUxQQzdWeEg3cktTd05mcW5NOGxqVmVVbGZSRVlBN2p2aUx1Z0NLUjFRcDhacVpBanVJNzV6aU1tWmFrTVhyS0RBcThPTFczU2xadFcxdHRsZXBYWWVtN1lXSGwxQXZDVGF6Ri0wV2dLXzBpekpkOHA0OWhkQVZTWVhnVnJCMUVXd2d0MTVYYWViT1dVMmYtcHJhZ1VudzhWS0hoNzJVTTNkNTE0V0szRHVjRXQySHMyRkNfMU02LTBmUUJiNk80QVVBbU5BU3hUdUZnSEdfN2xUWkxuN2lPSFM2Tjc4bEFSa0h2aVJWYTZHSnBDU0I3SkZ0RXMzS2U5QlR5OEtPaTlZSExfd1pMMm90TlhRajZHWjJ2RWZCTkh2bWhDalpCUXBmbVRCWU9zYVBrU0pOUHNBc0xKaDNNQWNaOUlzRm5qekVVSm9RRWlQYWNNa2Jt?oc=5"
-    },
-    {
-      "id": "20261116-australia-australia-changes-family-inclusion-r",
-      "date": "2026-11-16",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia changes family inclusion rules for graduate visa",
-      "summary": "Australia has changed eligibility rules for including family members on graduate visas. This rule change affects Indian graduate visa holders seeking to bring dependents to Australia.",
-      "source": "Yen News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDd2R05TcmlUQ09JaE9zYzlaOFdXcGJST0ZwZVc0ZGNQazhMRUdjYmxfa0IyTjdhOTdjbmcxV21sT3RtTzlMUkhMRTNGNTVod2h6RWxVRXZoalZBNEsyTDZrWGJkUV90V2V2cjh2NEFpRVNTcnkyY3JXQUpjMUpRYlZha1hxVDR2SGNENG5pbGRSUVR2RWtXR3RJcF9HVGp3eWxpMjMya1laYzQ?oc=5"
-    },
-    {
-      "id": "20261116-new-zealand-new-zealand-extends-graduate-visa-fo",
-      "date": "2026-11-16",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Timeline change",
-      "title": "New Zealand extends graduate visa for PhD holders to four years",
-      "summary": "New Zealand reported new graduate visa rules including a four-year work option for Indian PhD holders and six-month options for other graduates.",
-      "source": "EdexLive",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaGZPUjdRUHZfT2ZLUGlDdDZaV0szVFg3RklrbU84ZWFYcGlKSGQxbXJhYnpScXk2WkJXWEh5Nl82QzRzUHI4WGc1enZSM1BrOUt5UUVWWVVjT1FiUUdwVDdEU3NLejFwSFl6UTIyRHBJVE9yRG1mTEc1VENkOV9rbGNVNXNUblhrTkU0WUdoTlQ3VWZoa0JqNC1Kc2VGWDQ0RDd4bTFhalFzc3lmZno0MEpQWFhucDhkemFmVE1IYmxtNm9BejNPM2YyekJNc2xwX2fSAd8BQVVfeXFMUEN0X2liR0pBdUREemxPbU1VSlg0aXdfTjROdGxXZVpwN3BjVUtEU3RlQjQ5aFFnS0JOOXQzNTYyVEU5VDJSWnBmQlVOZEQ0VHJ4OXk2d2phb3J6QmJkSjhBeWpXU29kdHJWRGdra05zLW05TFVlSGdnZmJJWGFNMDBlQ29sZ2duWkt3Q2JhcDZpQU5SbG96YkY5R3RrNlpSejRwRGRlR2tfSUNHUUxHS0diNzczbXFLcW1HdUNFZUtLM3dEUDFmTEY1VlZ4XzhRWDVlamhEMHB5UlJSUnNjRQ?oc=5"
-    },
-    {
-      "id": "20261114-canada-canada-freezes-international-student",
-      "date": "2026-11-14",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Rule change",
-      "title": "Canada freezes international student intake till 2029",
-      "summary": "Canada has frozen its international student intake cap through 2029 as part of a new immigration plan. This policy change affects prospective Indian students seeking to study in Canada during this period.",
-      "source": "The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRGd4am5aeHNXRVJzUV9VdGhiWmNmN1dYSjVaUHo3d3NQZFBWU19GYklKOXhQTHJUOE9lRUNPNW1fSmRIUkJ4Q05BZmhsZ2dWeXNnZWxKWTNnZGlrT05FeUxjRWptREpTd3FyazFkY0FuTjlSM3lLQzRqdi1mQUM2Z1k4YUlGR0t5enFNRVY0c0FYVkxyc1hIYjdHUl9rbW9WVWNaYVVrMVdVWi10akdteE5YRGFWYmNmVDlab3hyN2tIenk5MGNMZVU5OFdXVThWZ2hOV0RXbVprSUluSFZxeXBCZndBZGfSAe4BQVVfeXFMTjlfa2NKUjA3UVBtRmFTcnRsdUFOaW9WSDdsZXo0Yk4yd1FROGMwaFpLaEN6S2VkVXRPamlVZ0ZmRThFLXRNS1VEQVFuQ2oyNUduVjVEX2dYQVVMU3EwN01id3BwQkZyQjFabnpaUWhSb003bDFSMzJkaHhmcVhjOGdSTlY1QmJ2cDVTekdKSGI5WVJrQzhDOTQyWmRQRzRnMWkyTm5XZWZOX2t0cDFoMEtFNHpmNkxKYWJmSFF4NHZDRWdGd2xoaXNzRTJzeEEtOXpyMHhHend1V28zc2Rjd1JFTVFzcF9CRmV2VFlrdw?oc=5"
-    },
-    {
-      "id": "20261113-australia-australia-visitor-visas-get-no-furth",
-      "date": "2026-11-13",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia visitor visas get no further stay rule from Nov 28",
-      "summary": "Australia reported implementing a no further stay rule for visitor visas effective November 28. The change affects eligibility for visa extensions while onshore.",
-      "source": "deeparrival.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRDJDTGJSaVVWMlg5QWpRb3FId0Z3T1R2cmFVRjJnUWRYYzdWcFhjSFdrZ0ttQ01QRjJtbTVCVG9kdWhXald1ZGJCeGpmaVRnMS0xN3dfMlZuM3BES1dwWUxQTjd2eFF2VUpJZElPSW9rOG8yamF5SmNOTGsyQkpTekhXbHowTDBXaHFuM2Vmc1J4YXVNMlkwaXd3aGkwMjRO?oc=5"
-    },
-    {
-      "id": "20261111-australia-australia-introduces-up-only-and-fam",
-      "date": "2026-11-11",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia introduces 'Up Only' and family restrictions for student visas",
-      "summary": "Australia has implemented new student visa rules including an 'Up Only' requirement and family restrictions. These changes directly affect Indian student applicants' eligibility and conditions.",
-      "source": "Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTzZPYmc3dGk5OUY5ajRya0FVVjVIN29wb2I2bFJ0bFMyZmF4OFA1cmJQSkN1MmxPSlhWcDczMUNaUGZNbjJWM1RmUlBlVl9XNzMwZjU4NE50c2VMTVRsYVlWbkVwN1JOOWVWRm9sSmJTUFJiYjNnci1xUF9McnBMUTZNUV83c2Vkc1YxT0cza0NDc2E0TTRra0ZQU3RFbUJPUVduSm1KdW1yaVZzMkhXUGtJYWhMVmJmQ19XTHpzdjE5SjBlbUQtR3k1dHV3bUpmcmRDOTlVVGtSUy1mVkkzbi1qY1VMY0o0bjNr0gHwAUFVX3lxTE9xc2Nfb2Z5cndiYzJZcF9pem5oQ05wc3JNLTlCZzI4ekVZSTBacUh6Q1VzWkRvM2RDWU1TeklyZjVLcFlGcE5rTmVHTDJ5akNtLXB4UVZxaWhobEZWUVhrbUo1TUdXei1zTnk4blh6Y0NjMlljTlJ2N2xGUko2YTk5UUZuSENCNER1cGxJcVRrNjVaNWZkbWdsYkdiRlVCZUozU2E1VWdHUDBwV2d1UHRpbnJSUVFTcEd1Y3BhZ3ZyVkxQVjlIMHY0NVRmTEo1R0N3QkhYcmg3a0Jmd1o5U3Z3V1M0a0RGOGhOZjYtengteg?oc=5"
-    },
-    {
-      "id": "20261111-uk-uk-sets-minimum-age-requirement-for",
-      "date": "2026-11-11",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK sets minimum age requirement for foreign citizenship applicants",
-      "summary": "The UK has established a minimum age requirement for foreigners applying for British citizenship under new rules. This adds an eligibility criterion for citizenship applications.",
-      "source": "Yen News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczY0RUFmRDdRX2JvZWFmTnkta1JmQUFRT2ltalBZWEs0M04wRm9QTEUzRFlkb19UY290WlhXVVRub1BPZFBWbGM0R1hheDJZTkhlQ25lZXJnVEw2VEF4bUpXQW8wcVJSYUZrXzVjZnRESlVxdllPMk1qeWNrWWFmOFRvMS1pN1ViR1FCdUxJRkJSOXk3cXUyNmhUZUVRMmRqWkJIeUxTWHpFUTNwT2o5Ti04ZTNVdw?oc=5"
-    },
-    {
-      "id": "20261110-canada-canada-doubles-low-wage-work-permit",
-      "date": "2026-11-10",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Timeline change",
-      "title": "Canada doubles low-wage work permit duration to 2 years",
-      "summary": "Canada reported it has doubled the permit duration for low-wage foreign workers from 1 to 2 years, affecting eligibility and work authorization timelines for affected applicants.",
-      "source": "Y-Axis Overseas Careers",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1ZFSU5kLTl5LTFJa1BNUWNmdkQwODV1RHJpMTZyUHk1RXFaS0lUMXV0TU9YRnQtSGJrbTJHWXpVV2RZZzBTelFTRm9SMXdKVmd1TFNGZUdfaF8yRzhKbVU5SkpHczZCN1Bxa2NVY1NUSXdjMml4UDdlNlBEelUxUWwtMWUyUW1P?oc=5"
     }
   ]
 }
