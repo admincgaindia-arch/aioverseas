@@ -1,7 +1,84 @@
 {
-  "checked_at": "2026-12-11T02:15:14.543+05:30",
+  "checked_at": "2026-12-12T02:15:16.343+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261211-uk-uk-immigration-rules-key-changes-dec",
+      "date": "2026-12-11",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK immigration rules: key changes December 2026",
+      "summary": "The UK reported key immigration rule changes for December 2026 and January 2027. Specific changes are not detailed in the headline.",
+      "source": "Farrer & Co",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOURXbWNpVHZSR25TQS03Nk9UdXd2NVVnNzZVVXhUY2FJa2V4X3hUOEduN0R5dUtySzliR3lKX095el9OeTFQZi1zVExyZkVla1dVS29MSldBUWpnWFNqeGEzaUhoNFBXSDRnRUV1MGhyWlRBVkZjTnQ0QURUVzlNSTdCTFFUWlY0cU1qNkI2QWtLbDBnd05vcHBJVmdCdW9lNUtfY3lvY25aM3hfWkdYVw?oc=5"
+    },
+    {
+      "id": "20261211-uk-uk-launches-earned-settlement-overha",
+      "date": "2026-12-11",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK launches earned settlement overhaul and closes salary list",
+      "summary": "The UK reported launching an earned settlement overhaul and closing the immigration salary list, affecting skilled worker eligibility criteria.",
+      "source": "Erickson Immigration Group",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0ZBY0doX0hMLUI0NVZSVHNVZ1QzNzhZMXp6UGEyTFJVYV91d2xESTZSS0ZjYndHdkxrTjktVHVKSlRGcmNjdmViNW5DV0tCMDZyb1ZMbXlHTzcwemRUX0ZaZ3pKaEJscGZBb0JrTXMtaFRSV1JodEtLY004R1NGcno3SnROYUJPd0FEV3QtOVpSWFE?oc=5"
+    },
+    {
+      "id": "20261211-usa-higher-wage-rule-for-h-1bs-clears-wh",
+      "date": "2026-12-11",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Threshold change",
+      "title": "Higher wage rule for H-1Bs clears White House review",
+      "summary": "A higher wage rule for H-1B visas cleared White House review, increasing salary thresholds and affecting Indian workers' job market competitiveness.",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRNIB_gFBVV95cUxONjNPWFVib0MydkpyR2dTbEdxdHotVktYTlVMUloxd2V4RnE0WVVkZC1WSFNlMHc4T3FRSHhZUUZ1SjZDTmxzeXFJWjVvWnExeDh1TWNTYi1uYXZDaS1kSUVCWUlrODloZE1BMXZJaGdEdGg2Tkc2cDN4YmplTjdYMGQyel9YMDJ6dW1vUlpyQVFVS3Q0S05OaS1CX0VqQkhQWW9SSU82WWptWDJJRkxlNk1VMWtPMXMyZ01KVXh0VDBhSXVMZlducjlrcEcyNFlMVzdISXNIZGVCQ0RKX2xuNEl2YUM5RHpwbVdVZTFJb2xNSWdXVjZiWVRaUl9sQQ?oc=5"
+    },
+    {
+      "id": "20261210-uk-uk-introduces-new-settlement-rules-f",
+      "date": "2026-12-10",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK introduces new settlement rules for skilled workers",
+      "summary": "The UK reported new settlement rules for skilled workers in a December statement of changes, affecting eligibility and settlement pathways.",
+      "source": "Vanessa Ganguin Immigration Law",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzlCYjVzNjFRdm1Sb3Y3SEpUYmdFUXpBSUY3SjRHcHltYXJhMmowOE13WVRDZy0tREI2bnBIUWFJTHJRY29KMTBWcFpKU0wxR0E1U1NjeFJEV0c0WFJqM283d25MSDRnb05hT2pxZWFRdEl2aWNiQkhvbUdhLVFTSnktNnFTQjZRTEdEN19HRElrWU1kM2dVcHJUNWNLRDlkU051R2FZekFjRlFtREtV?oc=5"
+    },
+    {
+      "id": "20261210-uk-uk-tightens-overseas-recruitment-rul",
+      "date": "2026-12-10",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK tightens overseas recruitment rules",
+      "summary": "The UK government reported tightening overseas recruitment rules as part of migration system changes, affecting employer sponsorship requirements.",
+      "source": "GOV.UK",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHBnR3hBNlQwS1FvdE1XTVMxYTczM3BuYmdtZHJkLW1HRmFJenB5T2lQelcteTJJN1o5WFlOVUlnX2Q1NUpnTi1FMVd4SFBvanVMUWpyYUl5cDBOdU1sNlo5SW93dG1DS0UtUk94ZlN2MTZrV0x5SjJucTdxbFYzZUl0WlIwMjY3Zks1bkRWZnVEcFJWNFNGNXVMYUFMNkQwaXpRNWh1WnRFTDcwM1RLUlV4RG9FbzNV?oc=5"
+    },
+    {
+      "id": "20261210-uk-uk-introduces-phased-settlement-refo",
+      "date": "2026-12-10",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK introduces phased settlement reforms and revised shortage list",
+      "summary": "The UK reported introducing phased settlement reforms, revising the temporary shortage list, and implementing transitional protections for workers.",
+      "source": "Fragomen",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNW9SYWxtRHQwZkJYQ2o0X01fZ0lWMXE0aXdleXlsTDRDUHdRbHJUeWF5bEU2a055LUNXYklNakxQX3dINjZMQUszMTg3Y0ZWWThOT1Bpd3o0QlExM0VZUEoybWxuX3I5R1d5Qk8yWEwxQnhmZ09Zc0RGM09OOEZMclJTd21mblFpRVlfb2NROVFUbENCR3VIMjE0bkxlc2o3enBkQ21yQXN0aEVsMG9IcG1ScU12OE9QWkNKdmUzUFR6ZGZRMm1uQU5HY2QwMzFwdGZUWjJGMFhtTWFzY2RKREhmMUZnc3kyV0NaNC1rUnkxV1lnY0ItZ01TZGF5eWdVU3c?oc=5"
+    },
+    {
+      "id": "20261210-usa-us-increases-h-1b-visa-mandated-sala",
+      "date": "2026-12-10",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Threshold change",
+      "title": "US increases H-1B visa mandated salary requirements",
+      "summary": "The US Department of Labour proposed increasing mandated salaries for H-1B visa workers by tens of thousands of dollars, raising the wage threshold.",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTUxsVGFUMEVtNHotOGRlTHJVYmFQUk1PZ0ZoeWtVMTVrM214elQ2bGdDTFNVUkM3RUVwcGN5YVpZR0pvemhMQUxENVBGMzUwbHI0SUlhVk5Rb1NEcDZQTDlNV2RZVzhPeHlvWkh4QXBPdFNrd1RXYVdmWFBqbThhTldkQ3loU1IyT1IxZkIyRGJSTS1SNDBBTmMxcGtfQU5ZcVRGQTRnMDhsWVE4M0x5SWVRdzZMQ212M0JXakxKTWZqd1hDUVpPNEJEZ2gyUFluanBvSWQyQjNWMEY0MFZFRlVZaFlKMDNLZWJfVHFjR0w0SFlabElZaE9sblpwSnJUVV9BaXp4R1ZDSWZ6T2NuSU9nWk9DWUVjQnJaWko2enpsc3N0MUVaLU54MS0wSGlLVHAzVzhWc0x0YmlRWW5TOEk0eS1aZFJMMGNOTW5HVDltZTdIdUIwUUhmWdIB4AJBVV95cUxPTm1qVlpTamNBU0RxWk5FZ29DS1FmUUlpS0d2eXJ4WTlicV9HSVlzcUp0RVdFRllQaW0yQW8zODctZ0poOVZrMjQtbS1oU0tUUzR2VUxzREgyZHFkeWNZbWN5WERZelpRUUZOcWxnektSemphaUpEeExmanFUX0Y2WjNHWmNaQ0V5cFY2alhMSmZKUnUyWHU0ck9YSnVjamVpcnFfTHJLMFF2VXZTMDR0aTdtZlRoeVpBLXFYTTZiVjdWV3pMTmxSbUkzaVhOOWpodVppcUJIOG03ZjJTTmJsTkdsWDh3SEUtOWhQempoWkM1QVNuak5RdzRaM3BPQ3B2bnk2TVBSbVp3d3Izby05SUM5MGZDaVFSNUtTLWJBMTU1SlNMNnlaMzZfeXVGU3I5Mi1GX2x4U3dmdEFndlpXYWNVaGpWWUpuZmYyd2ZBRGs3NERGb2k2UU53TkJvc1Ji?oc=5"
+    },
     {
       "id": "20261210-uk-uk-removes-32-occupations-from-visa",
       "date": "2026-12-10",
@@ -25,37 +102,37 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
     },
     {
-      "id": "20261210-usa-us-proposes-raising-h-1b-visa-mandat",
-      "date": "2026-12-10",
-      "country": "United States",
-      "slug": "usa",
-      "kind": "Threshold change",
-      "title": "US proposes raising H-1B visa mandatory salary requirements",
-      "summary": "The US Department of Labour reported proposing to increase mandated salaries for H-1B visa workers by tens of thousands of dollars, raising the threshold.",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTUxsVGFUMEVtNHotOGRlTHJVYmFQUk1PZ0ZoeWtVMTVrM214elQ2bGdDTFNVUkM3RUVwcGN5YVpZR0pvemhMQUxENVBGMzUwbHI0SUlhVk5Rb1NEcDZQTDlNV2RZVzhPeHlvWkh4QXBPdFNrd1RXYVdmWFBqbThhTldkQ3loU1IyT1IxZkIyRGJSTS1SNDBBTmMxcGtfQU5ZcVRGQTRnMDhsWVE4M0x5SWVRdzZMQ212M0JXakxKTWZqd1hDUVpPNEJEZ2gyUFluanBvSWQyQjNWMEY0MFZFRlVZaFlKMDNLZWJfVHFjR0w0SFlabElZaE9sblpwSnJUVV9BaXp4R1ZDSWZ6T2NuSU9nWk9DWUVjQnJaWko2enpsc3N0MUVaLU54MS0wSGlLVHAzVzhWc0x0YmlRWW5TOEk0eS1aZFJMMGNOTW5HVDltZTdIdUIwUUhmWdIB4AJBVV95cUxPTm1qVlpTamNBU0RxWk5FZ29DS1FmUUlpS0d2eXJ4WTlicV9HSVlzcUp0RVdFRllQaW0yQW8zODctZ0poOVZrMjQtbS1oU0tUUzR2VUxzREgyZHFkeWNZbWN5WERZelpRUUZOcWxnektSemphaUpEeExmanFUX0Y2WjNHWmNaQ0V5cFY2alhMSmZKUnUyWHU0ck9YSnVjamVpcnFfTHJLMFF2VXZTMDR0aTdtZlRoeVpBLXFYTTZiVjdWV3pMTmxSbUkzaVhOOWpodVppcUJIOG03ZjJTTmJsTkdsWDh3SEUtOWhQempoWkM1QVNuak5RdzRaM3BPQ3B2bnk2TVBSbVp3d3Izby05SUM5MGZDaVFSNUtTLWJBMTU1SlNMNnlaMzZfeXVGU3I5Mi1GX2x4U3dmdEFndlpXYWNVaGpWWUpuZmYyd2ZBRGs3NERGb2k2UU53TkJvc1Ji?oc=5"
-    },
-    {
       "id": "20261208-canada-canada-raises-immigration-fees-for-w",
       "date": "2026-12-08",
       "country": "Canada",
       "slug": "canada",
       "kind": "Fee change",
-      "title": "Canada raises immigration fees for work permits and status",
-      "summary": "Canada reported raising immigration fees for work permits and status restoration applications. A full list of affected categories and new fee amounts was provided.",
+      "title": "Canada raises immigration fees for work permits",
+      "summary": "Canada has increased immigration fees for work permits and status restoration applications. Specific fee amounts are not detailed in the headline.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWc1ZDNDX1ZMWGpka1lHaEdCLTVxUGVXYzlucjNUb1d0SFltWkxQN2hsVTBPZkJ5RWVHMnZDMDVMYXByM2lTOEp5U1hBMTA1bmxjZU5FYmRRVUUyTzJHLWh3Vmx4Uk9oYmdTTk1lU21MWDNrSTE4UlAwN3plU1JzMThYMUw0OFM1TThlZkVOU3liNE42YmdGdV9TMVE5NDRzanRCd2ZmMlhzNFFR?oc=5"
     },
     {
-      "id": "20261207-canada-canada-exempts-four-student-categori",
+      "id": "20261207-canada-canada-exempts-student-categories-fr",
       "date": "2026-12-07",
       "country": "Canada",
       "slug": "canada",
       "kind": "Rule change",
-      "title": "Canada exempts four student categories from 2027 permit requirement",
-      "summary": "Canada reported exempting four categories of foreign students from a new study permit requirement effective 2027, narrowing the scope of the new mandate.",
+      "title": "Canada exempts student categories from 2027 permit requirement",
+      "summary": "Canada reported exemptions for four categories of foreign students from a new 2027 study permit requirement, narrowing the scope of the new rule.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3djRElHWERMMEMxRy1IeS0tT0pNTXA2TndtM1JxRzVzUWJsdTEwN2RYTnNfdEpOX08yT1RKQ0xNTmNDWGJKY3F0N1dqZUtxaG13anFTVU5VVXJlOWg5Sk1iakxuRUVmQkdBdUpWTWxYZ01WLV9QQ3o0NFdMWGNLNmxRMmhPMWVTY1BySmhoZnRXclBjRE05REhiS0M0aWRuRTk1N3JsV1NlaTFxMkdJ?oc=5"
+    },
+    {
+      "id": "20261207-australia-australia-student-visa-rules-five-ch",
+      "date": "2026-12-07",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Rule change",
+      "title": "Australia student visa rules: five changes in 2026",
+      "summary": "Australia reported five important changes to student visa rules effective in 2026. Specific rule details are not provided in the headline.",
+      "source": "NRI Affairs",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUtqR05hRnRlRVNURDVmSEZ6emdic1RNUk5qU2dwaFlDUFBLZnNNeWZUZGxRN3M4RkZKTlRhYlQyQW5yYnhxbG9IREppUm9jOFhYaGRhTDJSYnduSl9ZRmtOS00wd3pLc3dKRmVGbjgyUnRCTnhqVkQ3a1BpdHF2eg?oc=5"
     },
     {
       "id": "20261205-australia-australia-visitor-visa-no-further-st",
@@ -67,6 +144,17 @@
       "summary": "Australia reported implementing a no further stay rule for visitor visas effective November 28, 2026, restricting visa extension options for visitors.",
       "source": "UrduPoint",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVNpcGs1UXZpczlZdVZxSjg3bEpZcTlBNGhia3RMNTJ6WFRsMTdFQ0V1VkdNXzNWYWtSY1FPZnFOOXgtclhQaERQMUxEWU42UlYyMnRwX1M0WlBXcTJRc3R5SXNadDkySDI3S2U5NDdYZDM1Y3M0VGV3em5GVWxXR2NmQVFnYWRJdWliMm9rdEZhbEtUQWdjUTZiRkRPTEdaYmpsSEpsUEFQQQ?oc=5"
+    },
+    {
+      "id": "20261204-australia-australia-adds-extra-charge-for-one",
+      "date": "2026-12-04",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia adds extra charge for one visa category",
+      "summary": "Australia reported adding an extra charge for one category of visa applications. The specific visa category and fee amount are not stated in the headline.",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVUQUhEVDJZY2V6Sy1UVGd6eVJId0VXS09NN28tVnk1ZEZHV3hoSmNOLWp3NUc3bE55RThwSExEYVlmUFlyYWxpUVVmRU9hWDlJMXFReGdHeTVVU3VMRVpNR09uLVZyaUhMbExFWHVKUU84d2JqcEQzNjNuX2NGYkhoMm9Zanc3RmZtWVBvRXRFVmxCWEJF?oc=5"
     },
     {
       "id": "20261204-canada-canada-increases-immigration-fees-fo",
@@ -89,17 +177,6 @@
       "summary": "Canada reported increasing fees for foreign workers and those restoring immigration status. The changes apply to work permit and status restoration applications.",
       "source": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQVNsZUp6SllzNEZTLVpNRzF0enQyelA0SEdNcTVkWHVWZWNsTlhNVWdlcjhIMmdVZHMyWmZONHlxem1CQW4xc1dzTF8ya2NEeFNIQ1B3Ny1WVjhDWUxmdU5nUjF3dDNlNjdIU1N0TkowajZzRldvaEtDalBabzBOTXh2Smo1dWxGTFVrUFlHbWk0dnBST244b0lCSmVMM3ZfekVYYk1SUDd5YjNYeVFWN2p4ZFhZMFpBcjJQTkI4UVZSSkRyZUZ2WFJtNzhac3NWXzBYZ3pn0gHbAUFVX3lxTE02eG5IbjJhcWxjSmp1RkFaNnRwYmFsOTIzUllMVS0xZFdrTWUzZ1p4MkFXYnRFY1lmemVGRmRCa1VMYm55Q2JPbGdFdDJKQ3UxUklNNDFWTlI4cDBXV3J2aFRJb0ctU0ptTmIwcEFnRVZGakxIMmVUelZvOUo4QzVhdWdRczhfb2M5VDdraHYwQm5BUm9BWXljTE80bVBWM0xINncycGhiS29RclNLNjh5Ymd6OEFrSEZaTVpNMGM2ZnZodk9pLTh1WHhuUlVRUTlmSXVvOVdxSXh5RQ?oc=5"
-    },
-    {
-      "id": "20261204-australia-australia-adds-extra-charge-for-one",
-      "date": "2026-12-04",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia adds extra charge for one visa category",
-      "summary": "Australia reported introducing an additional charge for one category of visa applications, increasing the cost for affected applicants.",
-      "source": "Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVUQUhEVDJZY2V6Sy1UVGd6eVJId0VXS09NN28tVnk1ZEZHV3hoSmNOLWp3NUc3bE55RThwSExEYVlmUFlyYWxpUVVmRU9hWDlJMXFReGdHeTVVU3VMRVpNR09uLVZyaUhMbExFWHVKUU84d2JqcEQzNjNuX2NGYkhoMm9Zanc3RmZtWVBvRXRFVmxCWEJF?oc=5"
     },
     {
       "id": "20261203-canada-ircc-increases-trp-rehabilitation-an",
@@ -364,83 +441,6 @@
       "summary": "UK Seasonal Worker Visa 2027 reported with an application fee of £340 and a financial requirement of £1,270. Eligibility and salary details were referenced but not specified.",
       "source": "GistReel",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Ia196b09NZlZCcVFHRWtKaEdjOGZzZzYyQjExMVA5U3FTWnVfZmJ4b0s2VHpKTnJmM0tad1I4TTlTb2JiT0NSb0RVeXplck1DSWdxTE9BdnNIQy04czBPUmdMMXk?oc=5"
-    },
-    {
-      "id": "20261121-australia-australia-tightens-bridging-visa-b-t",
-      "date": "2026-11-21",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia tightens Bridging Visa B travel permissions",
-      "summary": "Australia reported changes to Bridging Visa B rules effective November 30, tightening travel permissions for visa applicants currently in Australia.",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMmJTSzU3dHpDWHFITU83S1BfQjc0TTdrRmpEejFKdUpYdXM4NkY2QWJCTnc3Z2ZmVFNwX2RGdlRZV0RYMzVhdDFSWldDSFJndzNSeWhNZ0cybkY2S05FQlBQYkRGeFFLcUxfbWdlQ2lILW42R0l1VWI5T3N3RXVmdEdQaE5lUXNoLVk1WkYwNjZQWHNWLWRqYnVsU21rd2F5UWhDX3dLUVh3bjVQV3pFLVFYSjdLcGlJMnk4S3pSZEtTRGt2NVM3QjBPTUhiZ3pWSVpKVk96d1RCMTM0WEtyenFNRVV6b1BVSVNyRi1SaUJ6Nm1RS0JRMDEyRUtHd9IBgwJBVV95cUxQWVFLLS1obVlYV3Vnc2t3cjFZZ0hpVGdyTmRqdWZxVVRYaW1uQ3VnNV82bHNlVWlyRGJXaHVXTVJmRmJnU0plcUU2OFMyMzNzalk3N0c3SU43ZlEzY3J0QXBUTFhBOGhYRTNXT3RnWk56X0RQMnF4S3JnRHViaERtd1Q4d2hfNDNaT2ZHLWc0MVNDaWRsUEpkV0owSjlTUjFqM3JXV2cyTE9HVW5OLXd1UWtBQktxUWRKRFMtOVhXYVRrZHFSbU8wTVhYeGFob0hwcjV0Qm5IaGk3U1RlSEpicGtsRHVtanhXSXM1aHZVV2lhMUVEc3JhcjZOT2lwczJXZHFZ?oc=5"
-    },
-    {
-      "id": "20261121-uk-uk-confirms-major-ilr-eligibility-ch",
-      "date": "2026-11-21",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK confirms major ILR eligibility changes",
-      "summary": "The UK reported major changes to Indefinite Leave to Remain requirements. Details of the specific rule modifications were confirmed by the government.",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN1R0cXhiNndzM1NMa3BXM3FLM05Xb1RidWNDdWJNT1RucHJ3YVhSTWQ5cTQtUVBqN0d0Sm93azJtYlh1d01od2o1Q3FLc3h2SklETGc0eWRGOHVtNFZrOUR5NkphajI0eWNsaUlMN1ZqOG5XWTNScldBNXd6aDZzeVVITGRLbGZfNGM0SWs5ckhXTTcwNFhrT25DekY1aFh2eVZrNWtPN1hidS1PRmtrWXcyOEsxWFQ5WUQ3X1V3VEprQkk?oc=5"
-    },
-    {
-      "id": "20261120-australia-australia-bans-visa-hopping-from-nov",
-      "date": "2026-11-20",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia bans visa hopping from November 28",
-      "summary": "Australia reported introduction of new mandatory visa law banning visitors from visa hopping, effective November 28. The rule change affects applicants' ability to transition between visa categories.",
-      "source": "Tuko News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR00xUlJ0ZzZYeDIyaXhnN2J6blZDU3MtWVN5TXpEb3d0UkVIelQ5RTdBUUZ1T1JYMTVIMEYySm93OTlzQWh2cll4VkhZMk01OWFaeXhGYWhqVEI4RDkxemFxQkxQTUVTc2hkY3B1bzFSUHBHaTQwZEowMWF0dzhFQ1JMSUJYV3NaZmZpM0Q5dmh0TDI5eDVNZEw4ekdRMC1fSWJuU2Z3XzY0SksxY3VtY3VyWmZlSEdxcjAxcnNXc01FVFVBcEE?oc=5"
-    },
-    {
-      "id": "20261118-new-zealand-new-zealand-extends-post-study-work",
-      "date": "2026-11-18",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Rule change",
-      "title": "New Zealand extends post-study work rights for graduate diploma students",
-      "summary": "New Zealand reported that graduate diploma students now receive 1-year open work rights from the post-study work visa effective November 16, 2026.",
-      "source": "Education Times",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNc3hNTVBpNnowcnA0UmpMRVRfbWw3QU1kZ3BnTlU1QUpJVFE3NE5iUXdMX0kzY2FWc1NEUGF4MExtaFBkcVlGRVJhajlzdHF2SU1oSFJ4aGRwY1MyQnQxc19uaGtVOHg2MklJQ2s2MmUyekR0ZFhlWF92dWlzNWRIOWFHRFdWQUh3dUZhSDdfUWNhV2JjQ1AzVXdRWi1tcldGTUhueGdueHVfa2tScmpRT3g1aHBhcUsyMmtCXzBHVnZYVWVkNmlyUV9TNEVld21Wd1ZUY25yY2tiUnpvNTFkcUp6bVJadl82X2RwY1BOa3Y0MEYzeGFGMU9GR1pDMUNkUmZFNHBENEEyUQ?oc=5"
-    },
-    {
-      "id": "20261118-australia-australia-introduces-new-working-hol",
-      "date": "2026-11-18",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia introduces new Working Holiday Visa rules from March 2027",
-      "summary": "Australia reported new eligibility rules for the Working Holiday Visa program taking effect March 2027. Specific rule changes were not detailed in the headline.",
-      "source": "Y-Axis Overseas Careers",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55ZkFTNlZUb1lpTmlTR2w0VG1SODJqOG9wd01xdkxTQ0NFTDJXSFl5ZDN3N1I2dEJNZHhIOFdVM25xa09Yd1I5Y3lsTDhUN1hrOVd5cy00dWNWd2dvUFNRVW95Y05pOXNVeGdXWjR0a1JIRjV4cG9waWg1bTFGMFU?oc=5"
-    },
-    {
-      "id": "20261117-australia-australia-tightens-foreign-worker-tr",
-      "date": "2026-11-17",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia tightens foreign worker travel visa rules",
-      "summary": "Australia introduces stricter rules for foreign workers' travel visas effective November 30, reported to restrict mobility and travel eligibility for visa holders in this category.",
-      "source": "Tuko News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU1ZoZ2t6Zi1GcWN4SWo4R3I3eThYZjk5SnQyN2Z1ODNLZFpPTEVYWFo4RzkwSDlncGlrQzVVNGFhVnQ2TFhPS0Q1VEJIUmdiTzVXd3BvZnphM3ZoTmNzaXczX1Y0WXUycTBlS0tCaFctelZ1RGtfQzZYWVM2eTJfWndGTlFkM3N2OXNxcHBOMUs3WWE1cHNKV1JneERRZm1LN2RhRmVJdE44b19RM0lzR0VkRFJneHB3M3BIWkJycGhpVWNLTkJGdTA4cw?oc=5"
-    },
-    {
-      "id": "20261117-new-zealand-new-zealand-introduces-six-month-gra",
-      "date": "2026-11-17",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Rule change",
-      "title": "New Zealand introduces six-month graduate work visa with new eligibility",
-      "summary": "New Zealand has introduced a new six-month graduate work visa with specific eligibility rules. This creates a new pathway for Indian graduates seeking post-study work rights.",
-      "source": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM2U0WHU4VUh5Ui1kc1ZoQy1IUWZHU1M4UWM1MG1wcE9uc1c0SzgybW5IdUwwcFAyYjQxRW5mWWVwTmgwSE1KYmkwdGVwWDNfY1NCdW95MVJVTnBaMUYybDdkanhEcHFQRUdENU1ZbkNqUXk4RkJra0x0MDZHbFRjUlNmSUt4VUZYanY2bjZHb0RqUTdwdlJXeUxFTXdhV2ptd1BtTUVYckI4VnlHZGRESDFiYXhxTjRsTUlHdU5YVmhiVl9hTVplNmxHbFY5QURFOVNRc2ZiaktlbzF1MVl5SUtBYlNuQTY5aTVkUGgxY0hoZ01VamtRZnlqYnnSAYICQVVfeXFMTjlfUGV0YldFSnFyWEJfdmdxcmVVNXBHYktIdDNEenpBdW5KejVvYWNjNnZic1FKMDlfQlQ4azRMT3M5UUZ6emdwMzhKTExlQVZlZlRCaGlFRXpyN1BYdlE1UGkydHNoTkhSaHFrTERBRXhZb1NlT2FFU3E1MFhsQmdYbWpRaDQxTFFTamJZd24wR1JCRmVSNGwwb0FiTEk1WjVaOTlaU1FyOHdsQi1CUjItenNiT0NOX0dNZ3hFd3JZMkVWVFl4UGZJVjA0MjB3OXZNUmZ5X2RoOGJwSnNkUGZkOUV3eFFpWWlRWmhRMkFpaEVHV0U2OWxIbldLR0FLSE9n?oc=5"
     }
   ]
 }
