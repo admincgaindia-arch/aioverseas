@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T02:15:16.343+05:30",
+  "checked_at": "2026-12-13T02:15:10.619+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -34,6 +34,17 @@
       "summary": "A higher wage rule for H-1B visas cleared White House review, increasing salary thresholds and affecting Indian workers' job market competitiveness.",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRNIB_gFBVV95cUxONjNPWFVib0MydkpyR2dTbEdxdHotVktYTlVMUloxd2V4RnE0WVVkZC1WSFNlMHc4T3FRSHhZUUZ1SjZDTmxzeXFJWjVvWnExeDh1TWNTYi1uYXZDaS1kSUVCWUlrODloZE1BMXZJaGdEdGg2Tkc2cDN4YmplTjdYMGQyel9YMDJ6dW1vUlpyQVFVS3Q0S05OaS1CX0VqQkhQWW9SSU82WWptWDJJRkxlNk1VMWtPMXMyZ01KVXh0VDBhSXVMZlducjlrcEcyNFlMVzdISXNIZGVCQ0RKX2xuNEl2YUM5RHpwbVdVZTFJb2xNSWdXVjZiWVRaUl9sQQ?oc=5"
+    },
+    {
+      "id": "20261210-uk-uk-skilled-worker-settlement-wait-ra",
+      "date": "2026-12-10",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK skilled worker settlement wait raised to 10 years",
+      "summary": "The UK reported changes to skilled worker visa settlement rules, raising the wait period to 10 years before eligibility for permanent settlement.",
+      "source": "Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
     },
     {
       "id": "20261210-uk-uk-introduces-new-settlement-rules-f",
@@ -91,35 +102,35 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fbTViVGJFWFFXS21meHppUHRaemJoelA2bHhSci0zaE9UX3RrUzJKaEIxNG5nektZNUhETEdZOUZuT1VCRXhZRFR2YVMwelV4YmxOWjEzdkdUQjQzTlE0YTNDS1NmM3RISE1FX18teU04OVhTYmNF?oc=5"
     },
     {
-      "id": "20261210-uk-uk-raises-skilled-worker-visa-settle",
-      "date": "2026-12-10",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Threshold change",
-      "title": "UK raises skilled worker visa settlement wait to 10 years",
-      "summary": "The UK reported increasing the settlement waiting period for Skilled Worker visa holders to 10 years, extending the timeline to permanent residence.",
-      "source": "Diplomacy and Law",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
-    },
-    {
       "id": "20261208-canada-canada-raises-immigration-fees-for-w",
       "date": "2026-12-08",
       "country": "Canada",
       "slug": "canada",
       "kind": "Fee change",
       "title": "Canada raises immigration fees for work permits",
-      "summary": "Canada has increased immigration fees for work permits and status restoration applications. Specific fee amounts are not detailed in the headline.",
+      "summary": "Canada has increased immigration fees for work permits and status restoration. Specific amounts are not detailed in the headline.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWc1ZDNDX1ZMWGpka1lHaEdCLTVxUGVXYzlucjNUb1d0SFltWkxQN2hsVTBPZkJ5RWVHMnZDMDVMYXByM2lTOEp5U1hBMTA1bmxjZU5FYmRRVUUyTzJHLWh3Vmx4Uk9oYmdTTk1lU21MWDNrSTE4UlAwN3plU1JzMThYMUw0OFM1TThlZkVOU3liNE42YmdGdV9TMVE5NDRzanRCd2ZmMlhzNFFR?oc=5"
     },
     {
-      "id": "20261207-canada-canada-exempts-student-categories-fr",
+      "id": "20261208-uk-uk-raises-monthly-living-cost-requir",
+      "date": "2026-12-08",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Threshold change",
+      "title": "UK raises monthly living-cost requirement for students",
+      "summary": "The UK reported an increase to the monthly living-cost financial threshold required for international student visa applications.",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1hhdEtmbmh2ZU1ad2hsRG44SFA2UERHa3Y0d09TdG5RT1VraHNQcEVuTllzUmxkbEVVNVpnbjhmNXZnbE9BSk9POUhINkZkMk5FWUNXdjF4bUMwV3M0Y05XRkN1Y0toaDdrUWxyWWtZM3JYeDhQX2lyaU51UnJKXzNUT24yMG1oUUVCQTF5cDdGY1ZTNUFRTjk3ZF85b0tuNHRxUU40blpua1pEeVk1d0NxVW1yTVlLR1NwVlVNVmbSAccBQVVfeXFMTzVaSlY4Wjh4b3VieXRiUEEzSHprdjZOWGs5TWFMRUVMbHJRU0NBMWdma21oMy1JRGQ2VDRldGxVRjIwU2NkUVUxRnBqbFJPbmFGaGoySEl4a1Z5TS1rU21hMmN2WWRyTzNkLXRGcVJub3FiYm13X1U3bElPSkxJbk92VWo0NUhONy1YWVJKNDRmblVwblRZUTBocEx0QlNSREhzVV9fZlNHY29aSnNCRlVHVTdoZnBUM0hNTG01TVBSYlVDVzJVRQ?oc=5"
+    },
+    {
+      "id": "20261207-canada-canada-exempts-four-student-categori",
       "date": "2026-12-07",
       "country": "Canada",
       "slug": "canada",
       "kind": "Rule change",
-      "title": "Canada exempts student categories from 2027 permit requirement",
-      "summary": "Canada reported exemptions for four categories of foreign students from a new 2027 study permit requirement, narrowing the scope of the new rule.",
+      "title": "Canada exempts four student categories from 2027 permit requirement",
+      "summary": "Canada reported exemptions for four categories of foreign students from a new 2027 study permit requirement, narrowing the scope of who must comply.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3djRElHWERMMEMxRy1IeS0tT0pNTXA2TndtM1JxRzVzUWJsdTEwN2RYTnNfdEpOX08yT1RKQ0xNTmNDWGJKY3F0N1dqZUtxaG13anFTVU5VVXJlOWg5Sk1iakxuRUVmQkdBdUpWTWxYZ01WLV9QQ3o0NFdMWGNLNmxRMmhPMWVTY1BySmhoZnRXclBjRE05REhiS0M0aWRuRTk1N3JsV1NlaTFxMkdJ?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "UK reported an increase to the minimum bank balance requirement for student visas effective November 30. The new amounts for Indian students were referenced but not stated in the headline.",
       "source": "India Today",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQWNBaHBzVlBwZTRoSjktcjRtckFPa094cXZhSXlyZ3kyWVd5WTZKSGlrZzV0UWVESjUybzhvY2Q0Qy1HQXpRa1U5Z0VTRWNBNjJxMF9jSWRqUWJ4Y2dXZGg0UlE0UkRleUVMbG9CcVoxOHB5S2ZZZTY3QTFzNGJrS0k3R09SRHZtN0xvU09IWk9UU0V1REs4VXhXS0EtMTF3OXFoUW5OTU9fZWRhNUxESjVCR25oZFlQblFsYUpaQ25UUXJUM0xKZ21ZZlBXUHhOeDdKVjRGbGNwOFdidEpZMnBxYXIwR2s2QUxHUUVPeWFEZFlSVnZXY2p4N0NPZw?oc=5"
-    },
-    {
-      "id": "20261123-uk-uk-seasonal-worker-visa-2027-applica",
-      "date": "2026-11-23",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Fee change",
-      "title": "UK Seasonal Worker Visa 2027 application fee set at £340",
-      "summary": "UK Seasonal Worker Visa 2027 reported with an application fee of £340 and a financial requirement of £1,270. Eligibility and salary details were referenced but not specified.",
-      "source": "GistReel",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Ia196b09NZlZCcVFHRWtKaEdjOGZzZzYyQjExMVA5U3FTWnVfZmJ4b0s2VHpKTnJmM0tad1I4TTlTb2JiT0NSb0RVeXplck1DSWdxTE9BdnNIQy04czBPUmdMMXk?oc=5"
     }
   ]
 }
