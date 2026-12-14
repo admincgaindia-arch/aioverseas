@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T02:15:10.783+05:30",
+  "checked_at": "2026-12-15T02:15:11.106+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -9,7 +9,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australian visa fees increase to $1,500",
-      "summary": "Australian visa fees have increased to $1,500, reported to discourage visa holders from staying in the country.",
+      "summary": "Australian visa fees have increased to $1,500, reported by Yahoo News Australia. The change reportedly discourages visa holders from staying in the country.",
       "source": "Yahoo News Australia",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFpYaEhGcjZoUTJTeFlEYXpETzE2MGxPdEhDZVlzMnE0V2FtWmR4UTlLaThQeVRRVUp4cGNEamlpd0F1UFZMVzBUTjJZZjJFWDRzRE9QbEpRVzVBWjNCSWstT2VQZTduYnpZeTJTN0NKSHpDQXRFbFpGMDBkTzdTdkJMWXkxS3dkSGVaYzA3X2tLYWpfWkxNV0doRk1Cc1BpZ3pyamt6RnhGc1ZXTU9UMG5fRDhsdw?oc=5"
     },
@@ -47,13 +47,24 @@
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRNIB_gFBVV95cUxONjNPWFVib0MydkpyR2dTbEdxdHotVktYTlVMUloxd2V4RnE0WVVkZC1WSFNlMHc4T3FRSHhZUUZ1SjZDTmxzeXFJWjVvWnExeDh1TWNTYi1uYXZDaS1kSUVCWUlrODloZE1BMXZJaGdEdGg2Tkc2cDN4YmplTjdYMGQyel9YMDJ6dW1vUlpyQVFVS3Q0S05OaS1CX0VqQkhQWW9SSU82WWptWDJJRkxlNk1VMWtPMXMyZ01KVXh0VDBhSXVMZlducjlrcEcyNFlMVzdISXNIZGVCQ0RKX2xuNEl2YUM5RHpwbVdVZTFJb2xNSWdXVjZiWVRaUl9sQQ?oc=5"
     },
     {
-      "id": "20261210-uk-uk-skilled-worker-settlement-wait-ex",
+      "id": "20261210-canada-new-canada-lmia-rules-effective-dece",
+      "date": "2026-12-10",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Rule change",
+      "title": "New Canada LMIA rules effective December 9",
+      "summary": "Canada implemented new Labour Market Impact Assessment rules effective December 9, 2026, reported by INC News. Details of the specific rule changes were not provided in the headline.",
+      "source": "INC News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZEx1d0RvdVhEalhIcmlib1ZlTGFQS1BUcFVxRXRESEtFa1MtbXRKSy1ZUFNDQzRSNkJfWFNVZWJNclRkUjdNUUluS0x1NTVZQkFXaTVPMHZaMUd1SmZqQ3dGYXhUajc3N2xYdlN1RFlXZi1qX3ZmVw?oc=5"
+    },
+    {
+      "id": "20261210-uk-uk-skilled-worker-settlement-wait-ra",
       "date": "2026-12-10",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Timeline change",
-      "title": "UK skilled worker settlement wait extended to 10 years",
-      "summary": "The UK has raised the settlement wait period for Skilled Worker Visa holders to 10 years, extending the timeline to permanent residence.",
+      "title": "UK Skilled Worker settlement wait raised to 10 years",
+      "summary": "The United Kingdom has increased the settlement waiting period for Skilled Worker visa holders to 10 years, reported by Diplomacy and Law.",
       "source": "Diplomacy and Law",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
     },
@@ -119,7 +130,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Canada raises immigration fees for work permits",
-      "summary": "Canada has increased immigration fees for work permits and status restoration applications. Specific fee amounts were not detailed in the headline.",
+      "summary": "Canada has increased immigration fees for work permits and status restoration applications, reported by Legit.ng. Specific fee amounts were not disclosed in the headline.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWc1ZDNDX1ZMWGpka1lHaEdCLTVxUGVXYzlucjNUb1d0SFltWkxQN2hsVTBPZkJ5RWVHMnZDMDVMYXByM2lTOEp5U1hBMTA1bmxjZU5FYmRRVUUyTzJHLWh3Vmx4Uk9oYmdTTk1lU21MWDNrSTE4UlAwN3plU1JzMThYMUw0OFM1TThlZkVOU3liNE42YmdGdV9TMVE5NDRzanRCd2ZmMlhzNFFR?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "New Zealand reported suspension of two pathways to qualify for permanent residence. This rule change affects eligibility routes for applicants seeking long-term settlement in New Zealand.",
       "source": "https://awaaz.co.nz/",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWFfcnZrczVxWUh5V2tSRk5BQ2pMaGdRdHY1OG1pOEF5STVocThTTTV1V3B6N0YtSnhfUUd5dUx3eWF1TzdIOE5oQnExTjVQMnU4aFVuOHZmU05fb1FWMWxOeFZWeUVfaWg1Ry1MQWcxclMyZnJ5SmdyMXpkNUpzdHN4MWo0bVRITGZIaDhOQUVFSmFsRk1OdENSOGJjWUc3T0hjWWFhZkhMTXhsU0ZqeUpaQlh5QTBUeDNhQ0NnWQ?oc=5"
-    },
-    {
-      "id": "20261126-new-zealand-new-zealand-stops-prioritising-six-p",
-      "date": "2026-11-26",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Rule change",
-      "title": "New Zealand stops prioritising six-point Skilled Migrant visas",
-      "summary": "New Zealand reported ending prioritisation of six-point Skilled Migrant visa applications effective November 30. This changes processing priority for a key visa category affecting skilled migrants.",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdXIteEFUUTQ5R2hEbjFvOFdSSElEcXQ0bC1pVDJJX1E2Znlmbzh3aEpQTDRVSUVtWUlITG9DOFpYdjBkWk5QNkVkMHBXaGpRWkVpdTZGYklFU0NrV25IWDFnSWtxQlM0TUpYSzIzQlRSMnA4aC1XSGFWMG15T3dYVm5pWXBoQkdFbElTaGZtcTFHWlBCQlBQQ3dMbW9SeU8yeUNBVU1VeUlNTWJ3Q0ZvRjNtT0pPVVM5UjFhMnNiNVNRbVZrME44cXpORGY2R3pneVg0TkhZV2NxZlBZVmRqdEZzdGIzbFk2ME9hdkhHRV9zamlrdDVBTktn0gH_AUFVX3lxTE92TWdJdTQ5YWZaRWl3LTBaQlB2SmdLblMwTEJ2Q3JEQ2ZaT3pfSXlFajVNZGJHNjhJTzJNbXdkN21FNG9PMmJWSUFCM0lKcmpFN2hWMnJRVWVieWpJaTBRaEM4bjlpZERDZ1d2QkxwV0h4REZvQ3JmdDdsVU1ldXFKV2FVQXBfbkNCV0dlbTJ1Uy1CX1pQSjNkck9sdmlzME5udUduREpFaFF3MDVLNFlOajFVN3ZqbDdkS01ESk5rZWFzeHowXzNXMWtvVjJPbk5LMDJlR0QtY3lPdnkyMlRKR1MwelA5RUZ1TmhMbjYtVHRyR0V1M052dXZwTFhPOA?oc=5"
     }
   ]
 }
