@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T02:15:11.106+05:30",
+  "checked_at": "2026-12-16T02:15:10.745+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -9,7 +9,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australian visa fees increase to $1,500",
-      "summary": "Australian visa fees have increased to $1,500, reported by Yahoo News Australia. The change reportedly discourages visa holders from staying in the country.",
+      "summary": "Australian visa fees have increased to $1,500, reported to discourage visa holders from staying. This represents a significant fee escalation for visa holders.",
       "source": "Yahoo News Australia",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFpYaEhGcjZoUTJTeFlEYXpETzE2MGxPdEhDZVlzMnE0V2FtWmR4UTlLaThQeVRRVUp4cGNEamlpd0F1UFZMVzBUTjJZZjJFWDRzRE9QbEpRVzVBWjNCSWstT2VQZTduYnpZeTJTN0NKSHpDQXRFbFpGMDBkTzdTdkJMWXkxS3dkSGVaYzA3X2tLYWpfWkxNV0doRk1Cc1BpZ3pyamt6RnhGc1ZXTU9UMG5fRDhsdw?oc=5"
     },
@@ -53,7 +53,7 @@
       "slug": "canada",
       "kind": "Rule change",
       "title": "New Canada LMIA rules effective December 9",
-      "summary": "Canada implemented new Labour Market Impact Assessment rules effective December 9, 2026, reported by INC News. Details of the specific rule changes were not provided in the headline.",
+      "summary": "Canada implemented new Labour Market Impact Assessment rules effective December 9, 2026. The specific rule changes are not detailed in the headline.",
       "source": "INC News",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZEx1d0RvdVhEalhIcmlib1ZlTGFQS1BUcFVxRXRESEtFa1MtbXRKSy1ZUFNDQzRSNkJfWFNVZWJNclRkUjdNUUluS0x1NTVZQkFXaTVPMHZaMUd1SmZqQ3dGYXhUajc3N2xYdlN1RFlXZi1qX3ZmVw?oc=5"
     },
@@ -62,9 +62,9 @@
       "date": "2026-12-10",
       "country": "United Kingdom",
       "slug": "uk",
-      "kind": "Timeline change",
-      "title": "UK Skilled Worker settlement wait raised to 10 years",
-      "summary": "The United Kingdom has increased the settlement waiting period for Skilled Worker visa holders to 10 years, reported by Diplomacy and Law.",
+      "kind": "Threshold change",
+      "title": "UK skilled worker settlement wait raised to 10 years",
+      "summary": "The United Kingdom has increased the settlement waiting period for Skilled Worker visa holders from a previous timeframe to 10 years, affecting pathway to permanent residence.",
       "source": "Diplomacy and Law",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
     },
@@ -130,7 +130,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Canada raises immigration fees for work permits",
-      "summary": "Canada has increased immigration fees for work permits and status restoration applications, reported by Legit.ng. Specific fee amounts were not disclosed in the headline.",
+      "summary": "Canada has increased immigration fees for work permits and status restoration applications. Specific fee amounts are not detailed in the headline.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWc1ZDNDX1ZMWGpka1lHaEdCLTVxUGVXYzlucjNUb1d0SFltWkxQN2hsVTBPZkJ5RWVHMnZDMDVMYXByM2lTOEp5U1hBMTA1bmxjZU5FYmRRVUUyTzJHLWh3Vmx4Uk9oYmdTTk1lU21MWDNrSTE4UlAwN3plU1JzMThYMUw0OFM1TThlZkVOU3liNE42YmdGdV9TMVE5NDRzanRCd2ZmMlhzNFFR?oc=5"
     },
