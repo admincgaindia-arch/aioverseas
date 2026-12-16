@@ -1,7 +1,62 @@
 {
-  "checked_at": "2026-12-16T02:15:10.745+05:30",
+  "checked_at": "2026-12-17T02:15:14.909+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261216-australia-australia-tightens-skills-assessment",
+      "date": "2026-12-16",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Rule change",
+      "title": "Australia tightens skills assessment deadline, overhauls PR points",
+      "summary": "Australia reported tightened skills assessment deadlines and overhauled permanent residency points test effective July 2027, affecting Indian skilled migration applicants.",
+      "source": "EdexLive",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmRoY05qWHZxNzM4b3FHTVYtTWx1cmxsYnpqZGxEeERmMUpNdFZJNkJxaDViWHoyN2ItRkdWaDAwUUc0TXlzb1FVbW1lU3VQcHJHQlVCdktadDFDS2IxY2RYTVFacTNrX1FiZE9EU0JWWUQ5MEJqcTNoUUUzWnROU0ZXNlVkcEFCV1R4dzR1Rk1mYXhUMkZ4UlNFbDhzUjUxU2p0UkpzREliRkltdUNvT3BkSGxiZ9IBwwFBVV95cUxOcUJqQzhGYkczX2h4M04yOUVxbmo3ODY2V0Fwamd3UER4LWVDRlNMSEJfenQtQmdkQXVQbjg5TjNhcnlYLWlkSEJ2eWREWk9aTy1GdzRBUVBNM0pjUjJCTl9Hemg3UjJzZ01fcE8tLWktRW0yWC1DOUE3TUxFbFYwSm9kN28tc2FUUE5mV3dINTczcWstS2hHVkQxSFNUYTI2MFBUSFlDT3ktd3lOXzBkbG5HdjdRWWdTRzR1UXo1eUg3aFU?oc=5"
+    },
+    {
+      "id": "20261215-canada-canada-study-permit-rules-pal-reuse",
+      "date": "2026-12-15",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Rule change",
+      "title": "Canada study permit rules: PAL reuse and cap refunds",
+      "summary": "Canada reported changes to 2027 study permit rules including modifications to PAL reuse policy and refund procedures for application caps, affecting Indian student applicants.",
+      "source": "ImmigCanada Immigration Consulting Services",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVHF2ZkxwaHR5M2JsdXJUVVQ0ODFXbEFCMDgybVdjXzB4REUxV3VwLUF4d0J4MnhfZEtmcERFdFE3OUdySkJEQ21ubWRyVHFRZE9JQk45bTdVUGJWQWhPRWtnMnd1bHB3dkFlT0NNTTliQ25YRkZvM2d6d1RWNlpyYg?oc=5"
+    },
+    {
+      "id": "20261215-australia-australia-applies-a-1-500-surcharge",
+      "date": "2026-12-15",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Fee change",
+      "title": "Australia applies A$1,500 surcharge to nine visa categories",
+      "summary": "Australia reported a new A$1,500 surcharge applied to nine visa categories, affecting Indian applicants in those designated visa streams.",
+      "source": "Yen News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTVWSUVUX0JZZ19zNHAzOXhWTEJVQjlyQ0pSd1ZvbmlsZnk0RU10OFp5TnZ2Vjhmd1lzQzlXUzJaUXB5bHZIckdNTk1oazZ3ZWhBakdCWXU1aTg0Q0VfUmNDQjRaZkk4Umd4QTJvdVRwY3l3NjBrQjFaUWpDN05ZVHh1TW1YQklBMUtRaWpVZ3dubTAzMTd6V0dlbjZQQQ?oc=5"
+    },
+    {
+      "id": "20261214-uk-uk-introduces-earned-settlement-rule",
+      "date": "2026-12-14",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK introduces earned settlement rules for Skilled Workers",
+      "summary": "The UK reported new earned settlement rules for Skilled Worker visa holders effective January 27, 2027, affecting Indian skilled worker applicants.",
+      "source": "Right to Remain",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zY3UzMHVyYUZEOXJpVU0tZm1SMmRyV1RqUkhGdkY4TkVPVlh6QmhaZU5sTXJfdWs3TWkyR1JkWlBudHJZdjhlTDZHSEhnVDQ3SnhJeHN0VXJHa3N2VG1lb1RNdEFHb2xrY2VfeGctQ00?oc=5"
+    },
+    {
+      "id": "20261213-canada-ircc-processing-times-drop-for-tempo",
+      "date": "2026-12-13",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Timeline change",
+      "title": "IRCC processing times drop for temporary visas",
+      "summary": "Canada's immigration authority reported processing times have decreased across temporary visa categories as of December 2026, affecting Indian applicants seeking temporary residence.",
+      "source": "ImmigCanada Immigration Consulting Services",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUNnOTBVNDZoNDdrckFnQ3VfRUpqVFpHNWJBeVhGNlBUblg2YWJCRlZka1ZNZlRHdVlWdms2enZ4VENNb3VpWVdDaTN5TmE1eEgzeUh0YXVEdlFONzBMSUsxNld1bGZqOGw5LTctQkd2bHBGenJmZUhZdXZSb1RGR3RRVmpyOTFVVkdpZG1zNlIzS01iYTJNVkx1akptOGU0?oc=5"
+    },
     {
       "id": "20261211-australia-australian-visa-fees-increase-to-1-5",
       "date": "2026-12-11",
@@ -9,7 +64,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australian visa fees increase to $1,500",
-      "summary": "Australian visa fees have increased to $1,500, reported to discourage visa holders from staying. This represents a significant fee escalation for visa holders.",
+      "summary": "Australia reported visa fees have increased to $1,500 for certain visa holders, affecting Indian applicants seeking to extend or renew their Australian visas.",
       "source": "Yahoo News Australia",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFpYaEhGcjZoUTJTeFlEYXpETzE2MGxPdEhDZVlzMnE0V2FtWmR4UTlLaThQeVRRVUp4cGNEamlpd0F1UFZMVzBUTjJZZjJFWDRzRE9QbEpRVzVBWjNCSWstT2VQZTduYnpZeTJTN0NKSHpDQXRFbFpGMDBkTzdTdkJMWXkxS3dkSGVaYzA3X2tLYWpfWkxNV0doRk1Cc1BpZ3pyamt6RnhGc1ZXTU9UMG5fRDhsdw?oc=5"
     },
@@ -52,19 +107,19 @@
       "country": "Canada",
       "slug": "canada",
       "kind": "Rule change",
-      "title": "New Canada LMIA rules effective December 9",
-      "summary": "Canada implemented new Labour Market Impact Assessment rules effective December 9, 2026. The specific rule changes are not detailed in the headline.",
+      "title": "New Canada LMIA rules effective December 9, 2026",
+      "summary": "Canada implemented new Labour Market Impact Assessment rules effective December 9, 2026, affecting Indian skilled worker applicants seeking employment authorization.",
       "source": "INC News",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZEx1d0RvdVhEalhIcmlib1ZlTGFQS1BUcFVxRXRESEtFa1MtbXRKSy1ZUFNDQzRSNkJfWFNVZWJNclRkUjdNUUluS0x1NTVZQkFXaTVPMHZaMUd1SmZqQ3dGYXhUajc3N2xYdlN1RFlXZi1qX3ZmVw?oc=5"
     },
     {
-      "id": "20261210-uk-uk-skilled-worker-settlement-wait-ra",
+      "id": "20261210-uk-uk-raises-skilled-worker-settlement",
       "date": "2026-12-10",
       "country": "United Kingdom",
       "slug": "uk",
-      "kind": "Threshold change",
-      "title": "UK skilled worker settlement wait raised to 10 years",
-      "summary": "The United Kingdom has increased the settlement waiting period for Skilled Worker visa holders from a previous timeframe to 10 years, affecting pathway to permanent residence.",
+      "kind": "Rule change",
+      "title": "UK raises Skilled Worker settlement wait to 10 years",
+      "summary": "The UK reported changes to Skilled Worker visa settlement rules, increasing the settlement eligibility period to 10 years, affecting Indian skilled workers.",
       "source": "Diplomacy and Law",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
     },
@@ -386,61 +441,6 @@
       "summary": "Australia reported to have introduced a No Further Stay rule affecting visitor visa holders, changing eligibility or processing conditions.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODVPdEZyU0hxY0FCNUNFcWNrRktmbE9aZWxsYVk3UEtxWmdMdHBWSGZrWTVKT0lVdjBYOENYaVRzR1pUd0RPUkpsRC1fVFl0NHhLWG5kRDlyUUMyOVo4YVhQVjIycVN5VVkyZUJ6UzlfZ2o2dmgxZkdTRkx4ay1Ia1duSjlSRUFydEQtem80MGJXT1lQSGNIRzRjazJfS2VVSkNJaFZ6M2M?oc=5"
-    },
-    {
-      "id": "20261129-usa-us-h-1b-fee-proposal-raised-to-103-2",
-      "date": "2026-11-29",
-      "country": "United States",
-      "slug": "usa",
-      "kind": "Fee change",
-      "title": "US H-1B fee proposal raised to $103,265",
-      "summary": "DHS proposed an H-1B fee increase to $103,265, following a court block of a previous $100,000 fee proposal.",
-      "source": "TheRadar",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckdYSXB4M3BtNnUwZTI2ODExNUFxaEo1VW9JQTJkNk9STENQajFDMVZQamZwRHA0aTFGcHM0X2xXN2szUkxaUUNGRVVycGRxeFFhdVhpMWVLVUpmQ0ZWVHZ6U1k4WEF0WTJSUldJNndNZHhGUG9mUEZzTkt4SkYyTFV0XzZFS2x5QnpyeDloaEFyTm05UWtiNVB3M191RjRxaDVOVkdIMXdiMkZBc3RtMVBYSGY1dw?oc=5"
-    },
-    {
-      "id": "20261127-australia-australia-adds-1500-fee-to-onshore-s",
-      "date": "2026-11-27",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia adds $1500 fee to onshore student visas",
-      "summary": "Australia reported to be introducing a $1500 fee charge for onshore student visa applicants, effective 2026.",
-      "source": "The Australian",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeEF4N0hsS2xyT2ZYVDFteVc3cHliTjRuQVlHX3B6ZDBzM3duaVFVdHViMy1VLUhFYjUwSEJGcnhrWlJnM3NyczVqUWUzSHA3Rm9PT3BSVzdnQ0pyWG45NGJlMXk1OEZWTkFsNDVVZUZxM0Q3VFNnanVmM05wdFhoWWFsX1ZLWkNBRVlKdEh0dnNsZlVtOHFhcDRHb0lsakpQNmJHZjVNNlVnQTZwb3RpQXZVUDlxYTlPdEdJZjVTSFl1czFVMWRMS2dvdHRabUVCdnZCNl9TVHVRaGVwekRrcEJJbnc1R3lqX0tYbm9OdlR6MU1UZVRqNmVKUVNHemo0c0RDTE1Lb0dpZDRM?oc=5"
-    },
-    {
-      "id": "20261127-australia-australia-adds-1500-charge-to-onshor",
-      "date": "2026-11-27",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia adds $1500 charge to onshore student visas",
-      "summary": "Australia reported a $1500 charge added to onshore student visa applications. This fee increase affects international students already in Australia or applying from abroad for study purposes.",
-      "source": "www.suaralandak.co.id",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pTlp0MERYUlB3NXVLV2tsQmJiTi1sTVhlUmttdS1xcXB4RjB6NTNYT2QtTHlzZVFHamE3bGoxWVZVUkExY3lsWHZfM1JlaTZHUTRicGtfRmVoaFVTSXBZd3BYbHFGZWxTa1lxdGVUVQ?oc=5"
-    },
-    {
-      "id": "20261127-australia-australia-bridging-visa-b-fee-set-at",
-      "date": "2026-11-27",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia Bridging Visa B fee set at AUD 575",
-      "summary": "Australia reported a Bridging Visa B fee of AUD 575 with fixed travel period rules for visa applicants in Australia. This clarifies the cost structure for bridging visa holders.",
-      "source": "GistReel",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JM2xWV3dtUHpGMGJBQS1qcE5Fb190WXhqOURhNklRMUZIVnI5MW56OVdJdkRVUEdGNW1EUHhjd2p4R0FTeTJMLVJVVEU0eVRXQUNEQmN1eTVXT2RuYmdDRjlhTUZDSmlZNVVJcE92c2lHZ2s5XzExUg?oc=5"
-    },
-    {
-      "id": "20261127-new-zealand-new-zealand-suspends-two-permanent-r",
-      "date": "2026-11-27",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Rule change",
-      "title": "New Zealand suspends two permanent residence pathways",
-      "summary": "New Zealand reported suspension of two pathways to qualify for permanent residence. This rule change affects eligibility routes for applicants seeking long-term settlement in New Zealand.",
-      "source": "https://awaaz.co.nz/",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWFfcnZrczVxWUh5V2tSRk5BQ2pMaGdRdHY1OG1pOEF5STVocThTTTV1V3B6N0YtSnhfUUd5dUx3eWF1TzdIOE5oQnExTjVQMnU4aFVuOHZmU05fb1FWMWxOeFZWeUVfaWg1Ry1MQWcxclMyZnJ5SmdyMXpkNUpzdHN4MWo0bVRITGZIaDhOQUVFSmFsRk1OdENSOGJjWUc3T0hjWWFhZkhMTXhsU0ZqeUpaQlh5QTBUeDNhQ0NnWQ?oc=5"
     }
   ]
 }
