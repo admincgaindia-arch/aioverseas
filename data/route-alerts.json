@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T02:15:14.909+05:30",
+  "checked_at": "2026-12-18T02:15:10.845+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -9,7 +9,7 @@
       "slug": "australia",
       "kind": "Rule change",
       "title": "Australia tightens skills assessment deadline, overhauls PR points",
-      "summary": "Australia reported tightened skills assessment deadlines and overhauled permanent residency points test effective July 2027, affecting Indian skilled migration applicants.",
+      "summary": "Australia reported changes to skills assessment deadlines and permanent residency points testing effective July 2027, affecting Indian skilled migration applicants.",
       "source": "EdexLive",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmRoY05qWHZxNzM4b3FHTVYtTWx1cmxsYnpqZGxEeERmMUpNdFZJNkJxaDViWHoyN2ItRkdWaDAwUUc0TXlzb1FVbW1lU3VQcHJHQlVCdktadDFDS2IxY2RYTVFacTNrX1FiZE9EU0JWWUQ5MEJqcTNoUUUzWnROU0ZXNlVkcEFCV1R4dzR1Rk1mYXhUMkZ4UlNFbDhzUjUxU2p0UkpzREliRkltdUNvT3BkSGxiZ9IBwwFBVV95cUxOcUJqQzhGYkczX2h4M04yOUVxbmo3ODY2V0Fwamd3UER4LWVDRlNMSEJfenQtQmdkQXVQbjg5TjNhcnlYLWlkSEJ2eWREWk9aTy1GdzRBUVBNM0pjUjJCTl9Hemg3UjJzZ01fcE8tLWktRW0yWC1DOUE3TUxFbFYwSm9kN28tc2FUUE5mV3dINTczcWstS2hHVkQxSFNUYTI2MFBUSFlDT3ktd3lOXzBkbG5HdjdRWWdTRzR1UXo1eUg3aFU?oc=5"
     },
@@ -34,6 +34,17 @@
       "summary": "Australia reported a new A$1,500 surcharge applied to nine visa categories, affecting Indian applicants in those designated visa streams.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTVWSUVUX0JZZ19zNHAzOXhWTEJVQjlyQ0pSd1ZvbmlsZnk0RU10OFp5TnZ2Vjhmd1lzQzlXUzJaUXB5bHZIckdNTk1oazZ3ZWhBakdCWXU1aTg0Q0VfUmNDQjRaZkk4Umd4QTJvdVRwY3l3NjBrQjFaUWpDN05ZVHh1TW1YQklBMUtRaWpVZ3dubTAzMTd6V0dlbjZQQQ?oc=5"
+    },
+    {
+      "id": "20261214-uk-uk-work-visa-eligible-occupations-cu",
+      "date": "2026-12-14",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK work visa eligible occupations cut from 200 to 28",
+      "summary": "UK work visa rules reported to tighten from January 2027, with eligible occupations significantly reduced from 200 to 28, affecting Indian skilled workers.",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajEzOGs0MGJYcU81VUtNOU9BSkVDVUlSMTJxXzh2d2xyNnZEZHRUZ29JajMwdnNoelp4T1R6cTM0eW1OaDQxZ0QyYTJlandhWEg3N2lEVVVodHFjeGRFbWtZelZwMTRqS0pRc2VidF9zbGN1UG5ibldyMmRYZjdpQVdWR3lZV3RhUDNTbGMzV284Q1c0QmhRcnRzRVp3X09CUXZCUWpsUEdETHFHVlA4S1JQVHJkaG9Gd3Y0QUNCVFpEZUZQTUhxc1Z5X1FRa3RTSnExRFBrLWlRVlQ5SWVhbThRUFA4Z9IB6wFBVV95cUxPaTRVQjBIMl9ONHVEQjdBdnlYbFY2SU5GcENfcmNwMkI3OWVsMmdMR3Y4WUIzUUhrYnBpeDVvbURvOGhqWVdSRGdrNEVLeFlQYVBsYmxWRzljelUySGxILUpHck80bzYxRnp4Y3R5WHBkdjl4TkNYRFdGSGVpVXNUZkFoenJDZWh5eWlSQkVFOFVFY1ZNS0VpUUZYN3pGVjVzd3o0SE9aR2RuTHlXT1dYcE9DcS1nVFV5YUNpa3VVYnY4NktnTHp5Um9BTTRoLVFYZm9UVjVkajR3OWhpaU12NUhhb0l0X2phUG53?oc=5"
     },
     {
       "id": "20261214-uk-uk-introduces-earned-settlement-rule",
@@ -64,7 +75,7 @@
       "slug": "australia",
       "kind": "Fee change",
       "title": "Australian visa fees increase to $1,500",
-      "summary": "Australia reported visa fees have increased to $1,500 for certain visa holders, affecting Indian applicants seeking to extend or renew their Australian visas.",
+      "summary": "Australian visa fees reported to have increased to $1,500, affecting Indian visa holders and applicants seeking to extend or renew their stay.",
       "source": "Yahoo News Australia",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFpYaEhGcjZoUTJTeFlEYXpETzE2MGxPdEhDZVlzMnE0V2FtWmR4UTlLaThQeVRRVUp4cGNEamlpd0F1UFZMVzBUTjJZZjJFWDRzRE9QbEpRVzVBWjNCSWstT2VQZTduYnpZeTJTN0NKSHpDQXRFbFpGMDBkTzdTdkJMWXkxS3dkSGVaYzA3X2tLYWpfWkxNV0doRk1Cc1BpZ3pyamt6RnhGc1ZXTU9UMG5fRDhsdw?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "Australia reported to have raised fees for student and graduate visa categories, though specific amounts were not disclosed in the headline.",
       "source": "Times Higher Education",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGwzZ09RbmMwa3pQTXVYdDdqMUZwSGtOaHNqc3h3cThzZ2FKckxWTnJKeENaZG93NUFmaXVjdUpUbUhEWTJwYTR2SWVmWnNVUUt3cFVEeTMyYVJ5bW1EUHVhMnBOdmRoU0tsNjVsdWJBVVJsNHFnTkNHd0E0SU1ndHFOaDdfWjlxUC1HUjNJelN6ZWdZ?oc=5"
-    },
-    {
-      "id": "20261129-australia-australia-introduces-no-further-stay",
-      "date": "2026-11-29",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia introduces No Further Stay rule",
-      "summary": "Australia reported to have introduced a No Further Stay rule affecting visitor visa holders, changing eligibility or processing conditions.",
-      "source": "Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODVPdEZyU0hxY0FCNUNFcWNrRktmbE9aZWxsYVk3UEtxWmdMdHBWSGZrWTVKT0lVdjBYOENYaVRzR1pUd0RPUkpsRC1fVFl0NHhLWG5kRDlyUUMyOVo4YVhQVjIycVN5VVkyZUJ6UzlfZ2o2dmgxZkdTRkx4ay1Ia1duSjlSRUFydEQtem80MGJXT1lQSGNIRzRjazJfS2VVSkNJaFZ6M2M?oc=5"
     }
   ]
 }
