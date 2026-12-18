@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T02:15:10.845+05:30",
+  "checked_at": "2026-12-19T02:15:11.435+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -9,29 +9,29 @@
       "slug": "australia",
       "kind": "Rule change",
       "title": "Australia tightens skills assessment deadline, overhauls PR points",
-      "summary": "Australia reported changes to skills assessment deadlines and permanent residency points testing effective July 2027, affecting Indian skilled migration applicants.",
+      "summary": "Australia reported tightened skills assessment deadlines and an overhaul of the permanent residence points test effective July 2027, affecting Indian skilled migration applicants.",
       "source": "EdexLive",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmRoY05qWHZxNzM4b3FHTVYtTWx1cmxsYnpqZGxEeERmMUpNdFZJNkJxaDViWHoyN2ItRkdWaDAwUUc0TXlzb1FVbW1lU3VQcHJHQlVCdktadDFDS2IxY2RYTVFacTNrX1FiZE9EU0JWWUQ5MEJqcTNoUUUzWnROU0ZXNlVkcEFCV1R4dzR1Rk1mYXhUMkZ4UlNFbDhzUjUxU2p0UkpzREliRkltdUNvT3BkSGxiZ9IBwwFBVV95cUxOcUJqQzhGYkczX2h4M04yOUVxbmo3ODY2V0Fwamd3UER4LWVDRlNMSEJfenQtQmdkQXVQbjg5TjNhcnlYLWlkSEJ2eWREWk9aTy1GdzRBUVBNM0pjUjJCTl9Hemg3UjJzZ01fcE8tLWktRW0yWC1DOUE3TUxFbFYwSm9kN28tc2FUUE5mV3dINTczcWstS2hHVkQxSFNUYTI2MFBUSFlDT3ktd3lOXzBkbG5HdjdRWWdTRzR1UXo1eUg3aFU?oc=5"
     },
     {
-      "id": "20261215-canada-canada-study-permit-rules-pal-reuse",
+      "id": "20261215-canada-canada-2027-study-permit-rules-pal-r",
       "date": "2026-12-15",
       "country": "Canada",
       "slug": "canada",
       "kind": "Rule change",
-      "title": "Canada study permit rules: PAL reuse and cap refunds",
-      "summary": "Canada reported changes to 2027 study permit rules including modifications to PAL reuse policy and refund procedures for application caps, affecting Indian student applicants.",
+      "title": "Canada 2027 study permit rules: PAL reuse and refunds",
+      "summary": "Canada reported changes to 2027 study permit rules including modifications to Provincial Attestation Letter reuse and cap refund policies, affecting Indian student applicants.",
       "source": "ImmigCanada Immigration Consulting Services",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVHF2ZkxwaHR5M2JsdXJUVVQ0ODFXbEFCMDgybVdjXzB4REUxV3VwLUF4d0J4MnhfZEtmcERFdFE3OUdySkJEQ21ubWRyVHFRZE9JQk45bTdVUGJWQWhPRWtnMnd1bHB3dkFlT0NNTTliQ25YRkZvM2d6d1RWNlpyYg?oc=5"
     },
     {
-      "id": "20261215-australia-australia-applies-a-1-500-surcharge",
+      "id": "20261215-australia-australia-adds-a-1-500-surcharge-to",
       "date": "2026-12-15",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia applies A$1,500 surcharge to nine visa categories",
-      "summary": "Australia reported a new A$1,500 surcharge applied to nine visa categories, affecting Indian applicants in those designated visa streams.",
+      "title": "Australia adds A$1,500 surcharge to nine visa categories",
+      "summary": "Australia reported a new A$1,500 surcharge affecting nine visa categories, increasing costs for Indian applicants in multiple visa streams.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTVWSUVUX0JZZ19zNHAzOXhWTEJVQjlyQ0pSd1ZvbmlsZnk0RU10OFp5TnZ2Vjhmd1lzQzlXUzJaUXB5bHZIckdNTk1oazZ3ZWhBakdCWXU1aTg0Q0VfUmNDQjRaZkk4Umd4QTJvdVRwY3l3NjBrQjFaUWpDN05ZVHh1TW1YQklBMUtRaWpVZ3dubTAzMTd6V0dlbjZQQQ?oc=5"
     },
@@ -67,6 +67,17 @@
       "summary": "Canada's immigration authority reported processing times have decreased across temporary visa categories as of December 2026, affecting Indian applicants seeking temporary residence.",
       "source": "ImmigCanada Immigration Consulting Services",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUNnOTBVNDZoNDdrckFnQ3VfRUpqVFpHNWJBeVhGNlBUblg2YWJCRlZka1ZNZlRHdVlWdms2enZ4VENNb3VpWVdDaTN5TmE1eEgzeUh0YXVEdlFONzBMSUsxNld1bGZqOGw5LTctQkd2bHBGenJmZUhZdXZSb1RGR3RRVmpyOTFVVkdpZG1zNlIzS01iYTJNVkx1akptOGU0?oc=5"
+    },
+    {
+      "id": "20261211-usa-dol-raises-prevailing-wage-levels-fo",
+      "date": "2026-12-11",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Threshold change",
+      "title": "DOL raises prevailing wage levels for H-1B and PERM visas",
+      "summary": "The U.S. Department of Labor reported increased prevailing wage levels for H-1B and PERM employment-based visa filings, raising financial thresholds for Indian workers.",
+      "source": "Ogletree",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTWlKeGVtTjhtNEdvcVZXQTg1YnIwLWl1cUlacnc5cWVCUV8zV1Z3dkRWTGZFZllLYUZmdC1ibEJZcmFqVllQTnkwaFNGT2k5WjJMenc3MHlrZUNKNFFEYjFCUjhoWUVmdEJfTVhkaGI3TWxBQmxOVFBZWE1Kclh3M3daQ1pVQmtIeTlvRHBRSmI2TTRJalNnZFdFbU5lTVV2aEVXd0VXR1FVei1vRkdCQW9lckxKb2pFVjZrUHQzZThEYkZTdFJqZXZKeHhaVWxaNGtiVDhxRQ?oc=5"
     },
     {
       "id": "20261211-australia-australian-visa-fees-increase-to-1-5",
@@ -430,17 +441,6 @@
       "summary": "Australia has introduced a new visa rule preventing visitors from switching to other visa categories.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEJBcGx5VURjYkk4NC0yUzg2bFJOSUI5Mk9qekpIZ0lIb0NwRXg1emhJTzBWZktvbTNXVGpWeFQ3V2ppQ1NwTzJxMVdONGNSUEJWbUxRSHpNaTB3b0RPdGdOOG1iNW92QUhPUFlhdERiTEM2bFFYN25acmtpNjJxQXlneUlKaEZRTVQ4Y21yc3U?oc=5"
-    },
-    {
-      "id": "20261129-australia-australia-increases-student-and-grad",
-      "date": "2026-11-29",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia increases student and graduate visa fees",
-      "summary": "Australia reported to have raised fees for student and graduate visa categories, though specific amounts were not disclosed in the headline.",
-      "source": "Times Higher Education",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGwzZ09RbmMwa3pQTXVYdDdqMUZwSGtOaHNqc3h3cThzZ2FKckxWTnJKeENaZG93NUFmaXVjdUpUbUhEWTJwYTR2SWVmWnNVUUt3cFVEeTMyYVJ5bW1EUHVhMnBOdmRoU0tsNjVsdWJBVVJsNHFnTkNHd0E0SU1ndHFOaDdfWjlxUC1HUjNJelN6ZWdZ?oc=5"
     }
   ]
 }
