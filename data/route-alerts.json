@@ -1,7 +1,18 @@
 {
-  "checked_at": "2026-12-19T02:15:11.435+05:30",
+  "checked_at": "2026-12-20T02:15:10.171+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261219-australia-tasmania-tightens-graduate-visa-and",
+      "date": "2026-12-19",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Rule change",
+      "title": "Tasmania tightens graduate visa and skilled migration rules",
+      "summary": "Tasmania reported tightened eligibility criteria for graduate visas and residence requirements, alongside revised skilled migration priority settings.",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQV9odHlpMDNBTnF4NnlPR0RmN1lsTVBpU0d0QWtackFfUnVYcnFaek5UYkJkYWFqdG5QX2tET3oxQVNLMmdmaUROSkhxcVRHMm9KdGxVU3ZyVnVkWUtHZXRTMHFsV3JyRVV4Qmd4OUtENU9wbmhXN3JmbF9OUDFlRGR4clo2aHAyQnZWcGxqeTQtSTJabGY5aUxDMU1veG9BQlBGOFROYkdIbnI3dEZ1RVlJUW1LaHVtaXF0M1M5RDFmLU9IZllqLVY4M0o0Sjd0YmV0WU4zcl93SWJkUmhaY3k1N28xbmRjNlQ0SDc0UTNZU3JhX1FvY0NhZ2thWmxtY1BrZkFRVC1hSXlVcjZjVDh6MNIBmAJBVV95cUxNZTVES0s2VkVBZGE5LW9WdmNNMUw1clNDVXJ2ZHpYQkRXS3RkOVFic3lrbF94WHdRWUxlWkh2RmhTQW4wR205N0FYVzNQZXNaZ2FUR1lnbGwwcF90TDdPUWNwcEs1amhPUEFIMDhKWWllUk1QbGlOQ25FTnVXVWlXREkzeGZnODYydEh2UkJfd3c3bHd5eGx0UWg4UzRmejlGMkU4Mk8yLWlMal9ObGJKOENCczJ4cXNWOVUwV0drMVktSWZreDlFc050d0lnX3pHR3g3U28wZ2Q2SzRyMmFQVU9vMzl1R2J0M0JQZjMzbkZQaHYwaDhCSGp5S1VGYlV0YUx2Y3BlVU8zU29GWXctUFBnSWZ0VHlP?oc=5"
+    },
     {
       "id": "20261216-australia-australia-tightens-skills-assessment",
       "date": "2026-12-16",
@@ -9,40 +20,40 @@
       "slug": "australia",
       "kind": "Rule change",
       "title": "Australia tightens skills assessment deadline, overhauls PR points",
-      "summary": "Australia reported tightened skills assessment deadlines and an overhaul of the permanent residence points test effective July 2027, affecting Indian skilled migration applicants.",
+      "summary": "Australia reported tightened skills assessment deadlines and an overhaul to the permanent residency points test effective July 2027.",
       "source": "EdexLive",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmRoY05qWHZxNzM4b3FHTVYtTWx1cmxsYnpqZGxEeERmMUpNdFZJNkJxaDViWHoyN2ItRkdWaDAwUUc0TXlzb1FVbW1lU3VQcHJHQlVCdktadDFDS2IxY2RYTVFacTNrX1FiZE9EU0JWWUQ5MEJqcTNoUUUzWnROU0ZXNlVkcEFCV1R4dzR1Rk1mYXhUMkZ4UlNFbDhzUjUxU2p0UkpzREliRkltdUNvT3BkSGxiZ9IBwwFBVV95cUxOcUJqQzhGYkczX2h4M04yOUVxbmo3ODY2V0Fwamd3UER4LWVDRlNMSEJfenQtQmdkQXVQbjg5TjNhcnlYLWlkSEJ2eWREWk9aTy1GdzRBUVBNM0pjUjJCTl9Hemg3UjJzZ01fcE8tLWktRW0yWC1DOUE3TUxFbFYwSm9kN28tc2FUUE5mV3dINTczcWstS2hHVkQxSFNUYTI2MFBUSFlDT3ktd3lOXzBkbG5HdjdRWWdTRzR1UXo1eUg3aFU?oc=5"
     },
     {
-      "id": "20261215-canada-canada-2027-study-permit-rules-pal-r",
+      "id": "20261215-canada-ircc-2027-study-permit-rules-pal-reu",
       "date": "2026-12-15",
       "country": "Canada",
       "slug": "canada",
       "kind": "Rule change",
-      "title": "Canada 2027 study permit rules: PAL reuse and refunds",
-      "summary": "Canada reported changes to 2027 study permit rules including modifications to Provincial Attestation Letter reuse and cap refund policies, affecting Indian student applicants.",
+      "title": "IRCC 2027 study permit rules: PAL reuse and cap refunds",
+      "summary": "IRCC reported changes to 2027 study permit rules affecting PAL reuse eligibility and cap refund procedures for applicants.",
       "source": "ImmigCanada Immigration Consulting Services",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVHF2ZkxwaHR5M2JsdXJUVVQ0ODFXbEFCMDgybVdjXzB4REUxV3VwLUF4d0J4MnhfZEtmcERFdFE3OUdySkJEQ21ubWRyVHFRZE9JQk45bTdVUGJWQWhPRWtnMnd1bHB3dkFlT0NNTTliQ25YRkZvM2d6d1RWNlpyYg?oc=5"
     },
     {
-      "id": "20261215-australia-australia-adds-a-1-500-surcharge-to",
+      "id": "20261215-australia-australia-introduces-a-1-500-surchar",
       "date": "2026-12-15",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia adds A$1,500 surcharge to nine visa categories",
-      "summary": "Australia reported a new A$1,500 surcharge affecting nine visa categories, increasing costs for Indian applicants in multiple visa streams.",
+      "title": "Australia introduces A$1,500 surcharge across nine visa categories",
+      "summary": "Australia reported a new A$1,500 surcharge affecting nine visa categories, increasing costs for affected applicants.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTVWSUVUX0JZZ19zNHAzOXhWTEJVQjlyQ0pSd1ZvbmlsZnk0RU10OFp5TnZ2Vjhmd1lzQzlXUzJaUXB5bHZIckdNTk1oazZ3ZWhBakdCWXU1aTg0Q0VfUmNDQjRaZkk4Umd4QTJvdVRwY3l3NjBrQjFaUWpDN05ZVHh1TW1YQklBMUtRaWpVZ3dubTAzMTd6V0dlbjZQQQ?oc=5"
     },
     {
-      "id": "20261214-uk-uk-work-visa-eligible-occupations-cu",
+      "id": "20261214-uk-uk-work-visa-eligible-occupations-fa",
       "date": "2026-12-14",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Rule change",
-      "title": "UK work visa eligible occupations cut from 200 to 28",
-      "summary": "UK work visa rules reported to tighten from January 2027, with eligible occupations significantly reduced from 200 to 28, affecting Indian skilled workers.",
+      "title": "UK work visa eligible occupations fall from 200 to 28",
+      "summary": "UK reported significant tightening of work visa rules from January 2027, reducing eligible occupations from 200 to 28 categories.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajEzOGs0MGJYcU81VUtNOU9BSkVDVUlSMTJxXzh2d2xyNnZEZHRUZ29JajMwdnNoelp4T1R6cTM0eW1OaDQxZ0QyYTJlandhWEg3N2lEVVVodHFjeGRFbWtZelZwMTRqS0pRc2VidF9zbGN1UG5ibldyMmRYZjdpQVdWR3lZV3RhUDNTbGMzV284Q1c0QmhRcnRzRVp3X09CUXZCUWpsUEdETHFHVlA4S1JQVHJkaG9Gd3Y0QUNCVFpEZUZQTUhxc1Z5X1FRa3RTSnExRFBrLWlRVlQ5SWVhbThRUFA4Z9IB6wFBVV95cUxPaTRVQjBIMl9ONHVEQjdBdnlYbFY2SU5GcENfcmNwMkI3OWVsMmdMR3Y4WUIzUUhrYnBpeDVvbURvOGhqWVdSRGdrNEVLeFlQYVBsYmxWRzljelUySGxILUpHck80bzYxRnp4Y3R5WHBkdjl4TkNYRFdGSGVpVXNUZkFoenJDZWh5eWlSQkVFOFVFY1ZNS0VpUUZYN3pGVjVzd3o0SE9aR2RuTHlXT1dYcE9DcS1nVFV5YUNpa3VVYnY4NktnTHp5Um9BTTRoLVFYZm9UVjVkajR3OWhpaU12NUhhb0l0X2phUG53?oc=5"
     },
@@ -58,13 +69,13 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zY3UzMHVyYUZEOXJpVU0tZm1SMmRyV1RqUkhGdkY4TkVPVlh6QmhaZU5sTXJfdWs3TWkyR1JkWlBudHJZdjhlTDZHSEhnVDQ3SnhJeHN0VXJHa3N2VG1lb1RNdEFHb2xrY2VfeGctQ00?oc=5"
     },
     {
-      "id": "20261213-canada-ircc-processing-times-drop-for-tempo",
+      "id": "20261213-canada-ircc-processing-times-drop-across-te",
       "date": "2026-12-13",
       "country": "Canada",
       "slug": "canada",
-      "kind": "Timeline change",
-      "title": "IRCC processing times drop for temporary visas",
-      "summary": "Canada's immigration authority reported processing times have decreased across temporary visa categories as of December 2026, affecting Indian applicants seeking temporary residence.",
+      "kind": "Processing trend",
+      "title": "IRCC processing times drop across temporary visas",
+      "summary": "IRCC reported processing times have decreased for temporary visa categories as of December 2026, indicating faster application handling across multiple visa streams.",
       "source": "ImmigCanada Immigration Consulting Services",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUNnOTBVNDZoNDdrckFnQ3VfRUpqVFpHNWJBeVhGNlBUblg2YWJCRlZka1ZNZlRHdVlWdms2enZ4VENNb3VpWVdDaTN5TmE1eEgzeUh0YXVEdlFONzBMSUsxNld1bGZqOGw5LTctQkd2bHBGenJmZUhZdXZSb1RGR3RRVmpyOTFVVkdpZG1zNlIzS01iYTJNVkx1akptOGU0?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "New Zealand has announced a new visa age rule for foreign partners, affecting nine visa categories.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2F0LVE0S2JXbDdvWWdBWDRuTFNNb0VJRXJ0MTROVkVweHVHSkV0OURqU3BUVWNjbnZyUVJpV0ZTMGl1T3VXVzNVd0o4dVFQZ2hOSGJNWWpJanV6eG9MQmJjMW9qMWs2M01CODJaZzB2VWpyNHZoWUFwdlhta2FBb08wdFUycHdkSTRRc3BDWTA4aXVkckxiZnZjalB2anZTREE?oc=5"
-    },
-    {
-      "id": "20261129-australia-australia-restricts-visitor-visa-swi",
-      "date": "2026-11-29",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia restricts visitor visa switching to other visas",
-      "summary": "Australia has introduced a new visa rule preventing visitors from switching to other visa categories.",
-      "source": "Yen News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEJBcGx5VURjYkk4NC0yUzg2bFJOSUI5Mk9qekpIZ0lIb0NwRXg1emhJTzBWZktvbTNXVGpWeFQ3V2ppQ1NwTzJxMVdONGNSUEJWbUxRSHpNaTB3b0RPdGdOOG1iNW92QUhPUFlhdERiTEM2bFFYN25acmtpNjJxQXlneUlKaEZRTVQ4Y21yc3U?oc=5"
     }
   ]
 }
