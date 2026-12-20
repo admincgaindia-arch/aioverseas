@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-20T02:15:10.171+05:30",
+  "checked_at": "2026-12-21T02:15:09.200+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261219-australia-tasmania-tightens-graduate-visa-and",
+      "id": "20261219-australia-tasmania-tightens-graduate-visa-elig",
       "date": "2026-12-19",
       "country": "Australia",
       "slug": "australia",
       "kind": "Rule change",
-      "title": "Tasmania tightens graduate visa and skilled migration rules",
-      "summary": "Tasmania reported tightened eligibility criteria for graduate visas and residence requirements, alongside revised skilled migration priority settings.",
+      "title": "Tasmania tightens graduate visa eligibility and residence rules",
+      "summary": "Tasmania reported changes to graduate visa eligibility criteria and residence requirements for skilled migration. The state has tightened rules affecting visa holders seeking to remain in the region.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQV9odHlpMDNBTnF4NnlPR0RmN1lsTVBpU0d0QWtackFfUnVYcnFaek5UYkJkYWFqdG5QX2tET3oxQVNLMmdmaUROSkhxcVRHMm9KdGxVU3ZyVnVkWUtHZXRTMHFsV3JyRVV4Qmd4OUtENU9wbmhXN3JmbF9OUDFlRGR4clo2aHAyQnZWcGxqeTQtSTJabGY5aUxDMU1veG9BQlBGOFROYkdIbnI3dEZ1RVlJUW1LaHVtaXF0M1M5RDFmLU9IZllqLVY4M0o0Sjd0YmV0WU4zcl93SWJkUmhaY3k1N28xbmRjNlQ0SDc0UTNZU3JhX1FvY0NhZ2thWmxtY1BrZkFRVC1hSXlVcjZjVDh6MNIBmAJBVV95cUxNZTVES0s2VkVBZGE5LW9WdmNNMUw1clNDVXJ2ZHpYQkRXS3RkOVFic3lrbF94WHdRWUxlWkh2RmhTQW4wR205N0FYVzNQZXNaZ2FUR1lnbGwwcF90TDdPUWNwcEs1amhPUEFIMDhKWWllUk1QbGlOQ25FTnVXVWlXREkzeGZnODYydEh2UkJfd3c3bHd5eGx0UWg4UzRmejlGMkU4Mk8yLWlMal9ObGJKOENCczJ4cXNWOVUwV0drMVktSWZreDlFc050d0lnX3pHR3g3U28wZ2Q2SzRyMmFQVU9vMzl1R2J0M0JQZjMzbkZQaHYwaDhCSGp5S1VGYlV0YUx2Y3BlVU8zU29GWXctUFBnSWZ0VHlP?oc=5"
     },
@@ -47,13 +47,13 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTVWSUVUX0JZZ19zNHAzOXhWTEJVQjlyQ0pSd1ZvbmlsZnk0RU10OFp5TnZ2Vjhmd1lzQzlXUzJaUXB5bHZIckdNTk1oazZ3ZWhBakdCWXU1aTg0Q0VfUmNDQjRaZkk4Umd4QTJvdVRwY3l3NjBrQjFaUWpDN05ZVHh1TW1YQklBMUtRaWpVZ3dubTAzMTd6V0dlbjZQQQ?oc=5"
     },
     {
-      "id": "20261214-uk-uk-work-visa-eligible-occupations-fa",
+      "id": "20261214-uk-uk-work-visa-eligible-occupations-cu",
       "date": "2026-12-14",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Rule change",
-      "title": "UK work visa eligible occupations fall from 200 to 28",
-      "summary": "UK reported significant tightening of work visa rules from January 2027, reducing eligible occupations from 200 to 28 categories.",
+      "title": "UK work visa eligible occupations cut from 200 to 28",
+      "summary": "UK work visa rules tighten from January 2027, with eligible occupations significantly reduced. The change narrows the scope of roles qualifying for skilled worker visas.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajEzOGs0MGJYcU81VUtNOU9BSkVDVUlSMTJxXzh2d2xyNnZEZHRUZ29JajMwdnNoelp4T1R6cTM0eW1OaDQxZ0QyYTJlandhWEg3N2lEVVVodHFjeGRFbWtZelZwMTRqS0pRc2VidF9zbGN1UG5ibldyMmRYZjdpQVdWR3lZV3RhUDNTbGMzV284Q1c0QmhRcnRzRVp3X09CUXZCUWpsUEdETHFHVlA4S1JQVHJkaG9Gd3Y0QUNCVFpEZUZQTUhxc1Z5X1FRa3RTSnExRFBrLWlRVlQ5SWVhbThRUFA4Z9IB6wFBVV95cUxPaTRVQjBIMl9ONHVEQjdBdnlYbFY2SU5GcENfcmNwMkI3OWVsMmdMR3Y4WUIzUUhrYnBpeDVvbURvOGhqWVdSRGdrNEVLeFlQYVBsYmxWRzljelUySGxILUpHck80bzYxRnp4Y3R5WHBkdjl4TkNYRFdGSGVpVXNUZkFoenJDZWh5eWlSQkVFOFVFY1ZNS0VpUUZYN3pGVjVzd3o0SE9aR2RuTHlXT1dYcE9DcS1nVFV5YUNpa3VVYnY4NktnTHp5Um9BTTRoLVFYZm9UVjVkajR3OWhpaU12NUhhb0l0X2phUG53?oc=5"
     },
