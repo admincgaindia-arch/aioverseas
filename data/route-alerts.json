@@ -1,26 +1,37 @@
 {
-  "checked_at": "2026-12-21T02:15:09.200+05:30",
+  "checked_at": "2026-12-22T02:15:09.500+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261219-australia-tasmania-tightens-graduate-visa-elig",
+      "id": "20261221-canada-canada-raises-student-funds-requirem",
+      "date": "2026-12-21",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Threshold change",
+      "title": "Canada raises student funds requirement to CAD 23,448",
+      "summary": "Canada has increased the financial threshold for student visa applicants to CAD 23,448. The UK has separately shortened its graduate visa validity to 18 months.",
+      "source": "FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2lvWUxkSWFoWlVtR05lODYxYS1wT1d0dWx4UnVhYXByeFdFM1BXZ3Bxem1pclJvRWwtVm9TYXMyM0pCSzVhbGpaQ294WGx6cEtPbHh6X1NoYXhGV0ozbklWVWhGZC1NLUlGN2lyV0Z2dnpEU2VWQzNuWS0xcHpPdWVENjJXc1FHYl9yc1lxdjVVYWluN2JnRmloWEZXdw?oc=5"
+    },
+    {
+      "id": "20261219-australia-tasmania-tightens-graduate-visa-and",
       "date": "2026-12-19",
       "country": "Australia",
       "slug": "australia",
       "kind": "Rule change",
-      "title": "Tasmania tightens graduate visa eligibility and residence rules",
-      "summary": "Tasmania reported changes to graduate visa eligibility criteria and residence requirements for skilled migration. The state has tightened rules affecting visa holders seeking to remain in the region.",
+      "title": "Tasmania tightens graduate visa and skilled migration rules",
+      "summary": "Tasmania has tightened eligibility criteria for graduate visas and residence rules, and adjusted skilled migration priorities. Specific changes reported but details limited in headline.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQV9odHlpMDNBTnF4NnlPR0RmN1lsTVBpU0d0QWtackFfUnVYcnFaek5UYkJkYWFqdG5QX2tET3oxQVNLMmdmaUROSkhxcVRHMm9KdGxVU3ZyVnVkWUtHZXRTMHFsV3JyRVV4Qmd4OUtENU9wbmhXN3JmbF9OUDFlRGR4clo2aHAyQnZWcGxqeTQtSTJabGY5aUxDMU1veG9BQlBGOFROYkdIbnI3dEZ1RVlJUW1LaHVtaXF0M1M5RDFmLU9IZllqLVY4M0o0Sjd0YmV0WU4zcl93SWJkUmhaY3k1N28xbmRjNlQ0SDc0UTNZU3JhX1FvY0NhZ2thWmxtY1BrZkFRVC1hSXlVcjZjVDh6MNIBmAJBVV95cUxNZTVES0s2VkVBZGE5LW9WdmNNMUw1clNDVXJ2ZHpYQkRXS3RkOVFic3lrbF94WHdRWUxlWkh2RmhTQW4wR205N0FYVzNQZXNaZ2FUR1lnbGwwcF90TDdPUWNwcEs1amhPUEFIMDhKWWllUk1QbGlOQ25FTnVXVWlXREkzeGZnODYydEh2UkJfd3c3bHd5eGx0UWg4UzRmejlGMkU4Mk8yLWlMal9ObGJKOENCczJ4cXNWOVUwV0drMVktSWZreDlFc050d0lnX3pHR3g3U28wZ2Q2SzRyMmFQVU9vMzl1R2J0M0JQZjMzbkZQaHYwaDhCSGp5S1VGYlV0YUx2Y3BlVU8zU29GWXctUFBnSWZ0VHlP?oc=5"
     },
     {
-      "id": "20261216-australia-australia-tightens-skills-assessment",
+      "id": "20261216-australia-australia-overhauls-pr-points-test-t",
       "date": "2026-12-16",
       "country": "Australia",
       "slug": "australia",
       "kind": "Rule change",
-      "title": "Australia tightens skills assessment deadline, overhauls PR points",
-      "summary": "Australia reported tightened skills assessment deadlines and an overhaul to the permanent residency points test effective July 2027.",
+      "title": "Australia overhauls PR points test, tightens assessment deadline",
+      "summary": "Australia has tightened the skills assessment deadline and overhauled the PR points test, effective from July 2027. Changes affect eligibility and assessment processing rules.",
       "source": "EdexLive",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmRoY05qWHZxNzM4b3FHTVYtTWx1cmxsYnpqZGxEeERmMUpNdFZJNkJxaDViWHoyN2ItRkdWaDAwUUc0TXlzb1FVbW1lU3VQcHJHQlVCdktadDFDS2IxY2RYTVFacTNrX1FiZE9EU0JWWUQ5MEJqcTNoUUUzWnROU0ZXNlVkcEFCV1R4dzR1Rk1mYXhUMkZ4UlNFbDhzUjUxU2p0UkpzREliRkltdUNvT3BkSGxiZ9IBwwFBVV95cUxOcUJqQzhGYkczX2h4M04yOUVxbmo3ODY2V0Fwamd3UER4LWVDRlNMSEJfenQtQmdkQXVQbjg5TjNhcnlYLWlkSEJ2eWREWk9aTy1GdzRBUVBNM0pjUjJCTl9Hemg3UjJzZ01fcE8tLWktRW0yWC1DOUE3TUxFbFYwSm9kN28tc2FUUE5mV3dINTczcWstS2hHVkQxSFNUYTI2MFBUSFlDT3ktd3lOXzBkbG5HdjdRWWdTRzR1UXo1eUg3aFU?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "Canada's Post-Graduation Work Permit program fee is set at C$255 for 2026, with CLB 7 language requirement and specific eligible fields of study.",
       "source": "TheRadar",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3FoMUVXa3dJZllZZDJXaDVpMWUwMTFfdDk5OVcyNVVKTmV0VjlDeHJhVHh0RUNRSUd4eVQ0Y0twTW0zWUQzalBVd0hxbnBqZ2JidFlqUm1RS0VUeHh4dFNVS0J0VlRIaGVFNUFJUjUxZkhIaWtINzB1Y3UyeDlEUzFlUmNVVnVaak1aWUdsbm1BYzU0OGtlME85azI4Tk1lNC0zNlVjZV9fY1dTb3AxMkhKQm0wLWc?oc=5"
-    },
-    {
-      "id": "20261129-new-zealand-new-zealand-introduces-new-visa-age",
-      "date": "2026-11-29",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Rule change",
-      "title": "New Zealand introduces new visa age rule for foreign partners",
-      "summary": "New Zealand has announced a new visa age rule for foreign partners, affecting nine visa categories.",
-      "source": "Yen News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2F0LVE0S2JXbDdvWWdBWDRuTFNNb0VJRXJ0MTROVkVweHVHSkV0OURqU3BUVWNjbnZyUVJpV0ZTMGl1T3VXVzNVd0o4dVFQZ2hOSGJNWWpJanV6eG9MQmJjMW9qMWs2M01CODJaZzB2VWpyNHZoWUFwdlhta2FBb08wdFUycHdkSTRRc3BDWTA4aXVkckxiZnZjalB2anZTREE?oc=5"
     }
   ]
 }
