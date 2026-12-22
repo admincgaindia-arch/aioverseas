@@ -1,15 +1,37 @@
 {
-  "checked_at": "2026-12-22T02:15:09.500+05:30",
+  "checked_at": "2026-12-23T02:15:13.501+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261221-canada-canada-raises-student-funds-requirem",
+      "id": "20261222-new-zealand-new-zealand-expands-post-study-work",
+      "date": "2026-12-22",
+      "country": "New Zealand",
+      "slug": "new-zealand",
+      "kind": "Rule change",
+      "title": "New Zealand expands post-study work visa eligibility",
+      "summary": "New Zealand reported expanded eligibility criteria for the Post-Study Work Visa, with new rules established for applicants from various countries.",
+      "source": "GistReel",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3p4NGtZc0RmNHZaRzhmbThBTXptczdTZ2FIZGttMGVQVjV2ZEFTXy1nMDB5QjVnMU81OG1td28yX2Fyc01SNlJkSm9GbVR0UmhhdFo5S2tMOEp4Sm0yZnFPVVNGeEZ6X1FpbXlRUEl1aFZRQkhzM2NtVHo5UjkydkZGZUdGUklpZWMzYmxn?oc=5"
+    },
+    {
+      "id": "20261222-uk-uk-confirms-settlement-reforms-effec",
+      "date": "2026-12-22",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK confirms settlement reforms effective January 2027",
+      "summary": "UK Home Office reported a confirmed timeline for settlement reforms and shortage list changes taking effect in January 2027, affecting skilled worker pathways.",
+      "source": "Pryor Cashman LLP",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU2dlaUF4QzB3VzR1TEExd3BzbUlwbGZlWXYwSENsdFZaV1gxRnNnSjJPMG5tX1VYOHJDb2lxVU41WUtwM1NmTF8wdUVuNy1sYkVSOEJWYUZSZktiXzl3VXQ5dDRpUUNPRlh5ZWxKa3dnRkV0bUQtVWhhUVlUTmtfRi15VGtGRk1yUS1RWlpTdUhoeW85ODhTcmZQSFJ1NGg3VG1FeTRjLWtndmt4Y2VPZnI3aXlyNGRMSmlJNy10aGlnM0xSb3ZSc2RBU01HX1BwbVR4WDNnc0RkTTNV?oc=5"
+    },
+    {
+      "id": "20261221-canada-canada-raises-financial-requirement",
       "date": "2026-12-21",
       "country": "Canada",
       "slug": "canada",
       "kind": "Threshold change",
-      "title": "Canada raises student funds requirement to CAD 23,448",
-      "summary": "Canada has increased the financial threshold for student visa applicants to CAD 23,448. The UK has separately shortened its graduate visa validity to 18 months.",
+      "title": "Canada raises financial requirement to CAD 23,448",
+      "summary": "Canada reported an increase in financial threshold requirements to CAD 23,448. This affects proof of funds requirements for study permit applicants.",
       "source": "FlipItMoney",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2lvWUxkSWFoWlVtR05lODYxYS1wT1d0dWx4UnVhYXByeFdFM1BXZ3Bxem1pclJvRWwtVm9TYXMyM0pCSzVhbGpaQ294WGx6cEtPbHh6X1NoYXhGV0ozbklWVWhGZC1NLUlGN2lyV0Z2dnpEU2VWQzNuWS0xcHpPdWVENjJXc1FHYl9yc1lxdjVVYWluN2JnRmloWEZXdw?oc=5"
     },
@@ -20,9 +42,42 @@
       "slug": "australia",
       "kind": "Rule change",
       "title": "Tasmania tightens graduate visa and skilled migration rules",
-      "summary": "Tasmania has tightened eligibility criteria for graduate visas and residence rules, and adjusted skilled migration priorities. Specific changes reported but details limited in headline.",
+      "summary": "Tasmania reported tightened eligibility and residence rules for graduate visas and changes to skilled migration priorities, affecting post-study work visa holders.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQV9odHlpMDNBTnF4NnlPR0RmN1lsTVBpU0d0QWtackFfUnVYcnFaek5UYkJkYWFqdG5QX2tET3oxQVNLMmdmaUROSkhxcVRHMm9KdGxVU3ZyVnVkWUtHZXRTMHFsV3JyRVV4Qmd4OUtENU9wbmhXN3JmbF9OUDFlRGR4clo2aHAyQnZWcGxqeTQtSTJabGY5aUxDMU1veG9BQlBGOFROYkdIbnI3dEZ1RVlJUW1LaHVtaXF0M1M5RDFmLU9IZllqLVY4M0o0Sjd0YmV0WU4zcl93SWJkUmhaY3k1N28xbmRjNlQ0SDc0UTNZU3JhX1FvY0NhZ2thWmxtY1BrZkFRVC1hSXlVcjZjVDh6MNIBmAJBVV95cUxNZTVES0s2VkVBZGE5LW9WdmNNMUw1clNDVXJ2ZHpYQkRXS3RkOVFic3lrbF94WHdRWUxlWkh2RmhTQW4wR205N0FYVzNQZXNaZ2FUR1lnbGwwcF90TDdPUWNwcEs1amhPUEFIMDhKWWllUk1QbGlOQ25FTnVXVWlXREkzeGZnODYydEh2UkJfd3c3bHd5eGx0UWg4UzRmejlGMkU4Mk8yLWlMal9ObGJKOENCczJ4cXNWOVUwV0drMVktSWZreDlFc050d0lnX3pHR3g3U28wZ2Q2SzRyMmFQVU9vMzl1R2J0M0JQZjMzbkZQaHYwaDhCSGp5S1VGYlV0YUx2Y3BlVU8zU29GWXctUFBnSWZ0VHlP?oc=5"
+    },
+    {
+      "id": "20261219-uk-uk-introduces-10-year-settlement-rul",
+      "date": "2026-12-19",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK introduces 10-year settlement rule changes",
+      "summary": "UK reported new settlement rules effective December 2026, including a 10-year settlement rule affecting skilled workers and other visa categories.",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazhDUkZ5cFhwSjhmMlN4b2xTOG8tVDVtWUF3cUN5MDhCb0pyc3AyM1phTkV5dk5MU202WGx5UnNxRm0tMzhqTHhOeUgydDZwSHIxZEVzUWRIMlpqVGZMMVI5LW1fRnNETmNSYjZwdjhCdDhnS1FpUC01TmtrcDN6Z2Zvd0R2NFhrSWJzMmRYV09jTWJ2enM4UmdPRDBwdXA2WUhiRXBwOVZXa2lGME1VT2dSVTFyQ2NBSnZleENXTXh3bVJzY193aW4xUEg1d3BzYjFabw?oc=5"
+    },
+    {
+      "id": "20261217-australia-australia-introduces-no-further-stay",
+      "date": "2026-12-17",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Rule change",
+      "title": "Australia introduces no further stay rule for visitor visas",
+      "summary": "Australia reported a new no further stay rule for visitor visas. The change affects visitor visa conditions and eligibility for subsequent applications or status changes.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTURwMl9rZDdXY3gxd085UGx4RlZCLVA2aU9zeEQ2MFU2TXYwRGY5aWZKdVgyeGkyRGJPbDhwWDNnVmoyWkhkMlhJaldVV3hKMUxWelRvelcteUowNEJnR3p3MDVHSjNVRzgzYlRPeFdyNktYelhabzNYM0RlN1RuNFAtY2RRMnJ5bHN4YmJMMFJvUGRfaXplQWFtckp2QVdkaFdtNTlZTmt0Zw?oc=5"
+    },
+    {
+      "id": "20261217-uk-uk-implements-new-settlement-rules-f",
+      "date": "2026-12-17",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK implements new settlement rules for skilled workers",
+      "summary": "UK reported new settlement rules for skilled workers effective December 2026, changing pathways to indefinite leave to remain.",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFNRXVrUXB6ZUFQMk9zeGc2VE13c2NaZFl1LThISUI5WkZuaWRsRmc3RnBEclBjUTRzNk9SNDI1V2o1eFdJZkJUbjVRampRa2JCUTNXQWtJWHFaX1VNMUtzeldVUXZZWEVYYnE0ZXprdUhWV3FCbHR2VXhha3VrM2FhVUNkS2hreE0zLWY4TTlWZ1NZblRfLTlManJGOVZMdjRJb250NnUwTlNfZkRBWTV2SWlneU4wd1hEUllnSWgzTEpnajNHbmFHZUVDS3BWcTdSRw?oc=5"
     },
     {
       "id": "20261216-australia-australia-overhauls-pr-points-test-t",
@@ -386,61 +441,6 @@
       "summary": "Australia reported introduction of an additional AUD $1,500 onshore processing charge for student visa applicants, increasing total costs for Indian students applying from within Australia.",
       "source": "The PIE News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
-    },
-    {
-      "id": "20261201-canada-canada-increases-application-fees-fo",
-      "date": "2026-12-01",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada increases application fees for six immigration categories",
-      "summary": "Canada reported fee increases for six immigration categories effective December 1, 2026. Specific amounts were not disclosed in the headline.",
-      "source": "Peoples Gazette Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT002QVNaS1ZNWFVva2tHbTJJNjdTTkpuSFZlVThPdkhsTzhGUkc3ZmFiR29uLU1yTEtMTUhzRWdSdmFOZ1Y2VVBvN0FUSGZVNjhxQUlhNExSU0NROGNGZWdYZk5HZDcwM2xCZVRzNVVfMXFpQnhCUDBBRDUyY3V6aW1LSWR3OWZyMVJXMlRsZlpIaTRReEtHYUxPT09tbVdJM2s0TmF1bw?oc=5"
-    },
-    {
-      "id": "20261130-australia-australia-hikes-onshore-student-visa",
-      "date": "2026-11-30",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia hikes onshore student visa fee to Rs 2.49 lakh",
-      "summary": "Australia reported an increase in onshore student visa fees to Rs 2.49 lakh, representing a 463% rise over two years for Indian applicants.",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazZibHVrdDZ0X2NzdGVmcXJkanRJNXpKZU9nSldfYWxJWXM0Z0N3aFIyVkROSlhDMHdjMWZWVVFKZ0JNd0I3QWFkUUtlVWQtRTFaYzVSRUx5djhFaWg1Y3NzbXF3Z3RaQlRwd3lER0ZTQmZfbkozRUxYc1pkMWoyS3hXbF9TQWNlbDE4aWtoRU9TWUxfaWkwNGlPX3IyMFJYZXhTWWJ2YlNPU2R3bThDSDFYRXBDZGphZDJ4UGVFV25MQkt5RHhqWnpITlpTcExvXzZTMdIB2gFBVV95cUxQZjJ4dkl3TDFxUXNJTWM3YkQwZzIxSnVGcHFIQmlOQ0RkYU5NRzVJSk11ZjNIc0ZHOUswQ0hrYUZLRy0xenM0T0Fyd1JiWlFzanlHUXNpamdXRl9ubXRocklkWkxCaW5xWnRhcFBoNFhKTmhjNFlBcFhPcEZORHhXQVg3eGk1R0d1RU13RFJoTUQ5RGRwT1RiVHNiOGJzWTl0bFk0dERYVGFPZ2hweFN6ZnZ3TFJPN0d6dkxPR3lST1FFaFlNZTl1S0RGMElNSGozbGlpX0htVkh1dw?oc=5"
-    },
-    {
-      "id": "20261130-canada-six-canada-immigration-fee-increases",
-      "date": "2026-11-30",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Six Canada immigration fee increases effective December 1",
-      "summary": "Six Canadian immigration categories reported fee increases taking effect December 1, 2026. The specific new fee amounts were not detailed in the report.",
-      "source": "INC News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1RScVFBVDY4SE1qMk5YYUthNTMydVZlaGRYTlNDdFJZbEs0a0VTb25DYlN6d3FmazZFNnFuSGY4bVdTRmpkTWcxU2JlUldiTldZMTBtTzBnRmZ6LU8wVnNacVUwTkJvYVRhWWM5QUJRZkE1TmJTb0hZS2JmMWFSNQ?oc=5"
-    },
-    {
-      "id": "20261130-australia-australia-raises-onshore-visa-fees-b",
-      "date": "2026-11-30",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia raises onshore visa fees by A$1,500",
-      "summary": "Australia reported raising onshore visa application fees by A$1,500 across several visa categories, affecting applicants already in the country.",
-      "source": "OnlineKhabar English News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iYUJDNGNzRGsybl9FZVB1VHM3aWlscEg1UjJ3NGI5YkRWdkhxNlpYWWpfcm1zdzcwNm9sNVA3Y0Z5MGZ2Q2lwbWI2RnlTSVg1MS12aFFUQ29Id0o2Z2xtQnVoRkd0RjBRYkdqUGQ1aks?oc=5"
-    },
-    {
-      "id": "20261129-canada-canada-pgwp-fee-set-at-c-255-for-202",
-      "date": "2026-11-29",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada PGWP fee set at C$255 for 2026",
-      "summary": "Canada's Post-Graduation Work Permit program fee is set at C$255 for 2026, with CLB 7 language requirement and specific eligible fields of study.",
-      "source": "TheRadar",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3FoMUVXa3dJZllZZDJXaDVpMWUwMTFfdDk5OVcyNVVKTmV0VjlDeHJhVHh0RUNRSUd4eVQ0Y0twTW0zWUQzalBVd0hxbnBqZ2JidFlqUm1RS0VUeHh4dFNVS0J0VlRIaGVFNUFJUjUxZkhIaWtINzB1Y3UyeDlEUzFlUmNVVnVaak1aWUdsbm1BYzU0OGtlME85azI4Tk1lNC0zNlVjZV9fY1dTb3AxMkhKQm0wLWc?oc=5"
     }
   ]
 }
