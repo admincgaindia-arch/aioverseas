@@ -1,7 +1,51 @@
 {
-  "checked_at": "2026-12-23T02:15:13.501+05:30",
+  "checked_at": "2026-12-24T02:15:14.512+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261223-uk-uk-updates-english-test-validity-and",
+      "date": "2026-12-23",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK updates English test validity and citizenship exam centres",
+      "summary": "UK has updated rules governing English language test validity periods and approved test centres for citizenship applications.",
+      "source": "Yen News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2FqaDBWVzJnMWpINDlzSHZqdkhqNGcyUUpGaExJTUpxeVE4VzhJUTl3bW1TTUl5VktjNnE4ZTlDX0NuYzNIR2RYTk04a2Z2bnp4WFdrUWI4NFUwNDJZM3RzV1JVWFFTZUZkR1RGSzFmZHJtMXE1STlwQ2MzQkZHS2ZkZFJUMm43UjlsUlVhX1R1R2RrZVRtYWN0bnAzWlBKLXZaSWVlVlpnN1hqRFM0blF3RFJLZ0pITGVUTld0ZnI2aFdBalE?oc=5"
+    },
+    {
+      "id": "20261222-uk-uk-confirms-settlement-reforms-and-s",
+      "date": "2026-12-22",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK confirms settlement reforms and shortage list changes for January",
+      "summary": "UK Home Office has confirmed a timeline for settlement reforms and changes to the shortage occupation list, effective January 2027.",
+      "source": "Pryor Cashman LLP",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU2dlaUF4QzB3VzR1TEExd3BzbUlwbGZlWXYwSENsdFZaV1gxRnNnSjJPMG5tX1VYOHJDb2lxVU41WUtwM1NmTF8wdUVuNy1sYkVSOEJWYUZSZktiXzl3VXQ5dDRpUUNPRlh5ZWxKa3dnRkV0bUQtVWhhUVlUTmtfRi15VGtGRk1yUS1RWlpTdUhoeW85ODhTcmZQSFJ1NGg3VG1FeTRjLWtndmt4Y2VPZnI3aXlyNGRMSmlJNy10aGlnM0xSb3ZSc2RBU01HX1BwbVR4WDNnc0RkTTNV?oc=5"
+    },
+    {
+      "id": "20261222-uk-uk-eta-requirement-extended-to-irish",
+      "date": "2026-12-22",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK ETA requirement extended to Irish citizens from January 5",
+      "summary": "UK introduces new Electronic Travel Authorisation requirement for Irish citizens, effective January 5, 2027.",
+      "source": "Travel Tourister",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFNlSllVVzRoajB3a242YTFfeDhEQ01tNFlfMHl3aE4tamR4NHNxY0xrbWlvUnNCVUQ3d0hEQ0tHSU1FYWdra25VRmplQnpFMV8taS1sRUg2YmFISUlURlhIRUljT3E0dUZRYVU1bHpJczd3eldpdm9aeDdtbE05RG9wcTE4ZnlTOGY3NEk5X293RExOZXlGTEoyRXRWQQ?oc=5"
+    },
+    {
+      "id": "20261222-uk-uk-changes-10-year-settlement-rule-a",
+      "date": "2026-12-22",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK changes 10-year settlement rule and other immigration policies",
+      "summary": "UK has modified its settlement rules, including changes to the 10-year requirement for Indefinite Leave to Remain, effective December 2026.",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazhDUkZ5cFhwSjhmMlN4b2xTOG8tVDVtWUF3cUN5MDhCb0pyc3AyM1phTkV5dk5MU202WGx5UnNxRm0tMzhqTHhOeUgydDZwSHIxZEVzUWRIMlpqVGZMMVI5LW1fRnNETmNSYjZwdjhCdDhnS1FpUC01TmtrcDN6Z2Zvd0R2NFhrSWJzMmRYV09jTWJ2enM4UmdPRDBwdXA2WUhiRXBwOVZXa2lGME1VT2dSVTFyQ2NBSnZleENXTXh3bVJzY193aW4xUEg1d3BzYjFabw?oc=5"
+    },
     {
       "id": "20261222-new-zealand-new-zealand-expands-post-study-work",
       "date": "2026-12-22",
@@ -14,26 +58,26 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3p4NGtZc0RmNHZaRzhmbThBTXptczdTZ2FIZGttMGVQVjV2ZEFTXy1nMDB5QjVnMU81OG1td28yX2Fyc01SNlJkSm9GbVR0UmhhdFo5S2tMOEp4Sm0yZnFPVVNGeEZ6X1FpbXlRUEl1aFZRQkhzM2NtVHo5UjkydkZGZUdGUklpZWMzYmxn?oc=5"
     },
     {
-      "id": "20261222-uk-uk-confirms-settlement-reforms-effec",
-      "date": "2026-12-22",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Timeline change",
-      "title": "UK confirms settlement reforms effective January 2027",
-      "summary": "UK Home Office reported a confirmed timeline for settlement reforms and shortage list changes taking effect in January 2027, affecting skilled worker pathways.",
-      "source": "Pryor Cashman LLP",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU2dlaUF4QzB3VzR1TEExd3BzbUlwbGZlWXYwSENsdFZaV1gxRnNnSjJPMG5tX1VYOHJDb2lxVU41WUtwM1NmTF8wdUVuNy1sYkVSOEJWYUZSZktiXzl3VXQ5dDRpUUNPRlh5ZWxKa3dnRkV0bUQtVWhhUVlUTmtfRi15VGtGRk1yUS1RWlpTdUhoeW85ODhTcmZQSFJ1NGg3VG1FeTRjLWtndmt4Y2VPZnI3aXlyNGRMSmlJNy10aGlnM0xSb3ZSc2RBU01HX1BwbVR4WDNnc0RkTTNV?oc=5"
-    },
-    {
-      "id": "20261221-canada-canada-raises-financial-requirement",
+      "id": "20261221-canada-canada-raises-student-visa-funds-req",
       "date": "2026-12-21",
       "country": "Canada",
       "slug": "canada",
       "kind": "Threshold change",
-      "title": "Canada raises financial requirement to CAD 23,448",
-      "summary": "Canada reported an increase in financial threshold requirements to CAD 23,448. This affects proof of funds requirements for study permit applicants.",
+      "title": "Canada raises student visa funds requirement to CAD 23,448",
+      "summary": "Canada has increased the financial threshold for student visa applicants to CAD 23,448. The UK has also shortened its graduate visa validity to 18 months.",
       "source": "FlipItMoney",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2lvWUxkSWFoWlVtR05lODYxYS1wT1d0dWx4UnVhYXByeFdFM1BXZ3Bxem1pclJvRWwtVm9TYXMyM0pCSzVhbGpaQ294WGx6cEtPbHh6X1NoYXhGV0ozbklWVWhGZC1NLUlGN2lyV0Z2dnpEU2VWQzNuWS0xcHpPdWVENjJXc1FHYl9yc1lxdjVVYWluN2JnRmloWEZXdw?oc=5"
+    },
+    {
+      "id": "20261221-canada-multiple-countries-update-student-vi",
+      "date": "2026-12-21",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Rule change",
+      "title": "Multiple countries update student visa funds and work limits",
+      "summary": "US, UK, Canada, Australia and New Zealand have introduced new student visa financial requirements, part-time work limits and eligibility rules affecting international applicants.",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPSzlJUGVsZkZHa1VyajdZNnJubm9QNzJxZ3JrN0pmWE9mdmpzblhFT091cjZ6OWVhVVlMRE52TjI3QjdJdDNIaVZjQ3otTGRZUTB6UmJWZzh3c1pPakhuanNHUGlJVXpTOTZDeUU2ZmJOUGE1WjZjQUlTUVZCY2tSMzJHaGVuckNvMU1RR1pudmJkbXRIOThpbGhBSTRwQzl0VEY1SlpxWi0wYnc0VjBieDY3ZFhuQ0hiaWJ3MHQyZU5nRW9HR0NWekVUWXd2QlVMZzFZemxQbFlQU1M0QzViRnN4RW5lR252ajVtb0RoUHViaWJQT2Q2Wm1zVGplYnJPZ0Y4THdGemNUN2o2Y1p5LTZycXhMY3dEYm9ZTVozME1wUnlNMFVadmtkd0dBZ2tySU5DbXJfVGRUYUc4N3fSAcMCQVVfeXFMUEF5WmNlQy1aZnJLSmpxYjIxZUMyOE1kMmxBRWtwbXNKZWpBdjFQZUxla3BoNEdtV2F0LVA1OUo1WHI4LXVIWkh4NVN4NElSN0hwTElVRE5hd1lqcGdQT18yU1B5d09jNmNLbVU1b2E1OHh2R2tETUpOR0NuQ2tzV2Jodk9EUmFzTXkzZ1VIaExDalRRRHlVcWxhMVRJT3NrZ0NlbUloVmd2ZmFDdmVYSkVhUUdtTDJiOUFOOFc0T3ZXZ0VpLWFZNGMxZ2JPclIzaFdDelhmQ2ltT2dlQ3R0TThzV1lGbWRzLW1Fd0xmLWFlcmpxZmc3Y3dNdDNaRGFMU3ZZN0cxVk9GbjhLREtTVERhSEVnVEsyQzV0enh1dm1ITjlJbUNtc1lEZmJUTEZhOTQ4TTQxWGhCb0xITi12NzZMZk0?oc=5"
     },
     {
       "id": "20261219-australia-tasmania-tightens-graduate-visa-and",
@@ -47,15 +91,37 @@
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQV9odHlpMDNBTnF4NnlPR0RmN1lsTVBpU0d0QWtackFfUnVYcnFaek5UYkJkYWFqdG5QX2tET3oxQVNLMmdmaUROSkhxcVRHMm9KdGxVU3ZyVnVkWUtHZXRTMHFsV3JyRVV4Qmd4OUtENU9wbmhXN3JmbF9OUDFlRGR4clo2aHAyQnZWcGxqeTQtSTJabGY5aUxDMU1veG9BQlBGOFROYkdIbnI3dEZ1RVlJUW1LaHVtaXF0M1M5RDFmLU9IZllqLVY4M0o0Sjd0YmV0WU4zcl93SWJkUmhaY3k1N28xbmRjNlQ0SDc0UTNZU3JhX1FvY0NhZ2thWmxtY1BrZkFRVC1hSXlVcjZjVDh6MNIBmAJBVV95cUxNZTVES0s2VkVBZGE5LW9WdmNNMUw1clNDVXJ2ZHpYQkRXS3RkOVFic3lrbF94WHdRWUxlWkh2RmhTQW4wR205N0FYVzNQZXNaZ2FUR1lnbGwwcF90TDdPUWNwcEs1amhPUEFIMDhKWWllUk1QbGlOQ25FTnVXVWlXREkzeGZnODYydEh2UkJfd3c3bHd5eGx0UWg4UzRmejlGMkU4Mk8yLWlMal9ObGJKOENCczJ4cXNWOVUwV0drMVktSWZreDlFc050d0lnX3pHR3g3U28wZ2Q2SzRyMmFQVU9vMzl1R2J0M0JQZjMzbkZQaHYwaDhCSGp5S1VGYlV0YUx2Y3BlVU8zU29GWXctUFBnSWZ0VHlP?oc=5"
     },
     {
-      "id": "20261219-uk-uk-introduces-10-year-settlement-rul",
-      "date": "2026-12-19",
+      "id": "20261217-uk-uk-updates-skilled-worker-route-shor",
+      "date": "2026-12-17",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Rule change",
-      "title": "UK introduces 10-year settlement rule changes",
-      "summary": "UK reported new settlement rules effective December 2026, including a 10-year settlement rule affecting skilled workers and other visa categories.",
+      "title": "UK updates Skilled Worker route shortage lists and eligibility",
+      "summary": "Home Office has announced changes to the Skilled Worker route, including updates to shortage occupation lists and new provisions for prison workers.",
       "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazhDUkZ5cFhwSjhmMlN4b2xTOG8tVDVtWUF3cUN5MDhCb0pyc3AyM1phTkV5dk5MU202WGx5UnNxRm0tMzhqTHhOeUgydDZwSHIxZEVzUWRIMlpqVGZMMVI5LW1fRnNETmNSYjZwdjhCdDhnS1FpUC01TmtrcDN6Z2Zvd0R2NFhrSWJzMmRYV09jTWJ2enM4UmdPRDBwdXA2WUhiRXBwOVZXa2lGME1VT2dSVTFyQ2NBSnZleENXTXh3bVJzY193aW4xUEg1d3BzYjFabw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeExuVDloMWdobjhvczBhQjJ4VWV4N1Vlc011OUpYU0RxbUxoLWQ4REJUamNjOC1ld3NDNWF6QkNKd043Y2l0d1BlYUFrQlprQWZ4NHhlUUZQVzBuVm9lekJGdG00R3IxdFh4anE2NUxFRGNWdU9Zc2pNbF96Zy1GcnpWRkZfdkFvbzVMY1l5ZlhsQ3loaUhMdF9jUDdZX0lRbEFLWDV1VU5MMFlWMF8wdlJTWDlOaGUxbFgycE5fcXBSQTA4Y1BrQk82TGlvQUkzbk9zNWZRUDdGeW5vR2QyWGk4WWMyU3pabS1kQlNRQjU?oc=5"
+    },
+    {
+      "id": "20261217-uk-uk-introduces-new-settlement-rules-f",
+      "date": "2026-12-17",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK introduces new settlement rules for Skilled Workers",
+      "summary": "UK has announced new settlement eligibility rules for Skilled Worker visa holders in December 2026.",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFNRXVrUXB6ZUFQMk9zeGc2VE13c2NaZFl1LThISUI5WkZuaWRsRmc3RnBEclBjUTRzNk9SNDI1V2o1eFdJZkJUbjVRampRa2JCUTNXQWtJWHFaX1VNMUtzeldVUXZZWEVYYnE0ZXprdUhWV3FCbHR2VXhha3VrM2FhVUNkS2hreE0zLWY4TTlWZ1NZblRfLTlManJGOVZMdjRJb250NnUwTlNfZkRBWTV2SWlneU4wd1hEUllnSWgzTEpnajNHbmFHZUVDS3BWcTdSRw?oc=5"
+    },
+    {
+      "id": "20261217-uk-uk-extends-skilled-worker-ilr-requir",
+      "date": "2026-12-17",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Rule change",
+      "title": "UK extends Skilled Worker ILR requirement from five to ten years",
+      "summary": "UK has changed Indefinite Leave to Remain eligibility for Skilled Workers and their families from five years to ten years.",
+      "source": "EasternEye",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOE1jOVFrX3FZdlJzYmNvU0NjLXl5ODZOSERaSXVXU0RvZVV5eHBoT1UzZDJxWmxSQXpqT2RlT0hLNGJQTlBjSGh3Y3JiZDZyNjJMWGpyNklXUGk4ZXdyNWRrblU2U284QTZfNGJtRG9Rb3ZhVXRtVFZrbEVzYkNBbEVJMHJacXg3SXFSYUhoUGNGYTFkSml0Sm8wUXV1VUljekZSM3hIa3lxdjNRMEFBUjcxTQ?oc=5"
     },
     {
       "id": "20261217-australia-australia-introduces-no-further-stay",
@@ -67,17 +133,6 @@
       "summary": "Australia reported a new no further stay rule for visitor visas. The change affects visitor visa conditions and eligibility for subsequent applications or status changes.",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTURwMl9rZDdXY3gxd085UGx4RlZCLVA2aU9zeEQ2MFU2TXYwRGY5aWZKdVgyeGkyRGJPbDhwWDNnVmoyWkhkMlhJaldVV3hKMUxWelRvelcteUowNEJnR3p3MDVHSjNVRzgzYlRPeFdyNktYelhabzNYM0RlN1RuNFAtY2RRMnJ5bHN4YmJMMFJvUGRfaXplQWFtckp2QVdkaFdtNTlZTmt0Zw?oc=5"
-    },
-    {
-      "id": "20261217-uk-uk-implements-new-settlement-rules-f",
-      "date": "2026-12-17",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK implements new settlement rules for skilled workers",
-      "summary": "UK reported new settlement rules for skilled workers effective December 2026, changing pathways to indefinite leave to remain.",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFNRXVrUXB6ZUFQMk9zeGc2VE13c2NaZFl1LThISUI5WkZuaWRsRmc3RnBEclBjUTRzNk9SNDI1V2o1eFdJZkJUbjVRampRa2JCUTNXQWtJWHFaX1VNMUtzeldVUXZZWEVYYnE0ZXprdUhWV3FCbHR2VXhha3VrM2FhVUNkS2hreE0zLWY4TTlWZ1NZblRfLTlManJGOVZMdjRJb250NnUwTlNfZkRBWTV2SWlneU4wd1hEUllnSWgzTEpnajNHbmFHZUVDS3BWcTdSRw?oc=5"
     },
     {
       "id": "20261216-australia-australia-overhauls-pr-points-test-t",
@@ -386,61 +441,6 @@
       "summary": "Australia reported adding an AUD 1,500 onshore processing charge for student visa applications, bringing the total fee to AUD 4,000.",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbWZqSUFhR1NmTll3Sy1wbDV3Z1R2UjRGbERpUVFIamlTWTZTeHZ1Tnkwbm1aRjlHSjVWM1poaEl2OUxKbHhvTjBvMVNkMHpHNThzUzBuWEk1OGx6TkdOeEotOTM0OEYxRWVVekpHR0dEZllFcFNwYzBLY0szTWx0THFlUk5DSXFkSFB6QkxWU3FYVnQ2NXBoeGhzbm5yU0EwX241THdvU3ZpQVdGSFlERE1uNlJfTENwQ0tHdDNvVENPNlpHd0N3cUx6b2ZaZEdIQllBeHVqQ0NJUzkxaEVzdG5CUGxER0EtQ2p3?oc=5"
-    },
-    {
-      "id": "20261203-uk-uk-plans-to-hike-skilled-worker-sala",
-      "date": "2026-12-03",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Threshold change",
-      "title": "UK plans to hike skilled worker salary threshold",
-      "summary": "UK reported plans to increase the salary threshold for skilled worker visas. The specific new threshold amount was not disclosed in available reporting.",
-      "source": "Guido Fawkes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR3czUEVtQU5pdVNjZEwxanRCQ3o4YlNrVFVrdmRHbXNPazJIdk9TM3VyZWNZT29ZNHFibF83OXdZRVp2Ym84Q3YzUFRvWmZ1RHdaV2tINjNvNzdmaUQ1Q2FuZ3RqSEY2RF9RMkE3Z3QzU1Y2Y3BXY3Zock5KZnNJc3Zlel9UZlV5LS1tbkg2QndYN2lqaTZ1cXhMaWk5V3ZuMURIcEx4anVmV2h2VzZSQU5xMzQ2VTk5emphWGxB?oc=5"
-    },
-    {
-      "id": "20261203-australia-australia-adds-aud-1-500-onshore-cha",
-      "date": "2026-12-03",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia adds AUD 1,500 onshore charge for student visas",
-      "summary": "Australia reported adding an AUD 1,500 onshore processing charge for student visas, bringing the total fee to AUD 4,000.",
-      "source": "Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTWlqMFo5SE8yd1liRndveTR3T3dDcGw3ZG5YR0pfNTUxTGw3djYyVUc4QTRyN0pqNUF0eUY0YkxUeFRaamRyR045bE1lZFFUV3k3LTRVeDRZVVNhd2dWcmlGb05XVHY0djA5UVRKMXpMRGI5X1JFdkFDbm5LaGV3TVZxQUx6bXVoVENXQnNTeUNrQkFYTVBoR01fVHk0SzFIaDdZTnFXeFBwQzF1Q29aMjZtaEc3WU05X2dzbGFJRkZKMlhHTTVDWk5wREh1Z3c5UHhuc2U5SlU1MHBVeGhINg?oc=5"
-    },
-    {
-      "id": "20261202-canada-canada-increases-immigration-fees-fo",
-      "date": "2026-12-02",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada increases immigration fees for work permits",
-      "summary": "Canada reported an increase in immigration fees for work permits and status restoration. The specific amounts were not disclosed in available reporting.",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHh0dXMyWEtiRW1scndqcVdoeVd4eHVtWUhvSnFJX1RiN3l6bGI0YlBFRDFma04xSHdzMVMxRUdKcS1KY0V5WUY0R1ZEN050eFBSZ1l1NEZnWnU3S1pHdEd6VWtVZUtkcWNnZHBIcGVWSzNkTGd2ZVRlMER3XzFJTHVXcXd3V3AyVXJuTWJOdnpGWE5jMVpMeFRFR0RMcjd0aXJYQzBxWW81Z3VlUGluVTNGYjFpaTFyYXVFd1F4WHNudVFCbHZxd1RYNFJzdlNIdk04Y3NRazJ0N3NxT0xJ0gHkAUFVX3lxTE5VdDBzTk5XS1QtOUJIQVh4OXZDRmlSVVN5cHNockNjc0FxOTF3SFNGbVZUclE1blcxN055NVBtRlhTWVBfQk1ZVVpMdjc3dGY2VjhWc2E1YUZJS01mWG44V3U5VGZESkpOY0t2YjJxOE1tNFl5a1hyamNFOFl5UUQyRTZuaVlUcGVYY0IySWVHQjNOUy01bnhFdGpTbkQ1OGhrNzE4WVVxaTEweE13LWRIb1NEZVNYZldEd0xnSExMY0RDX0xxNGI2MkNYajN4VzlMRWhaR1EwdVhIakpEZHdCRklpNQ?oc=5"
-    },
-    {
-      "id": "20261202-canada-canada-immigration-fee-hike-for-indi",
-      "date": "2026-12-02",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada immigration fee hike for Indian students and workers",
-      "summary": "Canada reported higher costs for status restoration affecting Indian students and workers. Fee increases apply to multiple immigration categories effective December 1, 2026.",
-      "source": "Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXBHZjZqR3BUWkY5cUFXQmJTdGNOcFgxRXlmd2gwQzc3ZEI5ZVdVNVN1UVoyV1cwaUpXLTlHZDNoOWdieEhMM05HMHJUWTRRUUxUWkxSdE5nSFdKVVZZd2lOME11ZkJJeHYzVmg3UzZzZHo4cVNxQkJiQ3dGcVFMVnVIVlItM3FScTdFVXpIeTY4MjBiVUdCd003MTVkNHZ0MHpYdmJkVlN5ZGhob1hzdE02NzcxU0RxQkNZSS1VWWFiTVZTbURqcnlFc3c1YjROeE5PUk45QmJUWXBzRW5oSUdPN3VNWlVfdFHSAe8BQVVfeXFMTklEWjdXSDZkSmZ6bC00ZVV3RW8tZFJsMlFEYWJjRTB6d3VLOExCUFpmaUM3Vnh3NDVrQ2o2NGM2Vnh2ZWVZUXNKYmdiMlVya2RraUhMbWNZXzMyM3JnNTVpLVpkalFIRlNHY3pQUk9jeHctUkEzWVhoU3ZKSG5ZNXNBaHY0SVVzM1p0X0hVVzVDcUNfakFzRGxrNlIxQURfc1NjS2VhbklOZTRzWmtUMFNITWRVcWUzdktmVkxGZV9kVDVPdkM5dWlvYTJwc09xcWd6X0JMRWExeWtNekYtc2NRTDhsaW1ISlU1ZXpza0E?oc=5"
-    },
-    {
-      "id": "20261201-australia-australia-adds-aud-1-500-onshore-cha",
-      "date": "2026-12-01",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia adds AUD $1,500 onshore charge for student visas",
-      "summary": "Australia reported introduction of an additional AUD $1,500 onshore processing charge for student visa applicants, increasing total costs for Indian students applying from within Australia.",
-      "source": "The PIE News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRml6UDd6QXk4ZmNlbloyNDRiOG1nMk9jNWNCMGRyZ01CNzQ2amp3dWk0b2g2R0dCSjk3NWVUeVpFa29ZVmRwOWtVdDJ1dThIOVNzQUYzUmIxY3A3UHhsOFFNdV90VVhnOWZVZGg5R1ZxZHFDak1KYXZyaFJyci1HcEh6dGJXdmlmMTRQYkxuSzlRd2RM?oc=5"
     }
   ]
 }
