@@ -1,7 +1,18 @@
 {
-  "checked_at": "2026-12-24T02:15:14.512+05:30",
+  "checked_at": "2026-12-25T02:15:10.549+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261224-uk-uk-doubles-settlement-wait-for-skill",
+      "date": "2026-12-24",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK doubles settlement wait for skilled migrants to ten years",
+      "summary": "The UK reported plans to double the settlement timeline for skilled migrants from five to ten years. This change affects the pathway to permanent residence.",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVEJ4cXlvTEpPUENOaVdnUzI3aGNnUk13WDdKeWRwVFdPRW1PT29VNWJIZmZxemEwV1NOWDNoV0oybUMyUHptN1N2bVRMX0FBZTNLQWxCaWVZQ3N4OUJFZGRuTFg3c25RdlA4ZjBGempISVluZmFSMFZhQlpScU9HSW92NzZucE9vd2ZVSDlweW9oNkJHdmdYVVBMUDZZOWZNNlY2OGNZaFlPN1RuODZlbkU2ZVdtVnRMTkNhYVB5STFadHNXSnB5SmdPS1BUam15NWI3SS1ieWVxOEVOZUpydFkyb1BNZmlqOVN3S1BNRmF1Qi1BVGfSAfsBQVVfeXFMTnU3WDh4b2NHY3FMVkZGMG90aUtRNU5iNWJ3R295X1BFWVhjUzBVWFlxX2w1elNCd09FTS1BUFRabjJIU2NQc1RNbVBWTVR2UG16cWJyYVNPazBMNHdNUEp4dVBCaEtUenJHRUs3VWtlamZ5cFNLZkhRajYwdDZJbHVaQTJsaGU1Vktac3J4dlJiY0NTVGpDWXI1OVUxLUtBdHhUV2xWaUdKb3ZCWWJUaVZGNWxQTUd1WnpvZklKaUdRR2JMeDRnYmxqcDRQR204N0dGNVJwT2ZqSElHa1VESm4xTXZxTnhtODBLQkVHY3MzTkJQSzl5LXVtMkE?oc=5"
+    },
     {
       "id": "20261223-uk-uk-updates-english-test-validity-and",
       "date": "2026-12-23",
@@ -12,6 +23,17 @@
       "summary": "UK has updated rules governing English language test validity periods and approved test centres for citizenship applications.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2FqaDBWVzJnMWpINDlzSHZqdkhqNGcyUUpGaExJTUpxeVE4VzhJUTl3bW1TTUl5VktjNnE4ZTlDX0NuYzNIR2RYTk04a2Z2bnp4WFdrUWI4NFUwNDJZM3RzV1JVWFFTZUZkR1RGSzFmZHJtMXE1STlwQ2MzQkZHS2ZkZFJUMm43UjlsUlVhX1R1R2RrZVRtYWN0bnAzWlBKLXZaSWVlVlpnN1hqRFM0blF3RFJLZ0pITGVUTld0ZnI2aFdBalE?oc=5"
+    },
+    {
+      "id": "20261222-new-zealand-new-zealand-expands-post-study-work",
+      "date": "2026-12-22",
+      "country": "New Zealand",
+      "slug": "new-zealand",
+      "kind": "Rule change",
+      "title": "New Zealand expands Post-Study Work Visa eligibility",
+      "summary": "New Zealand reported an expansion of Post-Study Work Visa eligibility criteria. The specific details of the expanded eligibility are not provided in the headline.",
+      "source": "GistReel",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3p4NGtZc0RmNHZaRzhmbThBTXptczdTZ2FIZGttMGVQVjV2ZEFTXy1nMDB5QjVnMU81OG1td28yX2Fyc01SNlJkSm9GbVR0UmhhdFo5S2tMOEp4Sm0yZnFPVVNGeEZ6X1FpbXlRUEl1aFZRQkhzM2NtVHo5UjkydkZGZUdGUklpZWMzYmxn?oc=5"
     },
     {
       "id": "20261222-uk-uk-confirms-settlement-reforms-and-s",
@@ -47,24 +69,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazhDUkZ5cFhwSjhmMlN4b2xTOG8tVDVtWUF3cUN5MDhCb0pyc3AyM1phTkV5dk5MU202WGx5UnNxRm0tMzhqTHhOeUgydDZwSHIxZEVzUWRIMlpqVGZMMVI5LW1fRnNETmNSYjZwdjhCdDhnS1FpUC01TmtrcDN6Z2Zvd0R2NFhrSWJzMmRYV09jTWJ2enM4UmdPRDBwdXA2WUhiRXBwOVZXa2lGME1VT2dSVTFyQ2NBSnZleENXTXh3bVJzY193aW4xUEg1d3BzYjFabw?oc=5"
     },
     {
-      "id": "20261222-new-zealand-new-zealand-expands-post-study-work",
-      "date": "2026-12-22",
-      "country": "New Zealand",
-      "slug": "new-zealand",
-      "kind": "Rule change",
-      "title": "New Zealand expands post-study work visa eligibility",
-      "summary": "New Zealand reported expanded eligibility criteria for the Post-Study Work Visa, with new rules established for applicants from various countries.",
-      "source": "GistReel",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3p4NGtZc0RmNHZaRzhmbThBTXptczdTZ2FIZGttMGVQVjV2ZEFTXy1nMDB5QjVnMU81OG1td28yX2Fyc01SNlJkSm9GbVR0UmhhdFo5S2tMOEp4Sm0yZnFPVVNGeEZ6X1FpbXlRUEl1aFZRQkhzM2NtVHo5UjkydkZGZUdGUklpZWMzYmxn?oc=5"
-    },
-    {
       "id": "20261221-canada-canada-raises-student-visa-funds-req",
       "date": "2026-12-21",
       "country": "Canada",
       "slug": "canada",
       "kind": "Threshold change",
       "title": "Canada raises student visa funds requirement to CAD 23,448",
-      "summary": "Canada has increased the financial threshold for student visa applicants to CAD 23,448. The UK has also shortened its graduate visa validity to 18 months.",
+      "summary": "Canada reported an increase in the financial threshold for student visa applicants to CAD 23,448. The UK also shortened its graduate visa validity to 18 months.",
       "source": "FlipItMoney",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2lvWUxkSWFoWlVtR05lODYxYS1wT1d0dWx4UnVhYXByeFdFM1BXZ3Bxem1pclJvRWwtVm9TYXMyM0pCSzVhbGpaQ294WGx6cEtPbHh6X1NoYXhGV0ozbklWVWhGZC1NLUlGN2lyV0Z2dnpEU2VWQzNuWS0xcHpPdWVENjJXc1FHYl9yc1lxdjVVYWluN2JnRmloWEZXdw?oc=5"
     },
@@ -78,6 +89,17 @@
       "summary": "US, UK, Canada, Australia and New Zealand have introduced new student visa financial requirements, part-time work limits and eligibility rules affecting international applicants.",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPSzlJUGVsZkZHa1VyajdZNnJubm9QNzJxZ3JrN0pmWE9mdmpzblhFT091cjZ6OWVhVVlMRE52TjI3QjdJdDNIaVZjQ3otTGRZUTB6UmJWZzh3c1pPakhuanNHUGlJVXpTOTZDeUU2ZmJOUGE1WjZjQUlTUVZCY2tSMzJHaGVuckNvMU1RR1pudmJkbXRIOThpbGhBSTRwQzl0VEY1SlpxWi0wYnc0VjBieDY3ZFhuQ0hiaWJ3MHQyZU5nRW9HR0NWekVUWXd2QlVMZzFZemxQbFlQU1M0QzViRnN4RW5lR252ajVtb0RoUHViaWJQT2Q2Wm1zVGplYnJPZ0Y4THdGemNUN2o2Y1p5LTZycXhMY3dEYm9ZTVozME1wUnlNMFVadmtkd0dBZ2tySU5DbXJfVGRUYUc4N3fSAcMCQVVfeXFMUEF5WmNlQy1aZnJLSmpxYjIxZUMyOE1kMmxBRWtwbXNKZWpBdjFQZUxla3BoNEdtV2F0LVA1OUo1WHI4LXVIWkh4NVN4NElSN0hwTElVRE5hd1lqcGdQT18yU1B5d09jNmNLbVU1b2E1OHh2R2tETUpOR0NuQ2tzV2Jodk9EUmFzTXkzZ1VIaExDalRRRHlVcWxhMVRJT3NrZ0NlbUloVmd2ZmFDdmVYSkVhUUdtTDJiOUFOOFc0T3ZXZ0VpLWFZNGMxZ2JPclIzaFdDelhmQ2ltT2dlQ3R0TThzV1lGbWRzLW1Fd0xmLWFlcmpxZmc3Y3dNdDNaRGFMU3ZZN0cxVk9GbjhLREtTVERhSEVnVEsyQzV0enh1dm1ITjlJbUNtc1lEZmJUTEZhOTQ4TTQxWGhCb0xITi12NzZMZk0?oc=5"
+    },
+    {
+      "id": "20261220-canada-canada-immigration-fee-increases-eff",
+      "date": "2026-12-20",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Canada immigration fee increases effective December 1",
+      "summary": "Canada reported six immigration fee increases taking effect December 1. The specific amounts are not detailed in the headline, but multiple visa categories are affected by the increases.",
+      "source": "INC News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1RScVFBVDY4SE1qMk5YYUthNTMydVZlaGRYTlNDdFJZbEs0a0VTb25DYlN6d3FmazZFNnFuSGY4bVdTRmpkTWcxU2JlUldiTldZMTBtTzBnRmZ6LU8wVnNacVUwTkJvYVRhWWM5QUJRZkE1TmJTb0hZS2JmMWFSNQ?oc=5"
     },
     {
       "id": "20261219-australia-tasmania-tightens-graduate-visa-and",
@@ -419,28 +441,6 @@
       "summary": "Canada reported increasing fees for foreign workers and those restoring immigration status. The changes apply to work permit and status restoration applications.",
       "source": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQVNsZUp6SllzNEZTLVpNRzF0enQyelA0SEdNcTVkWHVWZWNsTlhNVWdlcjhIMmdVZHMyWmZONHlxem1CQW4xc1dzTF8ya2NEeFNIQ1B3Ny1WVjhDWUxmdU5nUjF3dDNlNjdIU1N0TkowajZzRldvaEtDalBabzBOTXh2Smo1dWxGTFVrUFlHbWk0dnBST244b0lCSmVMM3ZfekVYYk1SUDd5YjNYeVFWN2p4ZFhZMFpBcjJQTkI4UVZSSkRyZUZ2WFJtNzhac3NWXzBYZ3pn0gHbAUFVX3lxTE02eG5IbjJhcWxjSmp1RkFaNnRwYmFsOTIzUllMVS0xZFdrTWUzZ1p4MkFXYnRFY1lmemVGRmRCa1VMYm55Q2JPbGdFdDJKQ3UxUklNNDFWTlI4cDBXV3J2aFRJb0ctU0ptTmIwcEFnRVZGakxIMmVUelZvOUo4QzVhdWdRczhfb2M5VDdraHYwQm5BUm9BWXljTE80bVBWM0xINncycGhiS29RclNLNjh5Ymd6OEFrSEZaTVpNMGM2ZnZodk9pLTh1WHhuUlVRUTlmSXVvOVdxSXh5RQ?oc=5"
-    },
-    {
-      "id": "20261203-canada-ircc-increases-trp-rehabilitation-an",
-      "date": "2026-12-03",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "IRCC increases TRP, rehabilitation and IEC fees",
-      "summary": "Canada's immigration authority reported fee increases for Temporary Resident Permit, rehabilitation, and Immigration Examination Certificate applications effective December 2026.",
-      "source": "Immigration.ca",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RkNWVWJKSmpibTdkc3NvUTM5QTNLZnFIODNVdGotcnhhNWJXQk81bFh1MDlTLTBlN3BJYk1uU3h5OHNLOExsSXJIWHRNQmxmSWZtd0NBdkIxRnl6ZERmN2dfT2hVZw?oc=5"
-    },
-    {
-      "id": "20261203-australia-australia-adds-aud-1-500-onshore-cha",
-      "date": "2026-12-03",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australia adds AUD 1,500 onshore charge for student visas",
-      "summary": "Australia reported adding an AUD 1,500 onshore processing charge for student visa applications, bringing the total fee to AUD 4,000.",
-      "source": "Education Times",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbWZqSUFhR1NmTll3Sy1wbDV3Z1R2UjRGbERpUVFIamlTWTZTeHZ1Tnkwbm1aRjlHSjVWM1poaEl2OUxKbHhvTjBvMVNkMHpHNThzUzBuWEk1OGx6TkdOeEotOTM0OEYxRWVVekpHR0dEZllFcFNwYzBLY0szTWx0THFlUk5DSXFkSFB6QkxWU3FYVnQ2NXBoeGhzbm5yU0EwX241THdvU3ZpQVdGSFlERE1uNlJfTENwQ0tHdDNvVENPNlpHd0N3cUx6b2ZaZEdIQllBeHVqQ0NJUzkxaEVzdG5CUGxER0EtQ2p3?oc=5"
     }
   ]
 }
