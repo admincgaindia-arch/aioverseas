@@ -1,17 +1,39 @@
 {
-  "checked_at": "2026-12-25T02:15:10.549+05:30",
+  "checked_at": "2026-12-26T02:15:10.579+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261224-uk-uk-doubles-settlement-wait-for-skill",
+      "id": "20261225-uk-uk-skilled-worker-visa-settlement-wa",
+      "date": "2026-12-25",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK Skilled Worker visa settlement wait doubles to 10 years",
+      "summary": "UK Skilled Worker visa settlement eligibility period has doubled from five to ten years, affecting skilled migrant applicants seeking permanent residence.",
+      "source": "Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21rVUVhTWdUQURMQThtY1k4NFJ1OU5oWHFKMGlGbWN1TkN3LXY3TWlIT3Z4a3RQZ0tsTnZZVjdydmVLU0VRS2VfcUlTbVRlZzNBWVBVQTNObkY2bnYxOF80dU1rTmZIY0treENydzlLejBoOGVsOWI5Vk5kaWJneWJwczdwRS1nRVJ6NHpSNEJ0bW9t?oc=5"
+    },
+    {
+      "id": "20261224-uk-uk-doubles-skilled-migrant-settlemen",
       "date": "2026-12-24",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Timeline change",
-      "title": "UK doubles settlement wait for skilled migrants to ten years",
-      "summary": "The UK reported plans to double the settlement timeline for skilled migrants from five to ten years. This change affects the pathway to permanent residence.",
+      "title": "UK doubles skilled migrant settlement wait to 10 years",
+      "summary": "The United Kingdom has doubled the settlement waiting period for skilled migrants from five to ten years, reported to take effect from 2027.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVEJ4cXlvTEpPUENOaVdnUzI3aGNnUk13WDdKeWRwVFdPRW1PT29VNWJIZmZxemEwV1NOWDNoV0oybUMyUHptN1N2bVRMX0FBZTNLQWxCaWVZQ3N4OUJFZGRuTFg3c25RdlA4ZjBGempISVluZmFSMFZhQlpScU9HSW92NzZucE9vd2ZVSDlweW9oNkJHdmdYVVBMUDZZOWZNNlY2OGNZaFlPN1RuODZlbkU2ZVdtVnRMTkNhYVB5STFadHNXSnB5SmdPS1BUam15NWI3SS1ieWVxOEVOZUpydFkyb1BNZmlqOVN3S1BNRmF1Qi1BVGfSAfsBQVVfeXFMTnU3WDh4b2NHY3FMVkZGMG90aUtRNU5iNWJ3R295X1BFWVhjUzBVWFlxX2w1elNCd09FTS1BUFRabjJIU2NQc1RNbVBWTVR2UG16cWJyYVNPazBMNHdNUEp4dVBCaEtUenJHRUs3VWtlamZ5cFNLZkhRajYwdDZJbHVaQTJsaGU1Vktac3J4dlJiY0NTVGpDWXI1OVUxLUtBdHhUV2xWaUdKb3ZCWWJUaVZGNWxQTUd1WnpvZklKaUdRR2JMeDRnYmxqcDRQR204N0dGNVJwT2ZqSElHa1VESm4xTXZxTnhtODBLQkVHY3MzTkJQSzl5LXVtMkE?oc=5"
+    },
+    {
+      "id": "20261224-uk-uk-doubles-skilled-migrant-settlemen",
+      "date": "2026-12-24",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK doubles skilled migrant settlement period to 10 years",
+      "summary": "The UK has doubled the settlement period for skilled migrants to 10 years from 2027, extending the pathway to permanent residence.",
+      "source": "Yen News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1p4NzhPaHN5QVRjaVozSjRoVl9nNE92bFhYSWhoVGFNUjdNMEJ4ckF5elpKY0tCWk1ad0N5UzdjbjhZaDZEMXNrTTI2NTI1Ml9JQ3lGekZJdkZSWG1HNFZPZklnemVobjFMcVJkVnl1NHFNOUVGdThYeHN6TGxrTnlZaE80cUVHM0pncFRYSWpwV0FrYk9XZmI3STE1bGhv?oc=5"
     },
     {
       "id": "20261223-uk-uk-updates-english-test-validity-and",
@@ -69,13 +91,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazhDUkZ5cFhwSjhmMlN4b2xTOG8tVDVtWUF3cUN5MDhCb0pyc3AyM1phTkV5dk5MU202WGx5UnNxRm0tMzhqTHhOeUgydDZwSHIxZEVzUWRIMlpqVGZMMVI5LW1fRnNETmNSYjZwdjhCdDhnS1FpUC01TmtrcDN6Z2Zvd0R2NFhrSWJzMmRYV09jTWJ2enM4UmdPRDBwdXA2WUhiRXBwOVZXa2lGME1VT2dSVTFyQ2NBSnZleENXTXh3bVJzY193aW4xUEg1d3BzYjFabw?oc=5"
     },
     {
-      "id": "20261221-canada-canada-raises-student-visa-funds-req",
+      "id": "20261221-canada-canada-raises-study-permit-funds-req",
       "date": "2026-12-21",
       "country": "Canada",
       "slug": "canada",
       "kind": "Threshold change",
-      "title": "Canada raises student visa funds requirement to CAD 23,448",
-      "summary": "Canada reported an increase in the financial threshold for student visa applicants to CAD 23,448. The UK also shortened its graduate visa validity to 18 months.",
+      "title": "Canada raises study permit funds requirement to CAD 23,448",
+      "summary": "Canada has increased the financial threshold for study permit applicants to CAD 23,448. The UK has also shortened its graduate visa validity to 18 months.",
       "source": "FlipItMoney",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2lvWUxkSWFoWlVtR05lODYxYS1wT1d0dWx4UnVhYXByeFdFM1BXZ3Bxem1pclJvRWwtVm9TYXMyM0pCSzVhbGpaQ294WGx6cEtPbHh6X1NoYXhGV0ozbklWVWhGZC1NLUlGN2lyV0Z2dnpEU2VWQzNuWS0xcHpPdWVENjJXc1FHYl9yc1lxdjVVYWluN2JnRmloWEZXdw?oc=5"
     },
@@ -419,28 +441,6 @@
       "summary": "Australia reported adding an extra charge for one category of visa applications. The specific visa category and fee amount are not stated in the headline.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVUQUhEVDJZY2V6Sy1UVGd6eVJId0VXS09NN28tVnk1ZEZHV3hoSmNOLWp3NUc3bE55RThwSExEYVlmUFlyYWxpUVVmRU9hWDlJMXFReGdHeTVVU3VMRVpNR09uLVZyaUhMbExFWHVKUU84d2JqcEQzNjNuX2NGYkhoMm9Zanc3RmZtWVBvRXRFVmxCWEJF?oc=5"
-    },
-    {
-      "id": "20261204-canada-canada-increases-immigration-fees-fo",
-      "date": "2026-12-04",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada increases immigration fees for workers and students",
-      "summary": "Canada reported raising immigration fees for foreign workers, students, and visitors. Specific amounts and affected visa categories were detailed in the announcement.",
-      "source": "Outlook India",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFhGR3JoSjFNc2ZiQ2daSm9DLWtvLVNmU0VZSFN3OGNBaUhDeGNqNXB4UHowYUhBSVo1bFJuckxEX0ZBaHRWX09wdVJJdl9MLTNzMXZ0eFdMdFhfb2RCQXVaYVVQZTV0Mm5NRm1Jc252V2Z5WkNienl6OWhLcnlMcWdIejFnd3BSRW5SdmlQVjFtU1QwcDVYTUF5b29NQU85cUJQStIBsgFBVV95cUxNOXZVeEFQQXdwck1xR0U4T094VllfSUpRblNkNEpRYXNCUU5nTUNvY09WX2VxaWxfejB1OXZ5TVJRMW1ldDdfWVRYVWR0ekFXdWRKd05KZ05qajdVcUZjT1hkZ05TczF1WTdZMzgzeWZRUXgwVE9BYWt3bGg2MjBod3E3YWVzQjZaTTVkRVdRb1hjRmV5d2M1Rk5zVGdicWpKWTlSUnZDZGNnUUVDelhwemJn?oc=5"
-    },
-    {
-      "id": "20261204-canada-canada-raises-fees-for-foreign-worke",
-      "date": "2026-12-04",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada raises fees for foreign workers and status restoration",
-      "summary": "Canada reported increasing fees for foreign workers and those restoring immigration status. The changes apply to work permit and status restoration applications.",
-      "source": "Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQVNsZUp6SllzNEZTLVpNRzF0enQyelA0SEdNcTVkWHVWZWNsTlhNVWdlcjhIMmdVZHMyWmZONHlxem1CQW4xc1dzTF8ya2NEeFNIQ1B3Ny1WVjhDWUxmdU5nUjF3dDNlNjdIU1N0TkowajZzRldvaEtDalBabzBOTXh2Smo1dWxGTFVrUFlHbWk0dnBST244b0lCSmVMM3ZfekVYYk1SUDd5YjNYeVFWN2p4ZFhZMFpBcjJQTkI4UVZSSkRyZUZ2WFJtNzhac3NWXzBYZ3pn0gHbAUFVX3lxTE02eG5IbjJhcWxjSmp1RkFaNnRwYmFsOTIzUllMVS0xZFdrTWUzZ1p4MkFXYnRFY1lmemVGRmRCa1VMYm55Q2JPbGdFdDJKQ3UxUklNNDFWTlI4cDBXV3J2aFRJb0ctU0ptTmIwcEFnRVZGakxIMmVUelZvOUo4QzVhdWdRczhfb2M5VDdraHYwQm5BUm9BWXljTE80bVBWM0xINncycGhiS29RclNLNjh5Ymd6OEFrSEZaTVpNMGM2ZnZodk9pLTh1WHhuUlVRUTlmSXVvOVdxSXh5RQ?oc=5"
     }
   ]
 }
