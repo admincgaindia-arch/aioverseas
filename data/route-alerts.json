@@ -1,7 +1,18 @@
 {
-  "checked_at": "2026-12-27T02:15:10.903+05:30",
+  "checked_at": "2026-12-28T02:15:09.922+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261226-uk-uk-skilled-worker-visa-settlement-wa",
+      "date": "2026-12-26",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK Skilled Worker visa settlement wait doubles to 10 years",
+      "summary": "The UK Skilled Worker visa settlement eligibility period has doubled to ten years, reported as a confirmed policy change affecting skilled worker applicants.",
+      "source": "Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21rVUVhTWdUQURMQThtY1k4NFJ1OU5oWHFKMGlGbWN1TkN3LXY3TWlIT3Z4a3RQZ0tsTnZZVjdydmVLU0VRS2VfcUlTbVRlZzNBWVBVQTNObkY2bnYxOF80dU1rTmZIY0treENydzlLejBoOGVsOWI5Vk5kaWJneWJwczdwRS1nRVJ6NHpSNEJ0bW9t?oc=5"
+    },
     {
       "id": "20261226-australia-australia-485-visa-cost-set-at-a-5-7",
       "date": "2026-12-26",
@@ -14,24 +25,13 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3X25YaDQwZEJZX05LcDdKNlRkUGdkY1AtTlptZUtPdURySEtBY0R1WWZOemFkdWx2WlVyeUI1TXpFR0J2NzJ3cXdZV1VjcTN1akJRODI5bHNTWnN1SVgxcVJZMTRxak41b3E2QjNB?oc=5"
     },
     {
-      "id": "20261226-uk-uk-skilled-worker-visa-settlement-wa",
-      "date": "2026-12-26",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Timeline change",
-      "title": "UK Skilled Worker visa settlement wait doubles to 10 years",
-      "summary": "The UK reported that settlement eligibility for Skilled Worker visa holders will double from five to ten years.",
-      "source": "Daily Voice Of Asia",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21rVUVhTWdUQURMQThtY1k4NFJ1OU5oWHFKMGlGbWN1TkN3LXY3TWlIT3Z4a3RQZ0tsTnZZVjdydmVLU0VRS2VfcUlTbVRlZzNBWVBVQTNObkY2bnYxOF80dU1rTmZIY0treENydzlLejBoOGVsOWI5Vk5kaWJneWJwczdwRS1nRVJ6NHpSNEJ0bW9t?oc=5"
-    },
-    {
-      "id": "20261224-uk-uk-doubles-skilled-migrant-settlemen",
+      "id": "20261224-uk-uk-doubles-settlement-wait-for-skill",
       "date": "2026-12-24",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Timeline change",
-      "title": "UK doubles skilled migrant settlement wait to 10 years",
-      "summary": "The UK reported doubling the settlement eligibility period for skilled migrants from five to ten years, effective 2027.",
+      "title": "UK doubles settlement wait for skilled migrants to ten years",
+      "summary": "The United Kingdom reported plans to double the settlement eligibility period for skilled migrants from five years to ten years, affecting permanent residency timelines.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVEJ4cXlvTEpPUENOaVdnUzI3aGNnUk13WDdKeWRwVFdPRW1PT29VNWJIZmZxemEwV1NOWDNoV0oybUMyUHptN1N2bVRMX0FBZTNLQWxCaWVZQ3N4OUJFZGRuTFg3c25RdlA4ZjBGempISVluZmFSMFZhQlpScU9HSW92NzZucE9vd2ZVSDlweW9oNkJHdmdYVVBMUDZZOWZNNlY2OGNZaFlPN1RuODZlbkU2ZVdtVnRMTkNhYVB5STFadHNXSnB5SmdPS1BUam15NWI3SS1ieWVxOEVOZUpydFkyb1BNZmlqOVN3S1BNRmF1Qi1BVGfSAfsBQVVfeXFMTnU3WDh4b2NHY3FMVkZGMG90aUtRNU5iNWJ3R295X1BFWVhjUzBVWFlxX2w1elNCd09FTS1BUFRabjJIU2NQc1RNbVBWTVR2UG16cWJyYVNPazBMNHdNUEp4dVBCaEtUenJHRUs3VWtlamZ5cFNLZkhRajYwdDZJbHVaQTJsaGU1Vktac3J4dlJiY0NTVGpDWXI1OVUxLUtBdHhUV2xWaUdKb3ZCWWJUaVZGNWxQTUd1WnpvZklKaUdRR2JMeDRnYmxqcDRQR204N0dGNVJwT2ZqSElHa1VESm4xTXZxTnhtODBLQkVHY3MzTkJQSzl5LXVtMkE?oc=5"
     },
@@ -119,7 +119,7 @@
       "slug": "canada",
       "kind": "Threshold change",
       "title": "Canada raises student visa funds requirement to CAD 23,448",
-      "summary": "Canada reported an increase in the financial threshold for student visa applicants to CAD 23,448. The UK also shortened graduate visa validity to 18 months.",
+      "summary": "Canada has increased the financial threshold for student visa applicants to CAD 23,448. The UK has also shortened its graduate visa validity to 18 months.",
       "source": "FlipItMoney",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2lvWUxkSWFoWlVtR05lODYxYS1wT1d0dWx4UnVhYXByeFdFM1BXZ3Bxem1pclJvRWwtVm9TYXMyM0pCSzVhbGpaQ294WGx6cEtPbHh6X1NoYXhGV0ozbklWVWhGZC1NLUlGN2lyV0Z2dnpEU2VWQzNuWS0xcHpPdWVENjJXc1FHYl9yc1lxdjVVYWluN2JnRmloWEZXdw?oc=5"
     },
