@@ -1,7 +1,40 @@
 {
-  "checked_at": "2026-12-28T02:15:09.922+05:30",
+  "checked_at": "2026-12-29T02:15:10.471+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261228-usa-us-raises-wage-requirements-for-h-1b",
+      "date": "2026-12-28",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Threshold change",
+      "title": "US raises wage requirements for H-1B and Green Cards",
+      "summary": "US raises wage requirements for H-1B visas and employment-based Green Cards. Reported by INDIA New England News.",
+      "source": "INDIA New England News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzNaVDl1Y1FmRXpUMFl0R21uRTRnWm1SWm9jaVVWeUdQMDdYRGFJV3QySHVTN0dzZlpGWTJ5STUzU1ctYzR0SktvWkpLQWJ2SUdDOU1wTUtJTmZuSFNhcVc0bjlPdXRkUlZCNGtOOXZSUnZoUUs0VS1FVUNnRDVSMTFjNlF6X0NWdndxVTBMODd6M3RqNkJZdFVId3M0OTFxQU9Qa2p0WQ?oc=5"
+    },
+    {
+      "id": "20261227-uae-saudi-arabia-introduces-90-day-touri",
+      "date": "2026-12-27",
+      "country": "UAE & Gulf",
+      "slug": "uae",
+      "kind": "Rule change",
+      "title": "Saudi Arabia introduces 90-day tourist visas",
+      "summary": "Saudi Arabia has introduced 90-day tourist visas as eligibility rules expand. Reported by Gulf Business.",
+      "source": "Gulf Business",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0NvYW9sdWFRM19Yc1VZaU5BYXF3OEdCbjhwaDJXem84TEFpRUtMaUlMaFZfZF9vbUF4Nm42elpHRlM1VTJrUXNDaklNNjJGZ1o3bkZFek80Mm1rbVoyWE44VnNsNFd3bThqYWxzV1M2R19oUkVOS0d0SGFFdEE4Z29YeFVkUF9US3pRRmRxNGdkX1haWVBKZmMwamtFeW5jRWo5WWZvNlk4S0ozb0tRcFpRNmtYUnA3Smk4?oc=5"
+    },
+    {
+      "id": "20261227-usa-us-raises-h-1b-minimum-salary-requir",
+      "date": "2026-12-27",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Threshold change",
+      "title": "US raises H-1B minimum salary requirements",
+      "summary": "US raises H-1B minimum salary requirements, with entry-level average potentially rising 33 percent. Reported by Wocult.",
+      "source": "Wocult",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQnc1YUdNREVlcW1QRldzcjBCamJOYXBnYWp1OUJxaGlRaEZacFg2TmViM24wMkNpR3FxMkxPN2s3ZVlyQVczTlIxdkhBN0h1QTY4R1o2ZjNnMUlxNm1aSi13VGJGNTduaDhrWG9lVnZ3VDQ?oc=5"
+    },
     {
       "id": "20261226-uk-uk-skilled-worker-visa-settlement-wa",
       "date": "2026-12-26",
@@ -56,6 +89,28 @@
       "summary": "The UK reported doubling the settlement eligibility period for skilled migrants to 10 years from 2027.",
       "source": "Yen News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1p4NzhPaHN5QVRjaVozSjRoVl9nNE92bFhYSWhoVGFNUjdNMEJ4ckF5elpKY0tCWk1ad0N5UzdjbjhZaDZEMXNrTTI2NTI1Ml9JQ3lGekZJdkZSWG1HNFZPZklnemVobjFMcVJkVnl1NHFNOUVGdThYeHN6TGxrTnlZaE80cUVHM0pncFRYSWpwV0FrYk9XZmI3STE1bGhv?oc=5"
+    },
+    {
+      "id": "20261223-usa-us-mandates-10-day-address-updates-f",
+      "date": "2026-12-23",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Rule change",
+      "title": "US mandates 10-day address updates for 30+ day visitors",
+      "summary": "New USCIS rule effective January 8, 2027 requires visitors staying 30+ days to update their address within 10 days or face a $5,000 fine. Reported by Livemint.",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX2ZSWXhSaGFJeDY0WFJoV3NtWHF1WUZhMmRBY183UkphNmxnXzZaUlpPand6N1p0SUs5d2k3VTVON3g4OFZXUUpMWkdBV3FxNDNjcUdXU0RXOFdBZWh3eW94R3QtVmlLTm9ncGJXVDZocThuT3Q3RHpXNldlTGZSQXdmTW9CMlVGUE04Yi1ZVHRxZTZFbWc5YThlY2FhSkptZjhTVkZJMDNuYlFjeWRDYzQ0bEljUVk4Zmw1WDZWaC1JbERVcU5XYXhIdUgwaWk3cVlrWW0wRmhzODJ1enFzM0RhVE5QNTNFM0pLNGJSNVdrU3Zh0gH6AUFVX3lxTE5PT0dSeDl1Mk1rM2dHU2pBOE91dFA2S2ozMEFyNFFTVjhuWmxnRVE4UWo4WFFGeDBlaGUyamJzUjVQYzV5bjhURHhTSllVTDh2RTZZU1ZGSmdsWHZhMWFWdzNSWmV6RmgyaGxJdmVpZHRla3YxYWRoT2NFNlhfYnh5bGxDV2ZSc1loOE5LLVY0VnhJR0V3dlZnR0ZBWnNHa2ZRZUlnV3QwOWRhemoxLVZuTlRvS3FrTXBXdUl1ZXJUdERGNElUN2swU05CZFAwOHhlcWF2VmpfRXhrNWliWDhvZ2JFQ3c4dHJ3QXJVbnpDbFhfUTRTTWlXMGc?oc=5"
+    },
+    {
+      "id": "20261223-usa-h-1b-and-perm-wage-rule-takes-effect",
+      "date": "2026-12-23",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Rule change",
+      "title": "H-1B and PERM wage rule takes effect February 9, 2027",
+      "summary": "New wage requirements for H-1B and PERM employment-based visas take effect February 9, 2027. Reported by The Financial Express.",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejRwZ0xqUzRpNzRBVV9fa1FhVklscHl3WGNNTDNEVGNRNlBWUDNvWndHczVvY2ZBT0NwdE9OWG9sblZGNElwN1hMNExrNzhnbDhKSWQ2Vmh0OTBJc29QWVo4clNHZ01RVXM2WVZYWVRxc21EeFRVdnpscFk3QTNmVGZZT1hTRkFpci1vbU1jSVNVekNpaUlhcUQ0Tm02ZUR3dnVVdGwyOXgzdVZ0MXFSVGw0VjdjS3A5ckllUHVESmZpOFhYVWtDaVp6SFd1X0xrNmRWNNIB2wFBVV95cUxPaTdwN1BiTGkzMnR0amFjTVBMcEFCYzRqeWZ0SUtnZ3pabGFDRFZQRWoxelBnUTFiVUZJMV9ldXRKSzNCa3RxWHJVY2NIblkyV25NTy01aDRoUHp5RUU1Z2ZZR0RjUWg5c0JDaVhuWDhSTk9MY0k1LTFfRE1WaGUwaHM4YjBhdTFwZUJBSXdqTWYtMjZ0NFJYeU5qS0U5d1h4a1BkRW9QVHZ5MnAzWGlvTnZmbGpWUGZwaUkyXy15NGtkVDBwcGpET214dDhmOWNyNWJIMlZOcm4tLXc?oc=5"
     },
     {
       "id": "20261223-uk-uk-updates-english-test-validity-and",
@@ -386,61 +441,6 @@
       "summary": "The US Department of Labour proposed increasing mandated salaries for H-1B visa workers by tens of thousands of dollars, raising the wage threshold.",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTUxsVGFUMEVtNHotOGRlTHJVYmFQUk1PZ0ZoeWtVMTVrM214elQ2bGdDTFNVUkM3RUVwcGN5YVpZR0pvemhMQUxENVBGMzUwbHI0SUlhVk5Rb1NEcDZQTDlNV2RZVzhPeHlvWkh4QXBPdFNrd1RXYVdmWFBqbThhTldkQ3loU1IyT1IxZkIyRGJSTS1SNDBBTmMxcGtfQU5ZcVRGQTRnMDhsWVE4M0x5SWVRdzZMQ212M0JXakxKTWZqd1hDUVpPNEJEZ2gyUFluanBvSWQyQjNWMEY0MFZFRlVZaFlKMDNLZWJfVHFjR0w0SFlabElZaE9sblpwSnJUVV9BaXp4R1ZDSWZ6T2NuSU9nWk9DWUVjQnJaWko2enpsc3N0MUVaLU54MS0wSGlLVHAzVzhWc0x0YmlRWW5TOEk0eS1aZFJMMGNOTW5HVDltZTdIdUIwUUhmWdIB4AJBVV95cUxPTm1qVlpTamNBU0RxWk5FZ29DS1FmUUlpS0d2eXJ4WTlicV9HSVlzcUp0RVdFRllQaW0yQW8zODctZ0poOVZrMjQtbS1oU0tUUzR2VUxzREgyZHFkeWNZbWN5WERZelpRUUZOcWxnektSemphaUpEeExmanFUX0Y2WjNHWmNaQ0V5cFY2alhMSmZKUnUyWHU0ck9YSnVjamVpcnFfTHJLMFF2VXZTMDR0aTdtZlRoeVpBLXFYTTZiVjdWV3pMTmxSbUkzaVhOOWpodVppcUJIOG03ZjJTTmJsTkdsWDh3SEUtOWhQempoWkM1QVNuak5RdzRaM3BPQ3B2bnk2TVBSbVp3d3Izby05SUM5MGZDaVFSNUtTLWJBMTU1SlNMNnlaMzZfeXVGU3I5Mi1GX2x4U3dmdEFndlpXYWNVaGpWWUpuZmYyd2ZBRGs3NERGb2k2UU53TkJvc1Ji?oc=5"
-    },
-    {
-      "id": "20261210-uk-uk-removes-32-occupations-from-visa",
-      "date": "2026-12-10",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK removes 32 occupations from visa sponsorship list",
-      "summary": "The UK reported striking 32 jobs from its visa sponsorship list effective January, restricting which occupations employers can sponsor foreign workers for.",
-      "source": "3News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fbTViVGJFWFFXS21meHppUHRaemJoelA2bHhSci0zaE9UX3RrUzJKaEIxNG5nektZNUhETEdZOUZuT1VCRXhZRFR2YVMwelV4YmxOWjEzdkdUQjQzTlE0YTNDS1NmM3RISE1FX18teU04OVhTYmNF?oc=5"
-    },
-    {
-      "id": "20261208-canada-canada-raises-immigration-fees-for-w",
-      "date": "2026-12-08",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Fee change",
-      "title": "Canada raises immigration fees for work permits",
-      "summary": "Canada has increased immigration fees for work permits and status restoration applications. Specific fee amounts are not detailed in the headline.",
-      "source": "Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWc1ZDNDX1ZMWGpka1lHaEdCLTVxUGVXYzlucjNUb1d0SFltWkxQN2hsVTBPZkJ5RWVHMnZDMDVMYXByM2lTOEp5U1hBMTA1bmxjZU5FYmRRVUUyTzJHLWh3Vmx4Uk9oYmdTTk1lU21MWDNrSTE4UlAwN3plU1JzMThYMUw0OFM1TThlZkVOU3liNE42YmdGdV9TMVE5NDRzanRCd2ZmMlhzNFFR?oc=5"
-    },
-    {
-      "id": "20261208-uk-uk-raises-monthly-living-cost-requir",
-      "date": "2026-12-08",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Threshold change",
-      "title": "UK raises monthly living-cost requirement for students",
-      "summary": "The UK reported an increase to the monthly living-cost financial threshold required for international student visa applications.",
-      "source": "The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1hhdEtmbmh2ZU1ad2hsRG44SFA2UERHa3Y0d09TdG5RT1VraHNQcEVuTllzUmxkbEVVNVpnbjhmNXZnbE9BSk9POUhINkZkMk5FWUNXdjF4bUMwV3M0Y05XRkN1Y0toaDdrUWxyWWtZM3JYeDhQX2lyaU51UnJKXzNUT24yMG1oUUVCQTF5cDdGY1ZTNUFRTjk3ZF85b0tuNHRxUU40blpua1pEeVk1d0NxVW1yTVlLR1NwVlVNVmbSAccBQVVfeXFMTzVaSlY4Wjh4b3VieXRiUEEzSHprdjZOWGs5TWFMRUVMbHJRU0NBMWdma21oMy1JRGQ2VDRldGxVRjIwU2NkUVUxRnBqbFJPbmFGaGoySEl4a1Z5TS1rU21hMmN2WWRyTzNkLXRGcVJub3FiYm13X1U3bElPSkxJbk92VWo0NUhONy1YWVJKNDRmblVwblRZUTBocEx0QlNSREhzVV9fZlNHY29aSnNCRlVHVTdoZnBUM0hNTG01TVBSYlVDVzJVRQ?oc=5"
-    },
-    {
-      "id": "20261207-canada-canada-exempts-four-student-categori",
-      "date": "2026-12-07",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Rule change",
-      "title": "Canada exempts four student categories from 2027 permit requirement",
-      "summary": "Canada reported exempting four categories of foreign students from a new 2027 study permit requirement, narrowing the scope of the new rule.",
-      "source": "Legit.ng",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3djRElHWERMMEMxRy1IeS0tT0pNTXA2TndtM1JxRzVzUWJsdTEwN2RYTnNfdEpOX08yT1RKQ0xNTmNDWGJKY3F0N1dqZUtxaG13anFTVU5VVXJlOWg5Sk1iakxuRUVmQkdBdUpWTWxYZ01WLV9QQ3o0NFdMWGNLNmxRMmhPMWVTY1BySmhoZnRXclBjRE05REhiS0M0aWRuRTk1N3JsV1NlaTFxMkdJ?oc=5"
-    },
-    {
-      "id": "20261207-australia-australia-student-visa-rules-five-ch",
-      "date": "2026-12-07",
-      "country": "Australia",
-      "slug": "australia",
-      "kind": "Rule change",
-      "title": "Australia student visa rules: five changes in 2026",
-      "summary": "Australia reported five important changes to student visa rules effective in 2026. Specific rule details are not provided in the headline.",
-      "source": "NRI Affairs",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUtqR05hRnRlRVNURDVmSEZ6emdic1RNUk5qU2dwaFlDUFBLZnNNeWZUZGxRN3M4RkZKTlRhYlQyQW5yYnhxbG9IREppUm9jOFhYaGRhTDJSYnduSl9ZRmtOS00wd3pLc3dKRmVGbjgyUnRCTnhqVkQ3a1BpdHF2eg?oc=5"
     }
   ]
 }
