@@ -1,7 +1,29 @@
 {
-  "checked_at": "2026-12-29T02:15:10.471+05:30",
+  "checked_at": "2026-12-30T02:15:10.653+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261229-uk-uk-graduate-visa-duration-cut-to-18",
+      "date": "2026-12-29",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK Graduate visa duration cut to 18 months",
+      "summary": "UK Graduate visa duration reported to fall to 18 months from January 1. A promised two-year exemption remains absent from official rules.",
+      "source": "CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmd0X1pqUEc0MTFLaEp2TjZ6Z2RqdVd2MEFwQ1hVM1VwVVhOMHhkUnEzOF94YkNjbVhwa0ZhZmdkV1lUWGhIMVB4NTdvN0xDZ3FsaEl3UGNvN2QxWndFSVh2X0NiaUx5cHFaQmlkNXpsQU41Sm1RTWFaMWNmZXJ3S2FkR0NrYlZWT0tGcVpIQXZfcXVoMXo2Q2hxVQ?oc=5"
+    },
+    {
+      "id": "20261229-uk-uk-graduate-visa-reduced-to-18-month",
+      "date": "2026-12-29",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK Graduate visa reduced to 18 months from January 1",
+      "summary": "UK Graduate visa duration reported to drop to 18 months for applications submitted from January 1 onwards.",
+      "source": "Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUxEZDhLc0N2TGRFbzR6dlFucFIzTWJtcEVhdWcycDg3TXNUM1pqUEhpYUNLdE1WRTJQQnNISnRCN0tZcWhiZFBDdnJTOUhXcENmWGpsaFhRWkY5VDlFN0VGWlZWMlEzd2YwN3hqTFNOTHNWOXpaVUZrNjYyY1lQMFJkNWFYODdJbGd6MkV6QURnZE4xV2pKeG05bkxia2k1?oc=5"
+    },
     {
       "id": "20261228-usa-us-raises-wage-requirements-for-h-1b",
       "date": "2026-12-28",
@@ -36,26 +58,26 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQnc1YUdNREVlcW1QRldzcjBCamJOYXBnYWp1OUJxaGlRaEZacFg2TmViM24wMkNpR3FxMkxPN2s3ZVlyQVczTlIxdkhBN0h1QTY4R1o2ZjNnMUlxNm1aSi13VGJGNTduaDhrWG9lVnZ3VDQ?oc=5"
     },
     {
-      "id": "20261226-uk-uk-skilled-worker-visa-settlement-wa",
-      "date": "2026-12-26",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Timeline change",
-      "title": "UK Skilled Worker visa settlement wait doubles to 10 years",
-      "summary": "The UK Skilled Worker visa settlement eligibility period has doubled to ten years, reported as a confirmed policy change affecting skilled worker applicants.",
-      "source": "Daily Voice Of Asia",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21rVUVhTWdUQURMQThtY1k4NFJ1OU5oWHFKMGlGbWN1TkN3LXY3TWlIT3Z4a3RQZ0tsTnZZVjdydmVLU0VRS2VfcUlTbVRlZzNBWVBVQTNObkY2bnYxOF80dU1rTmZIY0treENydzlLejBoOGVsOWI5Vk5kaWJneWJwczdwRS1nRVJ6NHpSNEJ0bW9t?oc=5"
-    },
-    {
-      "id": "20261226-australia-australia-485-visa-cost-set-at-a-5-7",
+      "id": "20261226-australia-australian-485-visa-cost-set-at-a-5",
       "date": "2026-12-26",
       "country": "Australia",
       "slug": "australia",
       "kind": "Fee change",
-      "title": "Australia 485 visa cost set at A$5,750 with new rules",
-      "summary": "Australia reported a fee of A$5,750 for the 485 visa with new eligibility rules for Indian students.",
+      "title": "Australian 485 visa cost set at A$5,750",
+      "summary": "Australia's Subclass 485 visa for Indian students reported to cost A$5,750. Headline also references new rules but specific changes not detailed in snippet.",
       "source": "NRI Affairs",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3X25YaDQwZEJZX05LcDdKNlRkUGdkY1AtTlptZUtPdURySEtBY0R1WWZOemFkdWx2WlVyeUI1TXpFR0J2NzJ3cXdZV1VjcTN1akJRODI5bHNTWnN1SVgxcVJZMTRxak41b3E2QjNB?oc=5"
+    },
+    {
+      "id": "20261226-uk-uk-skilled-worker-settlement-wait-do",
+      "date": "2026-12-26",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK Skilled Worker settlement wait doubles to 10 years",
+      "summary": "UK Skilled Worker visa settlement eligibility period reported to double to 10 years, up from five years previously.",
+      "source": "Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21rVUVhTWdUQURMQThtY1k4NFJ1OU5oWHFKMGlGbWN1TkN3LXY3TWlIT3Z4a3RQZ0tsTnZZVjdydmVLU0VRS2VfcUlTbVRlZzNBWVBVQTNObkY2bnYxOF80dU1rTmZIY0treENydzlLejBoOGVsOWI5Vk5kaWJneWJwczdwRS1nRVJ6NHpSNEJ0bW9t?oc=5"
     },
     {
       "id": "20261224-uk-uk-doubles-settlement-wait-for-skill",
@@ -419,28 +441,6 @@
       "summary": "The UK government reported tightening overseas recruitment rules as part of migration system changes, affecting employer sponsorship requirements.",
       "source": "GOV.UK",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHBnR3hBNlQwS1FvdE1XTVMxYTczM3BuYmdtZHJkLW1HRmFJenB5T2lQelcteTJJN1o5WFlOVUlnX2Q1NUpnTi1FMVd4SFBvanVMUWpyYUl5cDBOdU1sNlo5SW93dG1DS0UtUk94ZlN2MTZrV0x5SjJucTdxbFYzZUl0WlIwMjY3Zks1bkRWZnVEcFJWNFNGNXVMYUFMNkQwaXpRNWh1WnRFTDcwM1RLUlV4RG9FbzNV?oc=5"
-    },
-    {
-      "id": "20261210-uk-uk-introduces-phased-settlement-refo",
-      "date": "2026-12-10",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK introduces phased settlement reforms and revised shortage list",
-      "summary": "The UK reported introducing phased settlement reforms, revising the temporary shortage list, and implementing transitional protections for workers.",
-      "source": "Fragomen",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNW9SYWxtRHQwZkJYQ2o0X01fZ0lWMXE0aXdleXlsTDRDUHdRbHJUeWF5bEU2a055LUNXYklNakxQX3dINjZMQUszMTg3Y0ZWWThOT1Bpd3o0QlExM0VZUEoybWxuX3I5R1d5Qk8yWEwxQnhmZ09Zc0RGM09OOEZMclJTd21mblFpRVlfb2NROVFUbENCR3VIMjE0bkxlc2o3enBkQ21yQXN0aEVsMG9IcG1ScU12OE9QWkNKdmUzUFR6ZGZRMm1uQU5HY2QwMzFwdGZUWjJGMFhtTWFzY2RKREhmMUZnc3kyV0NaNC1rUnkxV1lnY0ItZ01TZGF5eWdVU3c?oc=5"
-    },
-    {
-      "id": "20261210-usa-us-increases-h-1b-visa-mandated-sala",
-      "date": "2026-12-10",
-      "country": "United States",
-      "slug": "usa",
-      "kind": "Threshold change",
-      "title": "US increases H-1B visa mandated salary requirements",
-      "summary": "The US Department of Labour proposed increasing mandated salaries for H-1B visa workers by tens of thousands of dollars, raising the wage threshold.",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQTUxsVGFUMEVtNHotOGRlTHJVYmFQUk1PZ0ZoeWtVMTVrM214elQ2bGdDTFNVUkM3RUVwcGN5YVpZR0pvemhMQUxENVBGMzUwbHI0SUlhVk5Rb1NEcDZQTDlNV2RZVzhPeHlvWkh4QXBPdFNrd1RXYVdmWFBqbThhTldkQ3loU1IyT1IxZkIyRGJSTS1SNDBBTmMxcGtfQU5ZcVRGQTRnMDhsWVE4M0x5SWVRdzZMQ212M0JXakxKTWZqd1hDUVpPNEJEZ2gyUFluanBvSWQyQjNWMEY0MFZFRlVZaFlKMDNLZWJfVHFjR0w0SFlabElZaE9sblpwSnJUVV9BaXp4R1ZDSWZ6T2NuSU9nWk9DWUVjQnJaWko2enpsc3N0MUVaLU54MS0wSGlLVHAzVzhWc0x0YmlRWW5TOEk0eS1aZFJMMGNOTW5HVDltZTdIdUIwUUhmWdIB4AJBVV95cUxPTm1qVlpTamNBU0RxWk5FZ29DS1FmUUlpS0d2eXJ4WTlicV9HSVlzcUp0RVdFRllQaW0yQW8zODctZ0poOVZrMjQtbS1oU0tUUzR2VUxzREgyZHFkeWNZbWN5WERZelpRUUZOcWxnektSemphaUpEeExmanFUX0Y2WjNHWmNaQ0V5cFY2alhMSmZKUnUyWHU0ck9YSnVjamVpcnFfTHJLMFF2VXZTMDR0aTdtZlRoeVpBLXFYTTZiVjdWV3pMTmxSbUkzaVhOOWpodVppcUJIOG03ZjJTTmJsTkdsWDh3SEUtOWhQempoWkM1QVNuak5RdzRaM3BPQ3B2bnk2TVBSbVp3d3Izby05SUM5MGZDaVFSNUtTLWJBMTU1SlNMNnlaMzZfeXVGU3I5Mi1GX2x4U3dmdEFndlpXYWNVaGpWWUpuZmYyd2ZBRGs3NERGb2k2UU53TkJvc1Ji?oc=5"
     }
   ]
 }
