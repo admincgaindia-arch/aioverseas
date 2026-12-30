@@ -1,7 +1,29 @@
 {
-  "checked_at": "2026-12-30T02:15:10.653+05:30",
+  "checked_at": "2026-12-31T02:15:12.458+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261230-canada-quebec-increases-immigration-and-wor",
+      "date": "2026-12-30",
+      "country": "Canada",
+      "slug": "canada",
+      "kind": "Fee change",
+      "title": "Quebec increases immigration and work visa fees from Jan 1, 2027",
+      "summary": "Quebec reported it will increase immigration, work and study application fees for Indian applicants effective January 1, 2027. Specific fee amounts were not disclosed in the announcement.",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYWtjeUF0STk3Wl9hVG1PQTQ1TFZPbjEwTmVqRl9hMnVjSFZ5NmhqOEgyT0RFX21ZZHJFazc3T3VzREZhd1M1cGgxdl9CcGlRTkROdllZQ2tIRnEzZGxmVXFGS1FiYjl3bXYxbm9sYjZ0YmhaLWZneU9WOTdxTVpwMks5YUw3bG1RNVlFcnpuVlUyMmEtVjAwYTE0VHFrTHBKeVo2Y21vVHg1cUpwMFd1ZUN4dlNrVS1CRm1CVlgzb0lVTHBIZDViM3BBdHZwZTMzREdGQUpHTWpOUTJVZExXTG80VGN5eDJWVnY4cFlmYmhCODN4WlZ4VnpEd0lpQ3fSAYQCQVVfeXFMTzJ2TTRKZXBFOEhWeUNtYkZfYWdnVnBwcXFTMGVvNVJVTVg1Sy1zS0FDTnNRdzROZ3FzVWQ5ZDJwbnM3by1qUU9iWmdQTGNtSkhsQkU1UE1RdUtmeExKYjdPeG9uSmp5UWJJWXB0blNubGFWaG9tS3RGX3VfWHYxQjJwTDlNTnNWV3NpU2Y0X3FJSjRFcVJxWVM4Qk5WVE5zVXdyUGdlYUhINHFGc0JjV2V6ZnMyb2R1UDRtUjU4ZUVvdFJ3YVRVSWF0ZWRLdjhSaVZ0eFBrNVZOdmlRZkFkMXNrUG9FdzFfa2JuSnFlb08xUkRZNDBpZ1dzQkpuRGVENzY3c18?oc=5"
+    },
+    {
+      "id": "20261230-uk-uk-graduate-visa-duration-reduced-to",
+      "date": "2026-12-30",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK Graduate visa duration reduced to 18 months from January 1",
+      "summary": "The United Kingdom reported reducing the Graduate visa duration to 18 months for applications submitted from January 1, 2027.",
+      "source": "Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUxEZDhLc0N2TGRFbzR6dlFucFIzTWJtcEVhdWcycDg3TXNUM1pqUEhpYUNLdE1WRTJQQnNISnRCN0tZcWhiZFBDdnJTOUhXcENmWGpsaFhRWkY5VDlFN0VGWlZWMlEzd2YwN3hqTFNOTHNWOXpaVUZrNjYyY1lQMFJkNWFYODdJbGd6MkV6QURnZE4xV2pKeG05bkxia2k1?oc=5"
+    },
     {
       "id": "20261229-uk-uk-graduate-visa-duration-cut-to-18",
       "date": "2026-12-29",
@@ -12,17 +34,6 @@
       "summary": "UK Graduate visa duration reported to fall to 18 months from January 1. A promised two-year exemption remains absent from official rules.",
       "source": "CASRAI",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmd0X1pqUEc0MTFLaEp2TjZ6Z2RqdVd2MEFwQ1hVM1VwVVhOMHhkUnEzOF94YkNjbVhwa0ZhZmdkV1lUWGhIMVB4NTdvN0xDZ3FsaEl3UGNvN2QxWndFSVh2X0NiaUx5cHFaQmlkNXpsQU41Sm1RTWFaMWNmZXJ3S2FkR0NrYlZWT0tGcVpIQXZfcXVoMXo2Q2hxVQ?oc=5"
-    },
-    {
-      "id": "20261229-uk-uk-graduate-visa-reduced-to-18-month",
-      "date": "2026-12-29",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Timeline change",
-      "title": "UK Graduate visa reduced to 18 months from January 1",
-      "summary": "UK Graduate visa duration reported to drop to 18 months for applications submitted from January 1 onwards.",
-      "source": "Daily Voice Of Asia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUxEZDhLc0N2TGRFbzR6dlFucFIzTWJtcEVhdWcycDg3TXNUM1pqUEhpYUNLdE1WRTJQQnNISnRCN0tZcWhiZFBDdnJTOUhXcENmWGpsaFhRWkY5VDlFN0VGWlZWMlEzd2YwN3hqTFNOTHNWOXpaVUZrNjYyY1lQMFJkNWFYODdJbGd6MkV6QURnZE4xV2pKeG05bkxia2k1?oc=5"
     },
     {
       "id": "20261228-usa-us-raises-wage-requirements-for-h-1b",
@@ -58,24 +69,46 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQnc1YUdNREVlcW1QRldzcjBCamJOYXBnYWp1OUJxaGlRaEZacFg2TmViM24wMkNpR3FxMkxPN2s3ZVlyQVczTlIxdkhBN0h1QTY4R1o2ZjNnMUlxNm1aSi13VGJGNTduaDhrWG9lVnZ3VDQ?oc=5"
     },
     {
-      "id": "20261226-australia-australian-485-visa-cost-set-at-a-5",
+      "id": "20261226-usa-us-imposes-100-000-h-1b-visa-fee",
+      "date": "2026-12-26",
+      "country": "United States",
+      "slug": "usa",
+      "kind": "Fee change",
+      "title": "US imposes $100,000 H-1B visa fee",
+      "summary": "The United States reported imposing a $100,000 fee on H-1B visa registrations, resulting in a sharp decline in applications from major Indian IT firms.",
+      "source": "Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRDVwZXNHdlRTYXZzdzVzSmR3NzlSRk5JTVpZS1RPTHJZMFhrVlZ4TzZ6a3d5NXBQY2tWUmRkenFoWDlGSm5HSUQ3bExTUlVfbjdXUTJOYjdvYTFPYlJVODI0THczNnRLdE4yQmgzWDZBdlBQZmJwbW5va3BjY3d1QU1lQ1VLZk5JR2VobDM4ZjRtNlRnY29fRXZJYmxITHNPZXJGSkRCNExfT1JZVjd2cUJhRUl3MVEtMVE4UGthZ3pjWmRMWFVOQjhhQzZSY0V5dkF4eEZaNjNHY0dqMlhrd1Z1NjVNVTdsbXFvWdIB8gFBVV95cUxORHkyY29UUFFub2RfOThZT1BMeEtCbUx6VFZKT2s2bnhuMUVDVFA0U1l3ZGxKUFBYTnd6MHdDLURBa3NCVUdGd0t4aEZkeVFEemdZLWIwTEZsRWlONThTeUpQLXk2S3RxREYxLXc3cEpNUVNwLTBRVFgtNVNTZkY3dHpPN2xsRWVNVnFaYzFuQ3pMZ3psM3dUOXVfYkxaYlo5bWpNS1lsRWEtRDJNb3dSemNwQThYVVRyQXNNN3ZRNHFYTGRvbXlVektvOTZlZGlZSEotaDRsd2MxZlh3dlNhUjczQ21hWEFqNkdvcTZIT25hZw?oc=5"
+    },
+    {
+      "id": "20261226-australia-australia-485-visa-cost-and-new-elig",
       "date": "2026-12-26",
       "country": "Australia",
       "slug": "australia",
-      "kind": "Fee change",
-      "title": "Australian 485 visa cost set at A$5,750",
-      "summary": "Australia's Subclass 485 visa for Indian students reported to cost A$5,750. Headline also references new rules but specific changes not detailed in snippet.",
+      "kind": "Rule change",
+      "title": "Australia 485 visa cost and new eligibility rules",
+      "summary": "Australia reported new rules for the 485 visa with a cost of A$5,750. Specific eligibility changes were referenced but not detailed in the headline.",
       "source": "NRI Affairs",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3X25YaDQwZEJZX05LcDdKNlRkUGdkY1AtTlptZUtPdURySEtBY0R1WWZOemFkdWx2WlVyeUI1TXpFR0J2NzJ3cXdZV1VjcTN1akJRODI5bHNTWnN1SVgxcVJZMTRxak41b3E2QjNB?oc=5"
     },
     {
-      "id": "20261226-uk-uk-skilled-worker-settlement-wait-do",
-      "date": "2026-12-26",
+      "id": "20261225-australia-australia-skilled-visa-rules-and-poi",
+      "date": "2026-12-25",
+      "country": "Australia",
+      "slug": "australia",
+      "kind": "Rule change",
+      "title": "Australia skilled visa rules and points test change from July 2027",
+      "summary": "Australia reported new skilled visa rules and a revised points test will take effect from July 2027. Details of the specific rule changes were not provided in the headline.",
+      "source": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQURPZGVzd21rY1FtLXhGeXViMnBOT2JTMVhLRDNEUnZzZjUtazZabVZwLWJxS3lXMktKN0QyTjh0dGRZMXZ3YkQySGJybGZRWERXOFZ5b0txVUIzcVNiQWZTbFZIWmpQX3VrcURpS0FNN2xTSW5LX3c2WDZxSmRVdURKd3RLbk9OSE5STks3TDlWaUpOVUlkYzllQ2hJQXJEVkQ1Nm9YMTYxMTFBUTJzY29CVy1OVnBHNW9PamFGSUdmOTBKMjBoWUhtNDZLVDFYeC03Zk1PZ0RBQdIB3wFBVV95cUxPLU95UEx5OHQxQXlWWDFPOGhUYmdPZy1JcU1IcUg1ckRiMWFodTg0dVV1b3c0WTNfbXo2UERyYUp4M2pReUZDTEl5dEllcUdUZWcwbnhCbGJrQUR0azJMXzF4RzhXTm5TMDR6UzlIX3NxdDNLcWJzRm4tT0VfbjU3NnJZRVpwdzMwY1BHNVBMUGpkanJNNUllZEMxZGhsOWJHWC1MTFFhd2oxOFRSMjA1aXc1NmJFWndwRXl4eEpJVjl3VGxxdTQxS1M0QkowVEZocUlBZDZPRDhDRDdpMGtV?oc=5"
+    },
+    {
+      "id": "20261225-uk-uk-skilled-worker-visa-settlement-wa",
+      "date": "2026-12-25",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Timeline change",
-      "title": "UK Skilled Worker settlement wait doubles to 10 years",
-      "summary": "UK Skilled Worker visa settlement eligibility period reported to double to 10 years, up from five years previously.",
+      "title": "UK Skilled Worker visa settlement wait doubles to 10 years",
+      "summary": "The United Kingdom reported extending the settlement wait period for Skilled Worker visa holders from five years to ten years.",
       "source": "Daily Voice Of Asia",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21rVUVhTWdUQURMQThtY1k4NFJ1OU5oWHFKMGlGbWN1TkN3LXY3TWlIT3Z4a3RQZ0tsTnZZVjdydmVLU0VRS2VfcUlTbVRlZzNBWVBVQTNObkY2bnYxOF80dU1rTmZIY0treENydzlLejBoOGVsOWI5Vk5kaWJneWJwczdwRS1nRVJ6NHpSNEJ0bW9t?oc=5"
     },
@@ -85,8 +118,8 @@
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Timeline change",
-      "title": "UK doubles settlement wait for skilled migrants to ten years",
-      "summary": "The United Kingdom reported plans to double the settlement eligibility period for skilled migrants from five years to ten years, affecting permanent residency timelines.",
+      "title": "UK doubles settlement wait for skilled migrants to 10 years",
+      "summary": "The United Kingdom reported doubling the settlement eligibility period for skilled migrants from five years to ten years.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVEJ4cXlvTEpPUENOaVdnUzI3aGNnUk13WDdKeWRwVFdPRW1PT29VNWJIZmZxemEwV1NOWDNoV0oybUMyUHptN1N2bVRMX0FBZTNLQWxCaWVZQ3N4OUJFZGRuTFg3c25RdlA4ZjBGempISVluZmFSMFZhQlpScU9HSW92NzZucE9vd2ZVSDlweW9oNkJHdmdYVVBMUDZZOWZNNlY2OGNZaFlPN1RuODZlbkU2ZVdtVnRMTkNhYVB5STFadHNXSnB5SmdPS1BUam15NWI3SS1ieWVxOEVOZUpydFkyb1BNZmlqOVN3S1BNRmF1Qi1BVGfSAfsBQVVfeXFMTnU3WDh4b2NHY3FMVkZGMG90aUtRNU5iNWJ3R295X1BFWVhjUzBVWFlxX2w1elNCd09FTS1BUFRabjJIU2NQc1RNbVBWTVR2UG16cWJyYVNPazBMNHdNUEp4dVBCaEtUenJHRUs3VWtlamZ5cFNLZkhRajYwdDZJbHVaQTJsaGU1Vktac3J4dlJiY0NTVGpDWXI1OVUxLUtBdHhUV2xWaUdKb3ZCWWJUaVZGNWxQTUd1WnpvZklKaUdRR2JMeDRnYmxqcDRQR204N0dGNVJwT2ZqSElHa1VESm4xTXZxTnhtODBLQkVHY3MzTkJQSzl5LXVtMkE?oc=5"
     },
@@ -408,39 +441,6 @@
       "summary": "Canada implemented new Labour Market Impact Assessment rules effective December 9, 2026, affecting Indian skilled worker applicants seeking employment authorization.",
       "source": "INC News",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZEx1d0RvdVhEalhIcmlib1ZlTGFQS1BUcFVxRXRESEtFa1MtbXRKSy1ZUFNDQzRSNkJfWFNVZWJNclRkUjdNUUluS0x1NTVZQkFXaTVPMHZaMUd1SmZqQ3dGYXhUajc3N2xYdlN1RFlXZi1qX3ZmVw?oc=5"
-    },
-    {
-      "id": "20261210-uk-uk-raises-skilled-worker-settlement",
-      "date": "2026-12-10",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK raises Skilled Worker settlement wait to 10 years",
-      "summary": "The UK reported changes to Skilled Worker visa settlement rules, increasing the settlement eligibility period to 10 years, affecting Indian skilled workers.",
-      "source": "Diplomacy and Law",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaFlFZy1ReFp0V1ExUm43dEpZbThaTzRBWTZLdWcxNlUzTzF0NG1vcWEyanRCWF9NQ3R5TkxaRDY5eXJNeXd0Wnl6aEd5Q0FYMGNmLWEyZVJJMmgxS0hqUGpWaDc1STVndTkycXdDX1BVdw?oc=5"
-    },
-    {
-      "id": "20261210-uk-uk-introduces-new-settlement-rules-f",
-      "date": "2026-12-10",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK introduces new settlement rules for skilled workers",
-      "summary": "The UK reported new settlement rules for skilled workers in a December statement of changes, affecting eligibility and settlement pathways.",
-      "source": "Vanessa Ganguin Immigration Law",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzlCYjVzNjFRdm1Sb3Y3SEpUYmdFUXpBSUY3SjRHcHltYXJhMmowOE13WVRDZy0tREI2bnBIUWFJTHJRY29KMTBWcFpKU0wxR0E1U1NjeFJEV0c0WFJqM283d25MSDRnb05hT2pxZWFRdEl2aWNiQkhvbUdhLVFTSnktNnFTQjZRTEdEN19HRElrWU1kM2dVcHJUNWNLRDlkU051R2FZekFjRlFtREtV?oc=5"
-    },
-    {
-      "id": "20261210-uk-uk-tightens-overseas-recruitment-rul",
-      "date": "2026-12-10",
-      "country": "United Kingdom",
-      "slug": "uk",
-      "kind": "Rule change",
-      "title": "UK tightens overseas recruitment rules",
-      "summary": "The UK government reported tightening overseas recruitment rules as part of migration system changes, affecting employer sponsorship requirements.",
-      "source": "GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHBnR3hBNlQwS1FvdE1XTVMxYTczM3BuYmdtZHJkLW1HRmFJenB5T2lQelcteTJJN1o5WFlOVUlnX2Q1NUpnTi1FMVd4SFBvanVMUWpyYUl5cDBOdU1sNlo5SW93dG1DS0UtUk94ZlN2MTZrV0x5SjJucTdxbFYzZUl0WlIwMjY3Zks1bkRWZnVEcFJWNFNGNXVMYUFMNkQwaXpRNWh1WnRFTDcwM1RLUlV4RG9FbzNV?oc=5"
     }
   ]
 }
