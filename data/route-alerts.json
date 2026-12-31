@@ -1,7 +1,18 @@
 {
-  "checked_at": "2026-12-31T02:15:12.458+05:30",
+  "checked_at": "2027-01-01T02:15:11.220+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
+    {
+      "id": "20261231-uk-uk-cuts-post-study-work-visa-duratio",
+      "date": "2026-12-31",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK cuts post-study work visa duration to 18 months",
+      "summary": "The UK reported reducing post-study work visa validity from its previous duration to 18 months, effective January 1, 2027.",
+      "source": "Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXhRaUN5aE9kdFdMYzM0ZzhUdFA1emdTTHBGMjdjRG1DZ0xxNVlLM1RTT0gwTFdRemdLSU9VOHNCOGlKcEJTaVdlT1FIWWktOFBYNVNUQ0tpV05iUFRod2ZlUE9oM0lJZE1wU1pmQy03cXE3aWIyeDlLd2plWG41S0ZwQ2RYUVRy?oc=5"
+    },
     {
       "id": "20261230-canada-quebec-increases-immigration-and-wor",
       "date": "2026-12-30",
@@ -52,8 +63,8 @@
       "country": "UAE & Gulf",
       "slug": "uae",
       "kind": "Rule change",
-      "title": "Saudi Arabia introduces 90-day tourist visas",
-      "summary": "Saudi Arabia has introduced 90-day tourist visas as eligibility rules expand. Reported by Gulf Business.",
+      "title": "Saudi Arabia introduces 90-day tourist visas with expanded eligibility",
+      "summary": "Saudi Arabia reported introducing 90-day tourist visas with expanded eligibility rules for applicants.",
       "source": "Gulf Business",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0NvYW9sdWFRM19Yc1VZaU5BYXF3OEdCbjhwaDJXem84TEFpRUtMaUlMaFZfZF9vbUF4Nm42elpHRlM1VTJrUXNDaklNNjJGZ1o3bkZFek80Mm1rbVoyWE44VnNsNFd3bThqYWxzV1M2R19oUkVOS0d0SGFFdEE4Z29YeFVkUF9US3pRRmRxNGdkX1haWVBKZmMwamtFeW5jRWo5WWZvNlk4S0ozb0tRcFpRNmtYUnA3Smk4?oc=5"
     },
@@ -69,13 +80,13 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQnc1YUdNREVlcW1QRldzcjBCamJOYXBnYWp1OUJxaGlRaEZacFg2TmViM24wMkNpR3FxMkxPN2s3ZVlyQVczTlIxdkhBN0h1QTY4R1o2ZjNnMUlxNm1aSi13VGJGNTduaDhrWG9lVnZ3VDQ?oc=5"
     },
     {
-      "id": "20261226-usa-us-imposes-100-000-h-1b-visa-fee",
+      "id": "20261226-usa-us-imposes-100-000-h-1b-visa-registr",
       "date": "2026-12-26",
       "country": "United States",
       "slug": "usa",
       "kind": "Fee change",
-      "title": "US imposes $100,000 H-1B visa fee",
-      "summary": "The United States reported imposing a $100,000 fee on H-1B visa registrations, resulting in a sharp decline in applications from major Indian IT firms.",
+      "title": "US imposes $100,000 H-1B visa registration fee",
+      "summary": "The US reported imposing a $100,000 fee on H-1B visa registrations, resulting in a sharp decline in applications from major Indian IT firms.",
       "source": "Free Press Journal",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRDVwZXNHdlRTYXZzdzVzSmR3NzlSRk5JTVpZS1RPTHJZMFhrVlZ4TzZ6a3d5NXBQY2tWUmRkenFoWDlGSm5HSUQ3bExTUlVfbjdXUTJOYjdvYTFPYlJVODI0THczNnRLdE4yQmgzWDZBdlBQZmJwbW5va3BjY3d1QU1lQ1VLZk5JR2VobDM4ZjRtNlRnY29fRXZJYmxITHNPZXJGSkRCNExfT1JZVjd2cUJhRUl3MVEtMVE4UGthZ3pjWmRMWFVOQjhhQzZSY0V5dkF4eEZaNjNHY0dqMlhrd1Z1NjVNVTdsbXFvWdIB8gFBVV95cUxORHkyY29UUFFub2RfOThZT1BMeEtCbUx6VFZKT2s2bnhuMUVDVFA0U1l3ZGxKUFBYTnd6MHdDLURBa3NCVUdGd0t4aEZkeVFEemdZLWIwTEZsRWlONThTeUpQLXk2S3RxREYxLXc3cEpNUVNwLTBRVFgtNVNTZkY3dHpPN2xsRWVNVnFaYzFuQ3pMZ3psM3dUOXVfYkxaYlo5bWpNS1lsRWEtRDJNb3dSemNwQThYVVRyQXNNN3ZRNHFYTGRvbXlVektvOTZlZGlZSEotaDRsd2MxZlh3dlNhUjczQ21hWEFqNkdvcTZIT25hZw?oc=5"
     },
@@ -91,13 +102,13 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3X25YaDQwZEJZX05LcDdKNlRkUGdkY1AtTlptZUtPdURySEtBY0R1WWZOemFkdWx2WlVyeUI1TXpFR0J2NzJ3cXdZV1VjcTN1akJRODI5bHNTWnN1SVgxcVJZMTRxak41b3E2QjNB?oc=5"
     },
     {
-      "id": "20261225-australia-australia-skilled-visa-rules-and-poi",
+      "id": "20261225-australia-australia-skilled-visa-points-test-c",
       "date": "2026-12-25",
       "country": "Australia",
       "slug": "australia",
       "kind": "Rule change",
-      "title": "Australia skilled visa rules and points test change from July 2027",
-      "summary": "Australia reported new skilled visa rules and a revised points test will take effect from July 2027. Details of the specific rule changes were not provided in the headline.",
+      "title": "Australia skilled visa points test changes from July 2027",
+      "summary": "Australia reported new skilled visa rules and a revised points test taking effect from July 2027. Details of the specific rule modifications were not provided in the headline.",
       "source": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQURPZGVzd21rY1FtLXhGeXViMnBOT2JTMVhLRDNEUnZzZjUtazZabVZwLWJxS3lXMktKN0QyTjh0dGRZMXZ3YkQySGJybGZRWERXOFZ5b0txVUIzcVNiQWZTbFZIWmpQX3VrcURpS0FNN2xTSW5LX3c2WDZxSmRVdURKd3RLbk9OSE5STks3TDlWaUpOVUlkYzllQ2hJQXJEVkQ1Nm9YMTYxMTFBUTJzY29CVy1OVnBHNW9PamFGSUdmOTBKMjBoWUhtNDZLVDFYeC03Zk1PZ0RBQdIB3wFBVV95cUxPLU95UEx5OHQxQXlWWDFPOGhUYmdPZy1JcU1IcUg1ckRiMWFodTg0dVV1b3c0WTNfbXo2UERyYUp4M2pReUZDTEl5dEllcUdUZWcwbnhCbGJrQUR0azJMXzF4RzhXTm5TMDR6UzlIX3NxdDNLcWJzRm4tT0VfbjU3NnJZRVpwdzMwY1BHNVBMUGpkanJNNUllZEMxZGhsOWJHWC1MTFFhd2oxOFRSMjA1aXc1NmJFWndwRXl4eEpJVjl3VGxxdTQxS1M0QkowVEZocUlBZDZPRDhDRDdpMGtV?oc=5"
     },
@@ -108,7 +119,7 @@
       "slug": "uk",
       "kind": "Timeline change",
       "title": "UK Skilled Worker visa settlement wait doubles to 10 years",
-      "summary": "The United Kingdom reported extending the settlement wait period for Skilled Worker visa holders from five years to ten years.",
+      "summary": "The UK reported doubling the settlement waiting period for Skilled Worker visa holders from five years to ten years.",
       "source": "Daily Voice Of Asia",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS21rVUVhTWdUQURMQThtY1k4NFJ1OU5oWHFKMGlGbWN1TkN3LXY3TWlIT3Z4a3RQZ0tsTnZZVjdydmVLU0VRS2VfcUlTbVRlZzNBWVBVQTNObkY2bnYxOF80dU1rTmZIY0treENydzlLejBoOGVsOWI5Vk5kaWJneWJwczdwRS1nRVJ6NHpSNEJ0bW9t?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "A higher wage rule for H-1B visas cleared White House review, increasing salary thresholds and affecting Indian workers' job market competitiveness.",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRNIB_gFBVV95cUxONjNPWFVib0MydkpyR2dTbEdxdHotVktYTlVMUloxd2V4RnE0WVVkZC1WSFNlMHc4T3FRSHhZUUZ1SjZDTmxzeXFJWjVvWnExeDh1TWNTYi1uYXZDaS1kSUVCWUlrODloZE1BMXZJaGdEdGg2Tkc2cDN4YmplTjdYMGQyel9YMDJ6dW1vUlpyQVFVS3Q0S05OaS1CX0VqQkhQWW9SSU82WWptWDJJRkxlNk1VMWtPMXMyZ01KVXh0VDBhSXVMZlducjlrcEcyNFlMVzdISXNIZGVCQ0RKX2xuNEl2YUM5RHpwbVdVZTFJb2xNSWdXVjZiWVRaUl9sQQ?oc=5"
-    },
-    {
-      "id": "20261210-canada-new-canada-lmia-rules-effective-dece",
-      "date": "2026-12-10",
-      "country": "Canada",
-      "slug": "canada",
-      "kind": "Rule change",
-      "title": "New Canada LMIA rules effective December 9, 2026",
-      "summary": "Canada implemented new Labour Market Impact Assessment rules effective December 9, 2026, affecting Indian skilled worker applicants seeking employment authorization.",
-      "source": "INC News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPZEx1d0RvdVhEalhIcmlib1ZlTGFQS1BUcFVxRXRESEtFa1MtbXRKSy1ZUFNDQzRSNkJfWFNVZWJNclRkUjdNUUluS0x1NTVZQkFXaTVPMHZaMUd1SmZqQ3dGYXhUajc3N2xYdlN1RFlXZi1qX3ZmVw?oc=5"
     }
   ]
 }
