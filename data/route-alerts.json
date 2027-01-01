@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T02:15:11.220+05:30",
+  "checked_at": "2027-01-02T02:15:10.742+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
@@ -9,9 +9,20 @@
       "slug": "uk",
       "kind": "Timeline change",
       "title": "UK cuts post-study work visa duration to 18 months",
-      "summary": "The UK reported reducing post-study work visa validity from its previous duration to 18 months, effective January 1, 2027.",
+      "summary": "The UK reported reducing post-study work visa validity to 18 months from January 1, 2027. This shortens the previous duration available to Indian graduates.",
       "source": "Punch Newspapers",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXhRaUN5aE9kdFdMYzM0ZzhUdFA1emdTTHBGMjdjRG1DZ0xxNVlLM1RTT0gwTFdRemdLSU9VOHNCOGlKcEJTaVdlT1FIWWktOFBYNVNUQ0tpV05iUFRod2ZlUE9oM0lJZE1wU1pmQy03cXE3aWIyeDlLd2plWG41S0ZwQ2RYUVRy?oc=5"
+    },
+    {
+      "id": "20261231-uk-uk-graduate-visa-reduced-to-18-month",
+      "date": "2026-12-31",
+      "country": "United Kingdom",
+      "slug": "uk",
+      "kind": "Timeline change",
+      "title": "UK graduate visa reduced to 18 months from January 2027",
+      "summary": "The UK reported cutting graduate visa duration to 18 months effective January 2027. This change affects Indian students completing studies in the UK.",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3FtdEVyWDRYemxHWDRUaEIyWUhxWndKMkhkMlJLdXlmMGZESUQ1MF9jQ3Q0T1J5emRNWDdCOGpjellac0NKdjlJZ1ZmRmhVNWpJVHFiLUh5WjRlQUw4VlNaSXJmRGM3czd6bmxuUFQ1R2N6QWVZT0dqVEFzZVF1eGdjZkJxdGp2RjJ0aGNwVTViLVkyVDFtZQ?oc=5"
     },
     {
       "id": "20261230-canada-quebec-increases-immigration-and-wor",
@@ -20,7 +31,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Quebec increases immigration and work visa fees from Jan 1, 2027",
-      "summary": "Quebec reported it will increase immigration, work and study application fees for Indian applicants effective January 1, 2027. Specific fee amounts were not disclosed in the announcement.",
+      "summary": "Quebec reported it will increase immigration, work, and study application fees for Indian applicants effective January 1, 2027. Specific fee amounts were not disclosed in the announcement.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYWtjeUF0STk3Wl9hVG1PQTQ1TFZPbjEwTmVqRl9hMnVjSFZ5NmhqOEgyT0RFX21ZZHJFazc3T3VzREZhd1M1cGgxdl9CcGlRTkROdllZQ2tIRnEzZGxmVXFGS1FiYjl3bXYxbm9sYjZ0YmhaLWZneU9WOTdxTVpwMks5YUw3bG1RNVlFcnpuVlUyMmEtVjAwYTE0VHFrTHBKeVo2Y21vVHg1cUpwMFd1ZUN4dlNrVS1CRm1CVlgzb0lVTHBIZDViM3BBdHZwZTMzREdGQUpHTWpOUTJVZExXTG80VGN5eDJWVnY4cFlmYmhCODN4WlZ4VnpEd0lpQ3fSAYQCQVVfeXFMTzJ2TTRKZXBFOEhWeUNtYkZfYWdnVnBwcXFTMGVvNVJVTVg1Sy1zS0FDTnNRdzROZ3FzVWQ5ZDJwbnM3by1qUU9iWmdQTGNtSkhsQkU1UE1RdUtmeExKYjdPeG9uSmp5UWJJWXB0blNubGFWaG9tS3RGX3VfWHYxQjJwTDlNTnNWV3NpU2Y0X3FJSjRFcVJxWVM4Qk5WVE5zVXdyUGdlYUhINHFGc0JjV2V6ZnMyb2R1UDRtUjU4ZUVvdFJ3YVRVSWF0ZWRLdjhSaVZ0eFBrNVZOdmlRZkFkMXNrUG9FdzFfa2JuSnFlb08xUkRZNDBpZ1dzQkpuRGVENzY3c18?oc=5"
     },
@@ -80,13 +91,13 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQnc1YUdNREVlcW1QRldzcjBCamJOYXBnYWp1OUJxaGlRaEZacFg2TmViM24wMkNpR3FxMkxPN2s3ZVlyQVczTlIxdkhBN0h1QTY4R1o2ZjNnMUlxNm1aSi13VGJGNTduaDhrWG9lVnZ3VDQ?oc=5"
     },
     {
-      "id": "20261226-usa-us-imposes-100-000-h-1b-visa-registr",
+      "id": "20261226-usa-us-imposes-100-000-h-1b-visa-fee",
       "date": "2026-12-26",
       "country": "United States",
       "slug": "usa",
       "kind": "Fee change",
-      "title": "US imposes $100,000 H-1B visa registration fee",
-      "summary": "The US reported imposing a $100,000 fee on H-1B visa registrations, resulting in a sharp decline in applications from major Indian IT firms.",
+      "title": "US imposes $100,000 H-1B visa fee",
+      "summary": "The US reported imposing a $100,000 fee on H-1B visa registrations. This significantly impacts Indian IT professionals and companies like Infosys and TCS.",
       "source": "Free Press Journal",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRDVwZXNHdlRTYXZzdzVzSmR3NzlSRk5JTVpZS1RPTHJZMFhrVlZ4TzZ6a3d5NXBQY2tWUmRkenFoWDlGSm5HSUQ3bExTUlVfbjdXUTJOYjdvYTFPYlJVODI0THczNnRLdE4yQmgzWDZBdlBQZmJwbW5va3BjY3d1QU1lQ1VLZk5JR2VobDM4ZjRtNlRnY29fRXZJYmxITHNPZXJGSkRCNExfT1JZVjd2cUJhRUl3MVEtMVE4UGthZ3pjWmRMWFVOQjhhQzZSY0V5dkF4eEZaNjNHY0dqMlhrd1Z1NjVNVTdsbXFvWdIB8gFBVV95cUxORHkyY29UUFFub2RfOThZT1BMeEtCbUx6VFZKT2s2bnhuMUVDVFA0U1l3ZGxKUFBYTnd6MHdDLURBa3NCVUdGd0t4aEZkeVFEemdZLWIwTEZsRWlONThTeUpQLXk2S3RxREYxLXc3cEpNUVNwLTBRVFgtNVNTZkY3dHpPN2xsRWVNVnFaYzFuQ3pMZ3psM3dUOXVfYkxaYlo5bWpNS1lsRWEtRDJNb3dSemNwQThYVVRyQXNNN3ZRNHFYTGRvbXlVektvOTZlZGlZSEotaDRsd2MxZlh3dlNhUjczQ21hWEFqNkdvcTZIT25hZw?oc=5"
     },
@@ -430,17 +441,6 @@
       "summary": "The UK reported launching an earned settlement overhaul and closing the immigration salary list, affecting skilled worker eligibility criteria.",
       "source": "Erickson Immigration Group",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0ZBY0doX0hMLUI0NVZSVHNVZ1QzNzhZMXp6UGEyTFJVYV91d2xESTZSS0ZjYndHdkxrTjktVHVKSlRGcmNjdmViNW5DV0tCMDZyb1ZMbXlHTzcwemRUX0ZaZ3pKaEJscGZBb0JrTXMtaFRSV1JodEtLY004R1NGcno3SnROYUJPd0FEV3QtOVpSWFE?oc=5"
-    },
-    {
-      "id": "20261211-usa-higher-wage-rule-for-h-1bs-clears-wh",
-      "date": "2026-12-11",
-      "country": "United States",
-      "slug": "usa",
-      "kind": "Threshold change",
-      "title": "Higher wage rule for H-1Bs clears White House review",
-      "summary": "A higher wage rule for H-1B visas cleared White House review, increasing salary thresholds and affecting Indian workers' job market competitiveness.",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWmg5TTlZdHFUeHdKY3RqYmwySzNxalpPMXVFQVdFMmR4RnR0aFRrZU44Ukt3T1RuNUQxLTF3a1lva1ZPNVhEckZmRHJ0T2RZR3NNZ2RlRlhEV0lGZ3dFOUMxSXNuMnItSm1WNm5scFhyeWZ6YUpQalc3MW9NcUhfb0lnYUVXU2U1SkNOQ3N6QlI3UERVTEtBY3lTTE9KaXBORDI5QUJadG0xMVhzdnM0VXhIRnFWd2FrNVFuZGhDUWd4NVhSZXM5QW1lX0t3VVJIbmRObUpRNWJRUDlXdUtxM1FfbUV6WlNoWklVcmlDYUZJY09xdndwRNIB_gFBVV95cUxONjNPWFVib0MydkpyR2dTbEdxdHotVktYTlVMUloxd2V4RnE0WVVkZC1WSFNlMHc4T3FRSHhZUUZ1SjZDTmxzeXFJWjVvWnExeDh1TWNTYi1uYXZDaS1kSUVCWUlrODloZE1BMXZJaGdEdGg2Tkc2cDN4YmplTjdYMGQyel9YMDJ6dW1vUlpyQVFVS3Q0S05OaS1CX0VqQkhQWW9SSU82WWptWDJJRkxlNk1VMWtPMXMyZ01KVXh0VDBhSXVMZlducjlrcEcyNFlMVzdISXNIZGVCQ0RKX2xuNEl2YUM5RHpwbVdVZTFJb2xNSWdXVjZiWVRaUl9sQQ?oc=5"
     }
   ]
 }
