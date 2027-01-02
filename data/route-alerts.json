@@ -1,15 +1,15 @@
 {
-  "checked_at": "2027-01-02T02:15:10.742+05:30",
+  "checked_at": "2027-01-03T02:15:09.231+05:30",
   "note": "Policy watch flags reported changes to fees, thresholds, timelines and rules for the eight destinations. Each item links to its source. Figures on the site are updated by a human after verification - this feed does not rewrite them automatically.",
   "alerts": [
     {
-      "id": "20261231-uk-uk-cuts-post-study-work-visa-duratio",
+      "id": "20261231-uk-uk-cuts-post-study-work-visa-to-18-m",
       "date": "2026-12-31",
       "country": "United Kingdom",
       "slug": "uk",
       "kind": "Timeline change",
-      "title": "UK cuts post-study work visa duration to 18 months",
-      "summary": "The UK reported reducing post-study work visa validity to 18 months from January 1, 2027. This shortens the previous duration available to Indian graduates.",
+      "title": "UK cuts post-study work visa to 18 months from January 1",
+      "summary": "The UK reported reducing the post-study work visa duration to 18 months effective January 1, 2027. This shortens the period Indian graduates can remain in the UK after completing their studies.",
       "source": "Punch Newspapers",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXhRaUN5aE9kdFdMYzM0ZzhUdFA1emdTTHBGMjdjRG1DZ0xxNVlLM1RTT0gwTFdRemdLSU9VOHNCOGlKcEJTaVdlT1FIWWktOFBYNVNUQ0tpV05iUFRod2ZlUE9oM0lJZE1wU1pmQy03cXE3aWIyeDlLd2plWG41S0ZwQ2RYUVRy?oc=5"
     },
@@ -20,7 +20,7 @@
       "slug": "uk",
       "kind": "Timeline change",
       "title": "UK graduate visa reduced to 18 months from January 2027",
-      "summary": "The UK reported cutting graduate visa duration to 18 months effective January 2027. This change affects Indian students completing studies in the UK.",
+      "summary": "The UK reported cutting the graduate visa duration to 18 months starting January 2027. This change affects Indian students seeking post-study work authorization in the UK.",
       "source": "Legit.ng",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3FtdEVyWDRYemxHWDRUaEIyWUhxWndKMkhkMlJLdXlmMGZESUQ1MF9jQ3Q0T1J5emRNWDdCOGpjellac0NKdjlJZ1ZmRmhVNWpJVHFiLUh5WjRlQUw4VlNaSXJmRGM3czd6bmxuUFQ1R2N6QWVZT0dqVEFzZVF1eGdjZkJxdGp2RjJ0aGNwVTViLVkyVDFtZQ?oc=5"
     },
@@ -31,7 +31,7 @@
       "slug": "canada",
       "kind": "Fee change",
       "title": "Quebec increases immigration and work visa fees from Jan 1, 2027",
-      "summary": "Quebec reported it will increase immigration, work, and study application fees for Indian applicants effective January 1, 2027. Specific fee amounts were not disclosed in the announcement.",
+      "summary": "Quebec reported it will increase application fees for immigration, work, and study visas for Indian applicants effective January 1, 2027. Specific fee amounts were not disclosed in the announcement.",
       "source": "The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYWtjeUF0STk3Wl9hVG1PQTQ1TFZPbjEwTmVqRl9hMnVjSFZ5NmhqOEgyT0RFX21ZZHJFazc3T3VzREZhd1M1cGgxdl9CcGlRTkROdllZQ2tIRnEzZGxmVXFGS1FiYjl3bXYxbm9sYjZ0YmhaLWZneU9WOTdxTVpwMks5YUw3bG1RNVlFcnpuVlUyMmEtVjAwYTE0VHFrTHBKeVo2Y21vVHg1cUpwMFd1ZUN4dlNrVS1CRm1CVlgzb0lVTHBIZDViM3BBdHZwZTMzREdGQUpHTWpOUTJVZExXTG80VGN5eDJWVnY4cFlmYmhCODN4WlZ4VnpEd0lpQ3fSAYQCQVVfeXFMTzJ2TTRKZXBFOEhWeUNtYkZfYWdnVnBwcXFTMGVvNVJVTVg1Sy1zS0FDTnNRdzROZ3FzVWQ5ZDJwbnM3by1qUU9iWmdQTGNtSkhsQkU1UE1RdUtmeExKYjdPeG9uSmp5UWJJWXB0blNubGFWaG9tS3RGX3VfWHYxQjJwTDlNTnNWV3NpU2Y0X3FJSjRFcVJxWVM4Qk5WVE5zVXdyUGdlYUhINHFGc0JjV2V6ZnMyb2R1UDRtUjU4ZUVvdFJ3YVRVSWF0ZWRLdjhSaVZ0eFBrNVZOdmlRZkFkMXNrUG9FdzFfa2JuSnFlb08xUkRZNDBpZ1dzQkpuRGVENzY3c18?oc=5"
     },
